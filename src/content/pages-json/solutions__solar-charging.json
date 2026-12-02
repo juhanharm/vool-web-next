@@ -108,13 +108,13 @@
       "title": "One real day: Switzerland, 30 November 2026",
       "lead": "A shared building with two VOOL chargers behind a 100 A connection. All day the building buys 6 to 9 kWh from the grid every hour. For five hours around midday it buys almost nothing, and the car charges 29 kWh in solar mode.",
       "image": "/img/news/solar-day-switzerland-en.webp",
-      "alt": "Bar chart of all 24 hours: the building buys 6 to 9 kWh from the grid in every hour except 10:00 to 15:00, when it buys under 1 kWh, sends 1.6 to 2.8 kWh to the grid and the car charges 4 to 7 kWh per hour",
-      "caption": "Measured by the VOOL LMC, local time. Hourly energy is calculated from the measured currents at 230 V, so the car’s bars add up to slightly more than the 29.3 kWh on the charger’s own meter. The last orange bar includes a short manual top-up after the solar session.",
+      "alt": "Stacked bar chart of all 24 hours: the building buys 6 to 9 kWh from the grid in every hour except 10:00 to 15:00. In those five hours the bars show 39 kWh of solar surplus, of which 29 kWh went into the car and 10 kWh to the grid",
+      "caption": "Measured by the VOOL LMC at the grid connection, local time. The LMC does not measure the panels themselves, so the chart shows the surplus left after the building’s own use. Energy is calculated from the measured currents at 230 V.",
       "points": [
         "At 10:04 the building goes from buying 8 kW to sending 5.7 kW out to the grid. Eight minutes later the car is charging on it.",
-        "From 10:00 to 15:00 the car takes 4 to 7 kWh every hour, and less than 1 kWh per hour is bought from the grid.",
-        "Four times the surplus drops and charging continues on one phase, then returns to three.",
-        "There is surplus left over in every one of those hours, so the car never has to wait."
+        "Between 10:00 and 15:00 there were 39 kWh of solar surplus. 29 kWh went into the car and 10 kWh to the grid.",
+        "In those hours less than 1 kWh per hour was bought from the grid.",
+        "Four times the surplus dropped and charging continued on one phase, then returned to three."
       ]
     },
     {
