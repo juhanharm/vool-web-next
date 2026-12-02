@@ -203,6 +203,15 @@ const { sections, lang } = Astro.props;
       </div></section>
     )}
 
+    {s.type === 'figure' && (
+      <section class:list={['section', { soft: s.soft }]} id={s.id}><div class="wrap">
+        {s.eyebrow && <span class="eyebrow">{s.eyebrow}</span>}
+        <h2>{s.title}</h2>{s.lead && <p class="lead">{s.lead}</p>}
+        <figure class="fig"><img src={s.image} alt={s.alt ?? s.title} loading="lazy" />{s.caption && <figcaption class="small muted">{s.caption}</figcaption>}</figure>
+        {s.points && <ul class="checks fig-points">{s.points.map((x: string) => <li>{x}</li>)}</ul>}
+      </div></section>
+    )}
+
     {s.type === 'solar' && (
       <section class:list={['section', { soft: s.soft }]} id={s.id}><div class="wrap">
         <h2>{s.title}</h2>{s.lead && <p class="lead">{s.lead}</p>}
@@ -334,6 +343,11 @@ const { sections, lang } = Astro.props;
   .specs th, .specs td { text-align: left; padding: 12px 0; border-bottom: 1px solid var(--line); font-weight: 400; vertical-align: top; }
   .specs th { width: 42%; color: var(--grey); }
   .specs td { font-weight: 500; }
+  .fig { margin: 28px 0 0; }
+  .fig img { width: 100%; height: auto; border-radius: var(--radius); display: block; }
+  .fig figcaption { margin-top: 10px; }
+  .fig-points { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 40px; margin-top: 22px; }
+  @media (max-width: 760px) { .fig-points { grid-template-columns: minmax(0, 1fr); } }
   .linklist { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 12px; }
   .linklist li { min-width: 0; }
   .linklist a { overflow-wrap: anywhere; display: flex; justify-content: space-between; gap: 12px; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; }

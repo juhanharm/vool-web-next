@@ -103,6 +103,21 @@
       ]
     },
     {
+      "type": "figure",
+      "eyebrow": "Measured",
+      "title": "One real day: Switzerland, 30 November 2026",
+      "lead": "A site with two VOOL chargers behind a 100 A connection. Even on a late-autumn day the car charged 29 kWh in solar mode.",
+      "image": "/img/news/solar-day-switzerland-en.webp",
+      "alt": "Chart of grid power and car charging power from 09:50 to 15:10: the grid line stays at or just below zero while charging follows the surplus between 2 and 11 kW",
+      "caption": "Measured by the VOOL LMC, shown as four-minute averages. Power is calculated from the measured currents at 230 V.",
+      "points": [
+        "At 10:04 the site starts sending 5.7 kW out to the grid. Eight minutes later the car is charging on it.",
+        "For five hours the charger follows the surplus, between 2 and 11 kW.",
+        "Four times the surplus drops and charging continues on one phase, then returns to three.",
+        "The grid connection stays at or just below zero for most of the session."
+      ]
+    },
+    {
       "type": "cards",
       "soft": true,
       "eyebrow": "Measured",
