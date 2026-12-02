@@ -9,8 +9,8 @@ interface Props { lang: 'et' | 'en' }
 const { lang } = Astro.props;
 const c = apartments[lang];
 const alt = lang === 'et'
-  ? { gallery: 'VOOLi laadijad kortermajade juures', garage: 'VOOLi laadijad kortermaja maa-aluses parklas', pole: 'VOOLi laadija postil kortermaja parklas', wall: 'Kaks VOOLi laadijat maja seinal', top: 'VOOLi laadijad kortermaja parkimiskohtadel, vaade ülalt' }
-  : { gallery: 'VOOL chargers at apartment buildings', garage: 'VOOL chargers in the underground car park of an apartment building', pole: 'VOOL charger on a pole in an apartment building car park', wall: 'Two VOOL chargers on a building wall', top: 'VOOL chargers at apartment parking spaces, seen from above' };
+  ? { gallery: 'VOOLi laadijad kortermajade juures', garage: 'VOOLi laadijad kortermaja maa-aluses parklas', pole: 'VOOLi laadija kortermaja maa-aluses parklas, naine jälgib laadimist telefonist', wall: 'VOOLi laadijate rida uue kortermaja parkla seinal', top: 'VOOLi laadijad kortermaja parkimiskohtadel, vaade ülalt' }
+  : { gallery: 'VOOL chargers at apartment buildings', garage: 'VOOL chargers in the underground car park of an apartment building', pole: 'VOOL charger in an apartment building garage; a woman follows the charging on her phone', wall: 'A row of VOOL chargers on the garage wall of a new apartment building', top: 'VOOL chargers at apartment parking spaces, seen from above' };
 const b = lang === 'et'
   ? {
       guide: { title: 'Üldkoosoleku juhend korteriühistule', text: 'Kuidas viia laadimise otsus üldkoosolekul läbi: mida hääletada, kuidas kulud jagada ja mida elanikele vastata.', download: 'Laadi juhend alla (PDF)', read: 'Loe juhendit', pdf: '/downloads/vool-uldkoosoleku-juhend.pdf', href: '/et/uldkoosolek/' },
@@ -33,7 +33,7 @@ const b = lang === 'et'
         <div class="btn-row"><a class="btn" href="#form">{c.hero.cta}</a></div>
       </div>
       <div class="hero-visual">
-        <div class="photo"><img src="/img/garage.webp" alt={alt.garage} loading="eager" /></div>
+        <div class="photo"><img src="/img/photo-garage-mural.webp" alt={alt.garage} loading="eager" /></div>
         <div class="stat-card">
           <div class="big-number">{c.hero.stat}</div>
           <p class="muted">{c.hero.statLabel}</p>
@@ -62,7 +62,7 @@ const b = lang === 'et'
           <p>{b.guide.text}</p>
           <div class="btn-row"><a class="btn" href={b.guide.pdf} download>{b.guide.download}</a><a class="btn ghost" href={b.guide.href}>{b.guide.read}</a></div>
         </div>
-        <div class="photo"><img src="/img/apartments.webp" alt={alt.pole} loading="lazy" /></div>
+        <div class="photo"><img src="/img/photo-apartment-garage.webp" alt={alt.pole} loading="lazy" /></div>
       </div>
     </div>
   </section>
@@ -99,7 +99,7 @@ const b = lang === 'et'
           <p>{b.product.text}</p>
           <div class="btn-row"><a class="btn" href={localize(lang, '/products/vool-charger/')}>{b.product.specs}</a><a class="btn ghost" href={localize(lang, '/products/vool-lmc/')}>VOOL LMC</a></div>
         </div>
-        <div class="photo"><img src="/img/charger-two.webp" alt={alt.wall} loading="lazy" /></div>
+        <div class="photo"><img src="/img/photo-garage-row.webp" alt={alt.wall} loading="lazy" /></div>
       </div>
     </div>
   </section>

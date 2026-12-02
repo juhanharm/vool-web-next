@@ -9,8 +9,7 @@
       "eyebrow": "Apartments & offices",
       "title": "Charging for the whole building, on the connection you have",
       "lead": "VOOL shares the building’s spare capacity between the cars. The association or the company runs charging itself, and only the people who charge pay for it.",
-      "image": "/img/apartments.webp",
-      "alt": "VOOL charger at an apartment building",
+      "image": "/img/photo-apartment-garage.webp",
       "cta": [
         {
           "label": "Get a quote",
@@ -44,8 +43,7 @@
     },
     {
       "type": "split",
-      "image": "/img/garage.webp",
-      "alt": "Car park with VOOL chargers",
+      "image": "/img/photo-garage-row.webp",
       "title": "Prepare now, expand later",
       "text": "Mount casings on every parking space during the building work. Click in a charging controller when the owner of that space gets an electric car."
     },

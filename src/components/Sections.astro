@@ -61,7 +61,7 @@ const { sections, lang } = Astro.props;
           <div class="pcards">
             {s.items.map((c: any) => (
               <a class="pcard" href={c.href}>
-                <img src={c.image} alt="" loading="lazy" />
+                <img src={c.image} alt="" loading="lazy" style={c.pos ? `object-position:${c.pos}` : undefined} />
                 <div><h3>{c.title}</h3>{c.text && <p>{c.text}</p>}<span class="go" aria-hidden="true">→</span></div>
               </a>
             ))}
@@ -112,7 +112,7 @@ const { sections, lang } = Astro.props;
     )}
 
     {s.type === 'strip' && (
-      <section class="strip" aria-hidden="true">{s.items.map((i: any) => <img src={i.image} alt="" loading="lazy" />)}</section>
+      <section class="strip" aria-hidden="true">{s.items.map((i: any) => <img src={i.image} alt="" loading="lazy" style={i.pos ? `object-position:${i.pos}` : undefined} />)}</section>
     )}
 
     {s.type === 'cards' && !s.variant && (

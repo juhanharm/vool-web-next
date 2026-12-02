@@ -9,8 +9,7 @@
       "eyebrow": "Designed and made in Estonia",
       "title": "Charge more cars on the grid connection you already have",
       "lead": "VOOL is one system: a smart charger, a load management controller and software that work together. No grid upgrade, no separate operator, lower charging costs.",
-      "image": "/img/hero-home.webp",
-      "alt": "VOOL charger on a pole next to a parked car",
+      "image": "/img/hero-home-xl.webp",
       "cta": [
         {
           "label": "Get a quote",
@@ -80,27 +79,31 @@
       "items": [
         {
           "title": "Apartment buildings",
-          "image": "/img/apartments.webp",
+          "image": "/img/photo-apartment-garage.webp",
           "text": "Shared charging with load management and fair billing per user.",
-          "href": "/solutions/apartment-blocks/"
+          "href": "/solutions/apartment-blocks/",
+          "pos": "72% 50%"
         },
         {
           "title": "Homes",
-          "image": "/img/home.webp",
+          "image": "/img/photo-home-family.webp",
           "text": "Charge when electricity is cheapest, controlled from your phone.",
-          "href": "/solutions/ev-charger-for-home/"
+          "href": "/solutions/ev-charger-for-home/",
+          "pos": "58% 50%"
         },
         {
           "title": "Fleets",
-          "image": "/img/charger-two.webp",
+          "image": "/img/photo-fleet-omniva.webp",
           "text": "Costs and status per vehicle, for five cars or thousands.",
-          "href": "/solutions/electrical-fleet-owners/"
+          "href": "/solutions/electrical-fleet-owners/",
+          "pos": "42% 50%"
         },
         {
           "title": "Public charging",
-          "image": "/img/public.webp",
+          "image": "/img/photo-public-walk.webp",
           "text": "Open your chargers to visitors and get paid for every session.",
-          "href": "/solutions/public-charging/"
+          "href": "/solutions/public-charging/",
+          "pos": "62% 50%"
         }
       ],
       "variant": "photo"
@@ -115,14 +118,14 @@
           "text": "A 10-point installation with VOOL chargers and load management gets €14,090 in grant. We help with the quote and the application.",
           "href": "/apartment-buildings/",
           "more": "See the grant",
-          "image": "/img/apartments.webp"
+          "image": "/img/photo-apartment-garage.webp"
         },
         "lt": {
           "title": "Lithuania: get paid for charging at home",
           "text": "VOOL pays you 3.9 ct for every kWh you charge, through the DAEI system. Launching December 2026.",
           "href": "/daei/",
           "more": "Join the waiting list",
-          "image": "/img/site-family.webp"
+          "image": "/img/photo-home-family.webp"
         }
       }
     },
@@ -162,8 +165,7 @@
     },
     {
       "type": "split",
-      "image": "/img/garage.webp",
-      "alt": "Underground car park with VOOL chargers",
+      "image": "/img/photo-garage-mural.webp",
       "eyebrow": "Why VOOL",
       "title": "The expensive part of charging is the grid. We make it go further.",
       "text": "Most buildings have more capacity than they use. VOOL measures the load in real time and gives the spare capacity to the cars, moving each one to the least loaded phase.",
@@ -188,19 +190,21 @@
       "type": "strip",
       "items": [
         {
-          "image": "/img/site-family.webp"
+          "image": "/img/photo-home-winter.webp",
+          "pos": "70% 50%"
         },
         {
-          "image": "/img/site-wall-dark.webp"
+          "image": "/img/photo-garage-tesla.webp"
         },
         {
-          "image": "/img/site-street.webp"
+          "image": "/img/photo-workplace.webp"
         },
         {
-          "image": "/img/office2.webp"
+          "image": "/img/photo-pole-city.webp",
+          "pos": "92% 50%"
         },
         {
-          "image": "/img/public.webp"
+          "image": "/img/photo-night-snow.webp"
         }
       ]
     },

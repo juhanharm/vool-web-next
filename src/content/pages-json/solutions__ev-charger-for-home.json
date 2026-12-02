@@ -9,8 +9,7 @@
       "eyebrow": "Homes",
       "title": "Plug in at home. Pay less for every kilometre.",
       "lead": "The VOOL Charger and the free app charge your car when electricity is cheapest, and have it ready when you leave.",
-      "image": "/img/home.webp",
-      "alt": "Family charging an electric car at home in winter",
+      "image": "/img/photo-home-family.webp",
       "cta": [
         {
           "label": "Configure and get a price",
@@ -56,8 +55,7 @@
     },
     {
       "type": "split",
-      "image": "/img/home-family.webp",
-      "alt": "Parent and child plugging in a car",
+      "image": "/img/photo-home-phone.webp",
       "title": "Set it once",
       "text": "Tell the app when the car should be ready and how full. It handles the rest and shows what each session cost.",
       "cta": [

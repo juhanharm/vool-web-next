@@ -9,8 +9,7 @@
       "eyebrow": "Workplace charging",
       "title": "Charging at work, without the company paying for private kilometres",
       "lead": "Employees pay for their own charging. Company cars are reported separately. The building’s connection stays as it is.",
-      "image": "/img/office.webp",
-      "alt": "Office car park with VOOL chargers",
+      "image": "/img/photo-workplace.webp",
       "cta": [
         {
           "label": "Get a quote",
@@ -64,8 +63,7 @@
     },
     {
       "type": "split",
-      "image": "/img/site-street.webp",
-      "alt": "VOOL charger beside an office entrance",
+      "image": "/img/photo-office-pole.webp",
       "title": "Start with a few chargers, add more when cars arrive",
       "text": "Build the cabling and load management once. Each new charger then takes minutes to add, and the LMC shares the capacity again.",
       "points": [
