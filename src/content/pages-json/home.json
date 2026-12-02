@@ -255,6 +255,10 @@
           "more": "Join the waiting list"
         },
         {
+          "title": "Solar charging",
+          "href": "/solutions/solar-charging/"
+        },
+        {
           "title": "VOOL Charger with ISO 15118-20",
           "text": "Meets the AFIR rule for chargers installed from 1 January 2027. Plug & Charge now, V2G by update.",
           "href": "/afir/",

@@ -43,6 +43,12 @@
         {
           "title": "Nobody notices",
           "text": "When it steps in, the car keeps charging, the lights stay on and the washing machine finishes its cycle."
+        },
+        {
+          "title": "Solar charging",
+          "text": "Have solar panels? The car charges on the surplus instead of sending it to the grid.",
+          "href": "/solutions/solar-charging/",
+          "more": "Solar charging"
         }
       ]
     },

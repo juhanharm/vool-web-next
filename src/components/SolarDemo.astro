@@ -6,8 +6,8 @@ const { labels: l } = Astro.props;
 ---
 <div class="solar" data-solar data-wait={l.waiting} data-on={l.chargingAt} data-one={l.onePhase} data-three={l.threePhase}>
   <div class="ctl">
-    <label><span>{l.solar}: <strong data-v="pv">6.0</strong> kW</span><input type="range" min="0" max="15" step="0.1" value="6" data-i="pv" aria-label={l.solar} /></label>
-    <label><span>{l.house}: <strong data-v="house">1.5</strong> kW</span><input type="range" min="0" max="10" step="0.1" value="1.5" data-i="house" aria-label={l.house} /></label>
+    <label><span>{l.solar}: <strong data-v="pv">6.0</strong> {l.kw ?? 'kW'}</span><input type="range" min="0" max="15" step="0.1" value="6" data-i="pv" aria-label={l.solar} /></label>
+    <label><span>{l.house}: <strong data-v="house">1.5</strong> {l.kw ?? 'kW'}</span><input type="range" min="0" max="10" step="0.1" value="1.5" data-i="house" aria-label={l.house} /></label>
     <div class="tog" role="group" aria-label={l.mode}>
       <button type="button" data-mode="solar" aria-pressed="true">{l.modeSolar}</button>
       <button type="button" data-mode="mix" aria-pressed="false">{l.modeMix}</button>
@@ -26,7 +26,7 @@ const { labels: l } = Astro.props;
   document.querySelectorAll<HTMLElement>('[data-solar]').forEach((box) => {
     const q = <T extends HTMLElement>(s: string) => box.querySelector<T>(s)!;
     let mode = 'solar';
-    const fmt = (n: number) => n.toLocaleString(document.documentElement.lang || 'en', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' kW';
+    const fmt = (n: number) => n.toLocaleString(document.documentElement.lang || 'en', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + (document.documentElement.lang === 'ru' ? ' кВт' : ' kW');
     const draw = () => {
       const pv = +q<HTMLInputElement>('[data-i=pv]').value, house = +q<HTMLInputElement>('[data-i=house]').value;
       q('[data-v=pv]').textContent = pv.toFixed(1); q('[data-v=house]').textContent = house.toFixed(1);

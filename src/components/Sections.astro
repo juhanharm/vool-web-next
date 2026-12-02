@@ -207,7 +207,7 @@ const { sections, lang } = Astro.props;
       <section class:list={['section', { soft: s.soft }]} id={s.id}><div class="wrap">
         {s.eyebrow && <span class="eyebrow">{s.eyebrow}</span>}
         <h2>{s.title}</h2>{s.lead && <p class="lead">{s.lead}</p>}
-        <figure class="fig"><img src={s.image} alt={s.alt ?? s.title} loading="lazy" />{s.caption && <figcaption class="small muted">{s.caption}</figcaption>}</figure>
+        <figure class="fig"><img src={s.imageLang ? s.image.replace(/-en\.(webp|png|jpg)$/, `-${lang}.$1`) : s.image} alt={s.alt ?? s.title} loading="lazy" />{s.caption && <figcaption class="small muted">{s.caption}</figcaption>}</figure>
         {s.points && <ul class="checks fig-points">{s.points.map((x: string) => <li>{x}</li>)}</ul>}
       </div></section>
     )}

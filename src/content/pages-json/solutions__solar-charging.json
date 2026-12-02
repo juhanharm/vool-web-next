@@ -115,7 +115,8 @@
         "Between 10:00 and 15:00 there were 39 kWh of solar surplus. 29 kWh went into the car and 10 kWh to the grid.",
         "In those hours less than 1 kWh per hour was bought from the grid.",
         "Four times the surplus dropped and charging continued on one phase, then returned to three."
-      ]
+      ],
+      "imageLang": true
     },
     {
       "type": "cards",

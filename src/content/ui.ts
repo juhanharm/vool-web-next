@@ -29,6 +29,7 @@ export const nav: Partial<Record<Lang, NavItem[]>> = {
       { label: 'KIK grant (Estonia)', href: '/apartment-buildings/', note: 'Grant for apartment associations' },
       { label: 'Guide: the general meeting', href: '/knowledge/general-meeting/', note: 'How to get the decision passed' },
       { label: 'Homes', href: '/solutions/ev-charger-for-home/', note: 'Charge when electricity is cheapest' },
+      { label: 'Solar charging', href: '/solutions/solar-charging/', note: 'Charge on your own solar surplus' },
       { label: 'Fleets', href: '/solutions/electrical-fleet-owners/', note: 'Costs and status per vehicle' },
       { label: 'Public charging', href: '/solutions/public-charging/', note: 'Open to visitors, paid per session' },
       { label: 'DAEI income (Lithuania)', href: '/daei/', note: 'Get paid for charging at home' },

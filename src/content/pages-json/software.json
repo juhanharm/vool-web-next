@@ -157,7 +157,9 @@
         },
         {
           "title": "Solar and vehicle data",
-          "text": "Solar charging works today with a VOOL LMC. Reading the car’s battery level returns at the beginning of 2027."
+          "text": "Solar charging works today with a VOOL LMC. Reading the car’s battery level returns at the beginning of 2027.",
+          "href": "/solutions/solar-charging/",
+          "more": "Solar charging"
         },
         {
           "title": "All integrations",

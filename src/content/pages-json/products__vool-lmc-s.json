@@ -46,6 +46,12 @@
         {
           "title": "Quick to install",
           "text": "Connect to the meter’s P1 port, or use the current clamps included in the box. Chargers connect over CAN."
+        },
+        {
+          "title": "Solar charging",
+          "text": "Have solar panels? The car charges on the surplus instead of sending it to the grid.",
+          "href": "/solutions/solar-charging/",
+          "more": "Solar charging"
         }
       ]
     },

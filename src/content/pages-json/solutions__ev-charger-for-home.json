@@ -38,6 +38,12 @@
         {
           "title": "Built to last",
           "text": "IP55, IK10 and −30 °C to +45 °C, with a 5-year warranty."
+        },
+        {
+          "title": "Solar charging",
+          "text": "Have solar panels? The car charges on the surplus instead of sending it to the grid.",
+          "href": "/solutions/solar-charging/",
+          "more": "Solar charging"
         }
       ]
     },
