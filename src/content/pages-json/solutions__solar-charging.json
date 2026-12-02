@@ -106,15 +106,15 @@
       "type": "figure",
       "eyebrow": "Measured",
       "title": "One real day: Switzerland, 30 November 2026",
-      "lead": "A site with two VOOL chargers behind a 100 A connection. Even on a late-autumn day the car charged 29 kWh in solar mode.",
+      "lead": "A shared building with two VOOL chargers behind a 100 A connection. All day the building buys 6 to 9 kWh from the grid every hour. For five hours around midday it buys almost nothing, and the car charges 29 kWh in solar mode.",
       "image": "/img/news/solar-day-switzerland-en.webp",
-      "alt": "Bar chart by hour from 10:00 to 15:00: between 4 and 7 kWh charged into the car each hour, at most 0.9 kWh bought from the grid, and 1.6 to 2.8 kWh still sent to the grid",
-      "caption": "Measured by the VOOL LMC. Hourly energy is calculated from the measured currents at 230 V, so the bars add up to slightly more than the 29.3 kWh on the charger’s own meter.",
+      "alt": "Bar chart of all 24 hours: the building buys 6 to 9 kWh from the grid in every hour except 10:00 to 15:00, when it buys under 1 kWh, sends 1.6 to 2.8 kWh to the grid and the car charges 4 to 7 kWh per hour",
+      "caption": "Measured by the VOOL LMC, local time. Hourly energy is calculated from the measured currents at 230 V, so the car’s bars add up to slightly more than the 29.3 kWh on the charger’s own meter. The last orange bar includes a short manual top-up after the solar session.",
       "points": [
-        "At 10:04 the site starts sending 5.7 kW out to the grid. Eight minutes later the car is charging on it.",
-        "Each hour the car takes 4 to 7 kWh, and less than 1 kWh is bought from the grid.",
+        "At 10:04 the building goes from buying 8 kW to sending 5.7 kW out to the grid. Eight minutes later the car is charging on it.",
+        "From 10:00 to 15:00 the car takes 4 to 7 kWh every hour, and less than 1 kWh per hour is bought from the grid.",
         "Four times the surplus drops and charging continues on one phase, then returns to three.",
-        "There is still surplus left over in every hour, so the car never has to wait."
+        "There is surplus left over in every one of those hours, so the car never has to wait."
       ]
     },
     {
