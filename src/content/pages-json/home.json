@@ -25,7 +25,8 @@
         "5-year warranty",
         "Up to 30% lower charging costs"
       ],
-      "variant": "full"
+      "variant": "full",
+      "blur": "/img/hero-home-family-blur.webp"
     },
     {
       "type": "stats",
