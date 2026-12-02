@@ -103,6 +103,28 @@
       ]
     },
     {
+      "type": "cards",
+      "soft": true,
+      "eyebrow": "Measured",
+      "title": "Real sites, summer 2026",
+      "lead": "Charging sessions that ran in solar mode between 1 May and 30 September 2026 at three sites in Estonia, from VOOL Portal session records.",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Home, one charger, 25 A main fuse",
+          "text": "157 solar sessions on 86 days and 1,397 kWh. That is 73% of everything the car charged at home in those five months. Best day: 47 kWh between 10:20 and 18:13."
+        },
+        {
+          "title": "Home, one charger, 32 A main fuse",
+          "text": "55 solar sessions on 52 days and 1,266 kWh, 84% of the car’s home charging. Best day: 56 kWh between 09:31 and 18:09."
+        },
+        {
+          "title": "Workshop, three chargers, 160 A",
+          "text": "168 solar sessions on 77 days and 2,414 kWh, more than half of all charging on the site. Best day: 122 kWh across the chargers."
+        }
+      ]
+    },
+    {
       "type": "split",
       "soft": true,
       "image": "/img/photo-home-family.webp",
