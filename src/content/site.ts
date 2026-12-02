@@ -41,7 +41,7 @@ export function dateKey(d: string): number {
 }
 
 export const posts = (lang: Lang) =>
-  imported.filter((p) => p.kind === 'blog' && p.lang === lang).sort((a, b) => dateKey(b.date) - dateKey(a.date));
+  imported.filter((p) => p.kind === 'blog' && p.lang === lang && p.date).sort((a, b) => dateKey(b.date) - dateKey(a.date));
 
 /** Blog index URL per language = the parent folder of that language's posts (original URL kept). */
 export function blogIndex(lang: Lang): string | null {

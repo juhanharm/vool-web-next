@@ -5,17 +5,22 @@ const { title, items } = Astro.props;
 <section class="section">
   <div class="wrap faq">
     <h2>{title}</h2>
-    {items.map((it) => (
-      <details>
-        <summary>{it.q}</summary>
-        <p class="muted">{it.a}</p>
-      </details>
-    ))}
+    <div>
+      {items.map((it) => (
+        <details>
+          <summary>{it.q}</summary>
+          <p class="muted">{it.a}</p>
+        </details>
+      ))}
+    </div>
   </div>
 </section>
 <style>
-  .faq { max-width: 820px; }
+  .faq { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 16px 56px; align-items: start; }
+  .faq h2 { margin: 0; }
   details { border-bottom: 1px solid var(--line); padding: 18px 0; }
+  details:first-child { padding-top: 6px; }
+  @media (max-width: 860px) { .faq { grid-template-columns: minmax(0, 1fr); } }
   summary { cursor: pointer; font-weight: 500; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
   summary::after { content: '+'; color: var(--orange); font-size: 1.4rem; line-height: 1; }
   details[open] summary::after { content: '–'; }
