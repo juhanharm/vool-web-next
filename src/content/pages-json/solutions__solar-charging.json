@@ -23,7 +23,7 @@
       "facts": [
         "Any inverter",
         "No inverter integration",
-        "From 6 A per phase"
+        "From 6 A on one phase"
       ]
     },
     {
@@ -41,7 +41,7 @@
         },
         {
           "title": "The car takes the surplus",
-          "text": "The charger raises and lowers the charging current as the sun and the building’s load change."
+          "text": "The charger raises and lowers the charging current as the sun and the building’s load change, and picks the phase that has the surplus."
         }
       ]
     },
@@ -75,9 +75,6 @@
         "mode": "Charging mode",
         "modeSolar": "Solar only",
         "modeMix": "Solar + grid",
-        "car": "Car",
-        "carOne": "One-phase car",
-        "carThree": "Three-phase car",
         "toCar": "To the car",
         "toHouse": "To the building",
         "toGrid": "To the grid",
@@ -87,7 +84,7 @@
         "chargingAt": "Charging at",
         "onePhase": "one phase",
         "threePhase": "three phases",
-        "note": "Simplified illustration. Charging starts at 6 A per phase: about 1.4 kW for a one-phase car and 4.1 kW for a three-phase car."
+        "note": "Simplified illustration. Charging starts when 6 A (about 1.4 kW) is free on any one phase. From about 4.1 kW the car charges on three phases."
       }
     },
     {
@@ -109,9 +106,10 @@
       "type": "split",
       "soft": true,
       "image": "/img/photo-home-family.webp",
-      "title": "A small surplus is enough",
-      "text": "Charging starts at 6 A per phase. That is about 1.4 kW for a one-phase car and 4.1 kW for a three-phase car. The new VOOL Charger with ISO 15118-20 can start lower.",
+      "title": "6 A on any one phase is enough",
+      "text": "Charging starts when about 1.4 kW of surplus is free on one phase. That is true for a three-phase car too: it starts on one phase and moves to three when the sun is stronger. VOOL changes the phase sequence by itself, so it does not matter which phase the surplus is on. The new VOOL Charger with ISO 15118-20 can start lower.",
       "points": [
+        "Works with one-phase and three-phase cars",
         "Up to 22 kW when the sun is strong",
         "Fuse protection keeps working at the same time"
       ],
@@ -167,8 +165,8 @@
           "Current clamps of the LMC at the grid connection"
         ],
         [
-          "Minimum charging current",
-          "6 A per phase"
+          "Minimum to start",
+          "6 A on any one phase, about 1.4 kW"
         ]
       ]
     },
@@ -187,6 +185,10 @@
         {
           "q": "What happens when a cloud passes?",
           "a": "In Solar only mode charging slows down or pauses until the surplus is back. In Solar + grid mode the grid covers the difference."
+        },
+        {
+          "q": "My car charges on three phases. Does it need three times the surplus?",
+          "a": "No. It starts on one phase with about 1.4 kW and moves to three phases when there is enough surplus. VOOL picks the phase that has the surplus."
         },
         {
           "q": "Can I add solar charging to a site that already has an LMC?",
