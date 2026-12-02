@@ -8,7 +8,6 @@ Search the page data in `src/content/pages-json/` (and `src/content/apartments.t
 | Mid-December 2026 | "ships from mid-December 2026", "Available from mid-December 2026", "New from mid-December 2026" → available now | AFIR page, VOOL Charger page, installer FAQ |
 | December 2026 | "Price will be announced in December 2026" → the price or "ask your reseller" | AFIR page (controller upgrade) |
 | 16 December 2026 | "Launching December 2026", "Join the waiting list" → DAEI is open, sign-up link | Home (What's new), DAEI page (EN, LT) |
-| End of December 2026 | "Solar and vehicle data … Returning at the end of 2026" → available, or a new date | Software page |
 | 1 January 2027 | "4G … from 1 January 2027" → drop "from" | Pricing, Software |
 | 1 January 2027 | "LMC S … From January 2027", "Need load management before January?" → available now | LMC S page, LMC page, Home |
 | 1 January 2027 | "Can I still install the current VOOL charger in December 2026?" → remove or rewrite; "What changes on 1 January 2027" → past tense | AFIR page, FAQ page |
@@ -19,3 +18,7 @@ Search the page data in `src/content/pages-json/` (and `src/content/apartments.t
 | Every quarter | "20,000+ devices sold", "15 countries", partner list | Home, distributor programme, installer finder |
 
 Also out of date and not replaceable from here: the seven translated charger and LMC datasheets in `public/downloads/datasheets/` are the 2024 versions.
+
+| Beginning of 2027 | "Reading the car’s battery level returns at the beginning of 2027" and "The vehicle and inverter integration returns at the beginning of 2027" → available, or a new date | Software page, Solar charging page |
+| Any time | "225 sites in nine countries have solar charging switched on (December 2026)" → refresh the count from Databot | Solar charging page |
+| January 2027 | "VOOL LMC S from January 2027" → available | Solar charging page |

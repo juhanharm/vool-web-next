@@ -1,0 +1,217 @@
+{
+  "path": "/solutions/solar-charging/",
+  "title": "Solar EV charging with any inverter | VOOL",
+  "description": "VOOL LMC measures the power at your grid connection and sends surplus solar power to the car instead of the grid. Works with any inverter.",
+  "image": "/img/photo-solar-summer.webp",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Solar charging",
+      "title": "Charge your car on your own sun",
+      "lead": "VOOL LMC measures the power at your grid connection. When your panels produce more than the building uses, the surplus goes to the car instead of the grid.",
+      "image": "/img/photo-solar-summer.webp",
+      "cta": [
+        {
+          "label": "Get a quote",
+          "href": "/get-a-quote/"
+        },
+        {
+          "label": "Where to buy",
+          "href": "/where-to-buy/"
+        }
+      ],
+      "facts": [
+        "Any inverter",
+        "No inverter integration",
+        "From 6 A per phase"
+      ]
+    },
+    {
+      "type": "steps",
+      "soft": true,
+      "title": "How it works",
+      "items": [
+        {
+          "title": "Your panels produce",
+          "text": "The building uses what it needs first: lights, heat pump, appliances."
+        },
+        {
+          "title": "The LMC measures the grid connection",
+          "text": "It sits in the switchboard and measures every phase. It sees the moment power starts to flow out to the grid."
+        },
+        {
+          "title": "The car takes the surplus",
+          "text": "The charger raises and lowers the charging current as the sun and the building’s load change."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Why measure at the grid connection",
+      "cols": 3,
+      "items": [
+        {
+          "title": "The real surplus",
+          "text": "The LMC sees what is left after the whole building, not only what the panels produce."
+        },
+        {
+          "title": "Any inverter",
+          "text": "No inverter account, no brand list and no API. If the panels feed the building, it works."
+        },
+        {
+          "title": "One device, two jobs",
+          "text": "The same LMC that protects your main fuse also steers solar charging."
+        }
+      ]
+    },
+    {
+      "type": "solar",
+      "soft": true,
+      "title": "Try it: where does your solar power go?",
+      "lead": "Move the sliders and see how much reaches the car.",
+      "labels": {
+        "solar": "Solar production",
+        "house": "Building use",
+        "mode": "Charging mode",
+        "modeSolar": "Solar only",
+        "modeMix": "Solar + grid",
+        "car": "Car",
+        "carOne": "One-phase car",
+        "carThree": "Three-phase car",
+        "toCar": "To the car",
+        "toHouse": "To the building",
+        "toGrid": "To the grid",
+        "fromSun": "From your panels",
+        "fromGrid": "From the grid",
+        "waiting": "Waiting for more sun",
+        "chargingAt": "Charging at",
+        "onePhase": "one phase",
+        "threePhase": "three phases",
+        "note": "Simplified illustration. Charging starts at 6 A per phase: about 1.4 kW for a one-phase car and 4.1 kW for a three-phase car."
+      }
+    },
+    {
+      "type": "cards",
+      "title": "Two modes",
+      "cols": 2,
+      "items": [
+        {
+          "title": "Solar only",
+          "text": "The car charges only on surplus. When a cloud passes, charging slows down or pauses, and continues when the surplus is back."
+        },
+        {
+          "title": "Solar + grid",
+          "text": "Solar power is used first and the grid covers the rest, so the car keeps charging when the sun is not enough."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "soft": true,
+      "image": "/img/photo-home-family.webp",
+      "title": "A small surplus is enough",
+      "text": "Charging starts at 6 A per phase. That is about 1.4 kW for a one-phase car and 4.1 kW for a three-phase car. The new VOOL Charger with ISO 15118-20 can start lower.",
+      "points": [
+        "Up to 22 kW when the sun is strong",
+        "Fuse protection keeps working at the same time"
+      ],
+      "cta": [
+        {
+          "label": "VOOL Charger",
+          "href": "/products/vool-charger/"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "For a house and for a whole building",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Homes",
+          "text": "One or two chargers and a VOOL LMC. The LMC S for houses is available from January 2027.",
+          "href": "/products/vool-lmc-s/",
+          "more": "VOOL LMC S"
+        },
+        {
+          "title": "Apartment buildings and offices",
+          "text": "Panels on the roof, many chargers in the car park. The LMC Pro shares the surplus between the cars that are plugged in.",
+          "href": "/products/vool-lmc/",
+          "more": "VOOL LMC"
+        },
+        {
+          "title": "In use today",
+          "text": "225 sites in nine countries have solar charging switched on with a VOOL LMC (December 2026)."
+        }
+      ]
+    },
+    {
+      "type": "specs",
+      "soft": true,
+      "title": "What you need",
+      "rows": [
+        [
+          "Charger",
+          "VOOL Charger"
+        ],
+        [
+          "Controller",
+          "VOOL LMC Pro, or VOOL LMC S from January 2027"
+        ],
+        [
+          "Solar",
+          "Any inverter, any system size"
+        ],
+        [
+          "Measurement",
+          "Current clamps of the LMC at the grid connection"
+        ],
+        [
+          "Minimum charging current",
+          "6 A per phase"
+        ]
+      ]
+    },
+    {
+      "type": "faq",
+      "title": "Questions",
+      "items": [
+        {
+          "q": "Do I need a specific inverter?",
+          "a": "No. The LMC measures the power at the grid connection, so the inverter brand does not matter."
+        },
+        {
+          "q": "Do I need an extra energy meter?",
+          "a": "No. The LMC measures with its own current clamps."
+        },
+        {
+          "q": "What happens when a cloud passes?",
+          "a": "In Solar only mode charging slows down or pauses until the surplus is back. In Solar + grid mode the grid covers the difference."
+        },
+        {
+          "q": "Can I add solar charging to a site that already has an LMC?",
+          "a": "Yes. Solar charging is a setting on the LMC. No new hardware is needed."
+        },
+        {
+          "q": "Does VOOL read my car’s battery level or my inverter?",
+          "a": "Not today. Solar charging works from the LMC’s own measurement. The vehicle and inverter integration returns at the beginning of 2027."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Have panels, or planning them?",
+      "lead": "Tell us the size of your solar system and your main fuse.",
+      "buttons": [
+        {
+          "label": "Get a quote",
+          "href": "/get-a-quote/"
+        },
+        {
+          "label": "Where to buy",
+          "href": "/where-to-buy/"
+        }
+      ]
+    }
+  ]
+}
