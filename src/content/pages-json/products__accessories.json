@@ -2,15 +2,14 @@
   "path": "/products/accessories/",
   "title": "Accessories and spare parts | VOOL",
   "description": "Poles, cable holder, front panels, charge controller and measurement accessories for VOOL chargers and LMCs.",
-  "image": "/img/charger-finishes.webp",
+  "image": "/img/photo-winter-pole-man.webp",
   "sections": [
     {
       "type": "hero",
       "eyebrow": "Accessories",
       "title": "Poles, panels and parts",
       "lead": "Everything that goes around the charger. Order through your reseller.",
-      "image": "/img/product-charger-black-pole.webp",
-      "alt": "VOOL Charger on a VOOL pole with cable holder",
+      "image": "/img/photo-winter-pole-man.webp",
       "cta": [
         {
           "label": "Where to buy",

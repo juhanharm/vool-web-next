@@ -190,8 +190,8 @@
       "type": "strip",
       "items": [
         {
-          "image": "/img/photo-home-winter.webp",
-          "pos": "70% 50%"
+          "image": "/img/photo-winter-moss-car.webp",
+          "pos": "40% 50%"
         },
         {
           "image": "/img/photo-garage-tesla.webp"
@@ -200,8 +200,8 @@
           "image": "/img/photo-workplace.webp"
         },
         {
-          "image": "/img/photo-pole-city.webp",
-          "pos": "92% 50%"
+          "image": "/img/photo-winter-moss-close.webp",
+          "pos": "50% 45%"
         },
         {
           "image": "/img/photo-night-snow.webp"

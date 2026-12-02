@@ -2,14 +2,14 @@
   "path": "/markets/sweden/",
   "title": "EV charging in Sweden | VOOL",
   "description": "VOOL chargers and load management in Sweden: local partners, grants and rules, and datasheets.",
-  "image": "/img/apartments.webp",
+  "image": "/img/photo-winter-dusk-house.webp",
   "sections": [
     {
       "type": "hero",
       "eyebrow": "VOOL in Sweden",
       "title": "EV charging for buildings in Sweden, on the connection they already have",
       "lead": "Chargers, load management and billing from one maker. Sold and installed by 3 partners in Sweden.",
-      "image": "/img/photo-sweden-row.webp",
+      "image": "/img/photo-winter-dusk-house.webp",
       "cta": [
         {
           "label": "Get a quote",
