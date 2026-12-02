@@ -778,7 +778,7 @@
 "Transfira o local para o proprietário na aplicação. Ele adiciona utilizadores e preços no VOOL Portal.",
 "A saber antes de orçamentar",
 "Que esquemas de ligação à terra são suportados?",
-"Esquemas TN. Em esquemas IT, comuns em partes da Noruega, o carregamento funciona, mas a gestão de carga não.",
+"Esquemas TN. Em esquemas IT, comuns em partes da Noruega, o carregamento funciona, mas a gestão de carga não. A gestão de carga para esquemas IT chega em 2027.",
 "A ordem das fases importa?",
 "Sim. Ligue o LMC e os carregadores com a mesma ordem de fases (L1 a L1 e assim por diante), porque os carregadores comutam de fase com base na capacidade livre que o LMC mede. A ordem pode ser corrigida depois na aplicação.",
 "Posso ligar Ethernet em cadeia através do carregador?",

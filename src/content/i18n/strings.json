@@ -766,7 +766,7 @@
 "Transfer the site to the owner in the app. They add users and prices in the VOOL Portal.",
 "Know before you quote",
 "Which earthing systems are supported?",
-"TN systems. On IT systems, common in parts of Norway, charging works but load management does not.",
+"TN systems. On IT systems, common in parts of Norway, charging works but load management does not. Load management for IT systems is coming in 2027.",
 "Does the phase order matter?",
 "Yes. Connect the LMC and the chargers with the same phase order (L1 to L1 and so on), because chargers switch phases based on the free capacity the LMC measures. The order can be corrected in the app afterwards.",
 "Can I daisy-chain Ethernet through the charger?",

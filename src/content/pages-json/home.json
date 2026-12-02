@@ -9,7 +9,7 @@
       "eyebrow": "Designed and made in Estonia",
       "title": "Charge more cars on the grid connection you already have",
       "lead": "VOOL is one system: a smart charger, a load management controller and software that work together. No grid upgrade, no separate operator, lower charging costs.",
-      "image": "/img/hero-home-xl.webp",
+      "image": "/img/hero-home-family.webp",
       "cta": [
         {
           "label": "Get a quote",
@@ -86,10 +86,10 @@
         },
         {
           "title": "Homes",
-          "image": "/img/photo-home-family.webp",
+          "image": "/img/photo-home-phone.webp",
           "text": "Charge when electricity is cheapest, controlled from your phone.",
           "href": "/solutions/ev-charger-for-home/",
-          "pos": "58% 50%"
+          "pos": "50% 30%"
         },
         {
           "title": "Fleets",
@@ -125,7 +125,7 @@
           "text": "VOOL pays you 3.9 ct for every kWh you charge, through the DAEI system. Launching December 2026.",
           "href": "/daei/",
           "more": "Join the waiting list",
-          "image": "/img/photo-home-family.webp"
+          "image": "/img/photo-home-phone.webp"
         }
       }
     },

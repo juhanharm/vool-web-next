@@ -141,7 +141,7 @@
       "items": [
         {
           "q": "Which earthing systems are supported?",
-          "a": "TN systems. On IT systems, common in parts of Norway, charging works but load management does not."
+          "a": "TN systems. On IT systems, common in parts of Norway, charging works but load management does not. Load management for IT systems is coming in 2027."
         },
         {
           "q": "Does the phase order matter?",

@@ -778,7 +778,7 @@
 "Transférez le site au propriétaire dans l’application. Il ajoute les utilisateurs et les prix dans le VOOL Portal.",
 "À savoir avant de chiffrer",
 "Quels schémas de liaison à la terre sont pris en charge ?",
-"Les schémas TN. En schéma IT, courant dans certaines régions de Norvège, la recharge fonctionne mais pas la gestion de charge.",
+"Les schémas TN. En schéma IT, courant dans certaines régions de Norvège, la recharge fonctionne mais pas la gestion de charge. La gestion de charge en schéma IT arrivera en 2027.",
 "L’ordre des phases a-t-il de l’importance ?",
 "Oui. Raccordez le LMC et les bornes avec le même ordre des phases (L1 sur L1, etc.), car les bornes changent de phase en fonction de la capacité disponible mesurée par le LMC. L’ordre peut être corrigé ensuite dans l’application.",
 "Puis-je chaîner l’Ethernet à travers la borne ?",

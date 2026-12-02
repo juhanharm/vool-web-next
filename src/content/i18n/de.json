@@ -778,7 +778,7 @@
 "Übertragen Sie den Standort in der App an den Eigentümer. Er legt Nutzer und Preise im VOOL Portal an.",
 "Vor dem Angebot wissen",
 "Welche Netzformen werden unterstützt?",
-"TN-Netze. In IT-Netzen, wie sie in Teilen Norwegens üblich sind, funktioniert das Laden, das Lastmanagement jedoch nicht.",
+"TN-Netze. In IT-Netzen, wie sie in Teilen Norwegens üblich sind, funktioniert das Laden, das Lastmanagement jedoch nicht. Lastmanagement für IT-Netze folgt 2027.",
 "Spielt die Phasenfolge eine Rolle?",
 "Ja. Schließen Sie LMC und Wallboxen mit derselben Phasenfolge an (L1 an L1 usw.), denn die Wallboxen schalten die Phasen anhand der freien Leistung um, die der LMC misst. Die Reihenfolge lässt sich nachträglich in der App korrigieren.",
 "Kann ich Ethernet durch die Wallbox durchschleifen?",

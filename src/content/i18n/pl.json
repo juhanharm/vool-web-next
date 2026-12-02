@@ -778,7 +778,7 @@
 "Przekaż obiekt właścicielowi w aplikacji. Użytkowników i ceny doda on w VOOL Portal.",
 "Co wiedzieć przed wyceną",
 "Jakie układy sieci są obsługiwane?",
-"Układy TN. W układach IT, częstych w niektórych regionach Norwegii, ładowanie działa, ale zarządzanie mocą nie.",
+"Układy TN. W układach IT, częstych w niektórych regionach Norwegii, ładowanie działa, ale zarządzanie mocą nie. Zarządzanie mocą dla układów IT pojawi się w 2027 r.",
 "Czy kolejność faz ma znaczenie?",
 "Tak. Podłącz LMC i ładowarki z tą samą kolejnością faz (L1 do L1 i tak dalej), bo ładowarki przełączają fazy na podstawie wolnej mocy mierzonej przez LMC. Kolejność można później poprawić w aplikacji.",
 "Czy mogę poprowadzić Ethernet szeregowo przez ładowarkę?",

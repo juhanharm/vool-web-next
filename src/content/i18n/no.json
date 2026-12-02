@@ -778,7 +778,7 @@
 "Overfør anlegget til eieren i appen. Eieren legger til brukere og priser i VOOL Portal.",
 "Dette bør du vite før du gir tilbud",
 "Hvilke jordingssystemer støttes?",
-"TN-nett. På IT-nett, som er vanlig i deler av Norge, fungerer ladingen, men ikke laststyringen.",
+"TN-nett. På IT-nett, som er vanlig i deler av Norge, fungerer ladingen, men ikke laststyringen. Laststyring for IT-nett kommer i 2027.",
 "Har faserekkefølgen noe å si?",
 "Ja. Koble LMC-en og ladeboksene med samme faserekkefølge (L1 til L1 og så videre), fordi ladeboksene bytter fase ut fra den ledige kapasiteten LMC-en måler. Rekkefølgen kan rettes i appen etterpå.",
 "Kan jeg seriekoble Ethernet gjennom ladeboksen?",

@@ -778,7 +778,7 @@
 "Trasferisci il sito al proprietario nell’app. Sarà lui ad aggiungere utenti e prezzi nel VOOL Portal.",
 "Da sapere prima del preventivo",
 "Quali sistemi di messa a terra sono supportati?",
-"I sistemi TN. Nei sistemi IT, diffusi in alcune zone della Norvegia, la ricarica funziona ma la gestione del carico no.",
+"I sistemi TN. Nei sistemi IT, diffusi in alcune zone della Norvegia, la ricarica funziona ma la gestione del carico no. La gestione del carico per i sistemi IT arriverà nel 2027.",
 "L’ordine delle fasi conta?",
 "Sì. Collega l’LMC e le wallbox con lo stesso ordine delle fasi (L1 con L1 e così via), perché le wallbox cambiano fase in base alla potenza libera misurata dall’LMC. L’ordine si può correggere in seguito nell’app.",
 "Posso collegare l’Ethernet in cascata attraverso la wallbox?",

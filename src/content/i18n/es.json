@@ -778,7 +778,7 @@
 "Transfiere la instalación al propietario en la app. Él añade los usuarios y los precios en el VOOL Portal.",
 "Lo que debes saber antes de presupuestar",
 "¿Qué esquemas de conexión a tierra son compatibles?",
-"Los esquemas TN. En los esquemas IT, habituales en algunas zonas de Noruega, la recarga funciona, pero la gestión de carga no.",
+"Los esquemas TN. En los esquemas IT, habituales en algunas zonas de Noruega, la recarga funciona, pero la gestión de carga no. La gestión de carga para esquemas IT llegará en 2027.",
 "¿Importa el orden de las fases?",
 "Sí. Conecta el LMC y los cargadores con el mismo orden de fases (L1 con L1, etc.), porque los cargadores cambian de fase según la potencia libre que mide el LMC. El orden se puede corregir después en la app.",
 "¿Puedo encadenar Ethernet a través del cargador?",
