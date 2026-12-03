@@ -302,6 +302,11 @@ const { sections, lang } = Astro.props;
   .logo-row img[src$="amp-x-volt.svg"] { height: 54px; }
   .logo-row img { height: 38px; width: auto; max-width: 160px; object-fit: contain; filter: grayscale(1); opacity: .65; transition: filter .2s, opacity .2s; }
   .logo-row img:hover { filter: none; opacity: 1; }
+  @media (max-width: 760px) {
+    .logo-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px 20px; justify-items: center; }
+    .logo-row img { height: 24px; max-width: 100%; }
+    .logo-row img[src$="amp-x-volt.svg"] { height: 36px; }
+  }
   .cmp-wrap { overflow-x: auto; margin: 28px 0 12px; border-radius: 14px; background: linear-gradient(to right, #fff 30%, rgba(255,255,255,0)) left / 40px 100% no-repeat local, linear-gradient(to left, #fff 30%, rgba(255,255,255,0)) right / 40px 100% no-repeat local, linear-gradient(to left, rgba(0,0,0,.16), rgba(0,0,0,0)) right / 18px 100% no-repeat scroll, #fff; }
   .cmp { border-collapse: collapse; width: 100%; min-width: 760px; background: transparent; }
   .cmp th, .cmp td { padding: 14px 16px; border-bottom: 1px solid var(--line); text-align: left; font-weight: 400; font-size: .93rem; vertical-align: top; }
