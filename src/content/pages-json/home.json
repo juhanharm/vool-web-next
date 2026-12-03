@@ -207,6 +207,21 @@
           "name": "Amserv",
           "src": "/img/logos/amserv.svg",
           "w": 123
+        },
+        {
+          "name": "Goodyear",
+          "src": "/img/logos/partner/goodyear.png",
+          "w": 100
+        },
+        {
+          "name": "Euronics",
+          "src": "/img/logos/euronics.svg",
+          "w": 139
+        },
+        {
+          "name": "Utilitas",
+          "src": "/img/logos/utilitas.svg",
+          "w": 135
         }
       ]
     },
