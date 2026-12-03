@@ -66,6 +66,10 @@
           "src": "/img/logos/telia.svg"
         },
         {
+          "name": "Bolt",
+          "src": "/img/logos/bolt.svg"
+        },
+        {
           "name": "DPD",
           "src": "/img/logos/dpd.svg"
         },
@@ -136,6 +140,22 @@
         {
           "name": "AMP X VOLT",
           "src": "/img/logos/amp-x-volt.svg"
+        },
+        {
+          "name": "Thermo Fisher Scientific",
+          "src": "/img/logos/thermo-fisher.svg"
+        },
+        {
+          "name": "AEW Energie",
+          "src": "/img/logos/aew.svg"
+        },
+        {
+          "name": "Trisa",
+          "src": "/img/logos/trisa.svg"
+        },
+        {
+          "name": "Brink’s",
+          "src": "/img/logos/brinks.svg"
         }
       ]
     },
