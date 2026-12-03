@@ -446,6 +446,74 @@
             "lng": 25.5878
           }
         ]
+      },
+      {
+        "name": "Elemeks",
+        "website": "",
+        "phone": "",
+        "email": "elemeksinfo@gmail.com",
+        "installer": true,
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Tallinn, Estonia",
+            "lat": 59.4052,
+            "lng": 24.6721
+          }
+        ]
+      },
+      {
+        "name": "Janez",
+        "website": "https://janez.ee",
+        "phone": "",
+        "email": "",
+        "installer": true,
+        "wholesaler": false
+      },
+      {
+        "name": "Solar4you",
+        "website": "https://solar4you.ee",
+        "phone": "+372 5624 1235",
+        "email": "",
+        "installer": true,
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Liivametsa 6/1, Tallinn, Estonia",
+            "lat": 59.3866,
+            "lng": 24.7258
+          }
+        ]
+      },
+      {
+        "name": "Kvalio",
+        "website": "https://kvalio.ee",
+        "phone": "+372 5822 8421",
+        "email": "info@kvalio.ee",
+        "installer": true,
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Tartu, Estonia",
+            "lat": 58.378,
+            "lng": 26.729
+          }
+        ]
+      },
+      {
+        "name": "Ampere",
+        "website": "https://www.ampere.ee",
+        "phone": "+372 5770 2007",
+        "email": "info@ampere.ee",
+        "installer": true,
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Vesivärava 50, Tallinn, Estonia",
+            "lat": 59.4325,
+            "lng": 24.7793
+          }
+        ]
       }
     ]
   },
@@ -953,6 +1021,21 @@
         "email": "",
         "installer": true,
         "wholesaler": false
+      },
+      {
+        "name": "TOPELEC",
+        "website": "https://topelec.lu",
+        "phone": "+352 26 53 13 03",
+        "email": "topelec@pt.lu",
+        "installer": true,
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "252 Rue de Differdange, Soleuvre, Luxembourg",
+            "lat": 49.5221,
+            "lng": 5.9171
+          }
+        ]
       }
     ]
   },
@@ -1403,6 +1486,14 @@
             "lng": 11.7811
           }
         ]
+      },
+      {
+        "name": "Fyrstads EL",
+        "website": "https://fyrstadsel.se",
+        "phone": "+46 303 77 80 80",
+        "email": "info@fyrstadsel.se",
+        "installer": true,
+        "wholesaler": false
       }
     ]
   },
@@ -1446,6 +1537,51 @@
         "email": "",
         "installer": true,
         "wholesaler": false
+      },
+      {
+        "name": "Gasser Elektro-Unternehmung AG",
+        "website": "https://www.gasser-elektro.ch",
+        "phone": "+41 41 818 30 30",
+        "email": "",
+        "installer": true,
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Ibach, Switzerland",
+            "lat": 47.0123,
+            "lng": 8.6436
+          }
+        ]
+      },
+      {
+        "name": "Bütler Elektro Telecom AG",
+        "website": "https://buetler-elektro.ch",
+        "phone": "+41 56 677 70 10",
+        "email": "info@buetler-elektro.ch",
+        "installer": true,
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Pilatusstrasse 41, Muri, Switzerland",
+            "lat": 47.2588,
+            "lng": 8.3536
+          }
+        ]
+      },
+      {
+        "name": "SyEnergy AG",
+        "website": "https://syenergy.ch",
+        "phone": "+41 41 666 58 88",
+        "email": "info@syenergy.ch",
+        "installer": true,
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Eichli 31, Stans, Switzerland",
+            "lat": 46.9656,
+            "lng": 8.364
+          }
+        ]
       }
     ]
   }

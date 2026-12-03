@@ -46,6 +46,25 @@
       ]
     },
     {
+      "type": "cards",
+      "title": "Local contacts",
+      "cols": 2,
+      "items": [
+        {
+          "title": "Ken Sarapuu",
+          "text": "Estonia: apartment buildings and sales",
+          "href": "mailto:ken.sarapuu@vool.com",
+          "more": "ken.sarapuu@vool.com"
+        },
+        {
+          "title": "Grzegorz Cor",
+          "text": "Poland: market manager",
+          "href": "mailto:grzegorz.cor@vool.com",
+          "more": "grzegorz.cor@vool.com"
+        }
+      ]
+    },
+    {
       "type": "form",
       "form": "contact",
       "title": "Send us a message",
