@@ -1660,6 +1660,27 @@
 "ken.sarapuu@vool.com",
 "grzegorz.cor@vool.com",
 "Contattaci",
-"+372 5666 3339"
+"+372 5666 3339",
+"Un solo LMC Pro controlla tutte le stazioni di ricarica",
+"L’LMC Pro si installa nel quadro elettrico generale. Misura il carico totale dell’edificio in corrispondenza del fusibile principale e indica a ogni stazione quanta potenza può prelevare.",
+"Schema: un VOOL LMC Pro collegato al fusibile principale e a tutte le stazioni di ricarica",
+"Quadro elettrico generale",
+"Allacciamento alla rete",
+"Trasformatori di corrente",
+"misura ogni fase",
+"Rete mobile, WiFi o Ethernet",
+"Carichi dell’edificio",
+"100+ stazioni di ricarica",
+"Alimentazione",
+"Dati: Ethernet o CAN",
+"Ogni stazione ha il proprio cavo di alimentazione e il proprio interruttore",
+"Aggiungi stazioni in seguito senza modificare il quadro generale",
+"Risposte e risoluzione dei problemi",
+"Condizioni di garanzia e come ottenere assistenza",
+"Manuali di installazione e d’uso",
+"Domande comuni, risposte brevi",
+"Per i condomini",
+"Contatti vendite e assistenza",
+"Chi siamo"
 ]
 }

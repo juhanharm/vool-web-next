@@ -66,6 +66,31 @@
       ]
     },
     {
+      "type": "schematic",
+      "title": "One LMC Pro controls all the chargers",
+      "lead": "The LMC Pro sits in the main distribution board. It measures the building’s total load at the main fuse and tells each charger how much power it can take.",
+      "labels": {
+        "alt": "Schematic: one VOOL LMC Pro connected to the main fuse and to all the chargers",
+        "board": "Main distribution board",
+        "grid": "Grid connection",
+        "fuse": "Main fuse",
+        "ct": "Current transformers",
+        "lmcsub": "measures every phase",
+        "portal": "VOOL Portal",
+        "net": "Mobile internet, WiFi or Ethernet",
+        "loads": "Building loads",
+        "charger": "Charger",
+        "more": "100+ chargers",
+        "lpower": "Power",
+        "ldata": "Data: Ethernet or CAN",
+        "lmeas": "Measurement"
+      },
+      "points": [
+        "Each charger has its own power cable and circuit breaker",
+        "Add chargers later without changing the main board"
+      ]
+    },
+    {
       "type": "cards",
       "title": "Two models",
       "cols": 2,

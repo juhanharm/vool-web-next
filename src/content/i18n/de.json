@@ -1660,6 +1660,27 @@
 "ken.sarapuu@vool.com",
 "grzegorz.cor@vool.com",
 "Kontaktieren Sie uns",
-"+372 5666 3339"
+"+372 5666 3339",
+"Ein LMC Pro steuert alle Ladestationen",
+"Der LMC Pro sitzt in der Hauptverteilung. Er misst die Gesamtlast des Gebäudes an der Hauptsicherung und gibt jeder Ladestation vor, wie viel Leistung sie beziehen darf.",
+"Schema: ein VOOL LMC Pro, verbunden mit der Hauptsicherung und allen Ladestationen",
+"Hauptverteilung",
+"Netzanschluss",
+"Stromwandler",
+"misst jede Phase",
+"Mobilfunk, WLAN oder Ethernet",
+"Gebäudelasten",
+"100+ Ladestationen",
+"Strom",
+"Daten: Ethernet oder CAN",
+"Jede Ladestation hat eine eigene Zuleitung und einen eigenen Leitungsschutzschalter",
+"Ladestationen später ergänzen, ohne die Hauptverteilung zu ändern",
+"Antworten und Fehlerbehebung",
+"Garantiebedingungen und so erhalten Sie Hilfe",
+"Installations- und Bedienungsanleitungen",
+"Häufige Fragen, kurze Antworten",
+"Für Eigentümergemeinschaften",
+"Kontakte für Vertrieb und Support",
+"Wer wir sind"
 ]
 }

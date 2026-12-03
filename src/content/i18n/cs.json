@@ -1660,6 +1660,27 @@
 "ken.sarapuu@vool.com",
 "grzegorz.cor@vool.com",
 "Kontaktujte nás",
-"+372 5666 3339"
+"+372 5666 3339",
+"Jeden LMC Pro řídí všechny nabíječky",
+"LMC Pro je umístěn v hlavním rozvaděči. Měří celkové zatížení budovy u hlavního jističe a každé nabíječce určuje, kolik výkonu může odebírat.",
+"Schéma: jeden VOOL LMC Pro připojený k hlavnímu jističi a ke všem nabíječkám",
+"Hlavní rozvaděč",
+"Připojení k síti",
+"Proudové transformátory",
+"měří každou fázi",
+"Mobilní internet, WiFi nebo Ethernet",
+"Spotřebiče budovy",
+"100+ nabíječek",
+"Napájení",
+"Data: Ethernet nebo CAN",
+"Každá nabíječka má vlastní napájecí kabel a jistič",
+"Nabíječky přidáte později bez zásahu do hlavního rozvaděče",
+"Odpovědi a řešení potíží",
+"Záruční podmínky a jak získat pomoc",
+"Návody k instalaci a použití",
+"Časté dotazy, krátké odpovědi",
+"Pro společenství vlastníků",
+"Kontakty na prodej a podporu",
+"Kdo jsme"
 ]
 }

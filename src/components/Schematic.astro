@@ -1,0 +1,73 @@
+---
+// Wiring schematic: one LMC Pro in the main board measures the building and controls every charger.
+// Black lines carry power, orange lines carry data, the dashed line is the measurement.
+const { labels: L } = Astro.props;
+const chargers = [
+  { y: 112, label: `${L.charger} 1` },
+  { y: 172, label: `${L.charger} 2` },
+  { y: 232, label: `${L.charger} 3` },
+  { y: 322, label: L.more },
+];
+---
+<div class="sch-scroll">
+  <svg class="sch" viewBox="0 0 1000 440" role="img" aria-label={L.alt}>
+    <!-- main distribution board -->
+    <rect x="215" y="24" width="330" height="392" rx="14" class="board" />
+    <foreignObject x="231" y="34" width="298" height="30"><div class="cap">{L.board}</div></foreignObject>
+
+    <!-- power: grid → fuse → transformers → bus → loads and chargers -->
+    <path class="pw" d="M150 150H240 M390 150H612 M612 62V344 M612 62H700 M612 134H700 M612 194H700 M612 254H700 M612 344H700" />
+    <!-- data: LMC → chargers -->
+    <path class="dt" d="M505 300H650 M650 150V360 M650 150H700 M650 210H700 M650 270H700 M650 360H700" />
+    <!-- measurement: transformers → LMC -->
+    <path class="ms" d="M465 164V258" />
+    <!-- internet: LMC → portal -->
+    <path class="dt dash" d="M285 300H150" />
+
+    <circle cx="465" cy="150" r="14" class="ct" />
+    <circle cx="465" cy="150" r="5" class="ct-in" />
+    <foreignObject x="395" y="92" width="140" height="42"><div class="tag">{L.ct}</div></foreignObject>
+
+    <foreignObject x="20" y="112" width="130" height="76"><div class="box">{L.grid}</div></foreignObject>
+    <foreignObject x="240" y="112" width="150" height="76"><div class="box">{L.fuse}</div></foreignObject>
+    <foreignObject x="285" y="258" width="220" height="92"><div class="box lmc"><b>VOOL LMC Pro</b><span>{L.lmcsub}</span></div></foreignObject>
+    <foreignObject x="20" y="262" width="130" height="76"><div class="box cloud"><b>{L.portal}</b><span>{L.net}</span></div></foreignObject>
+
+    <foreignObject x="700" y="38" width="280" height="48"><div class="box loads">{L.loads}</div></foreignObject>
+    {chargers.map((c) => <foreignObject x="700" y={c.y} width="280" height="56"><div class="box">{c.label}</div></foreignObject>)}
+    <text x="840" y="306" class="dots" text-anchor="middle">⋮</text>
+  </svg>
+</div>
+<ul class="sch-legend small">
+  <li><i class="k pw"></i>{L.lpower}</li>
+  <li><i class="k dt"></i>{L.ldata}</li>
+  <li><i class="k ms"></i>{L.lmeas}</li>
+</ul>
+
+<style>
+  .sch-scroll { overflow-x: auto; margin-top: 28px; border-radius: var(--radius); background: var(--soft); }
+  .sch { display: block; width: 100%; min-width: 760px; height: auto; font-family: 'Poppins', system-ui, sans-serif; }
+  .board { fill: #fff; stroke: var(--line); stroke-width: 2; stroke-dasharray: 7 6; }
+  .pw, .dt, .ms { fill: none; stroke-width: 3; }
+  .pw { stroke: var(--ink); }
+  .dt { stroke: var(--orange); }
+  .dt.dash { stroke-dasharray: 3 6; stroke-linecap: round; }
+  .ms { stroke: var(--grey); stroke-dasharray: 6 5; }
+  .ct { fill: #fff; stroke: var(--ink); stroke-width: 3; }
+  .ct-in { fill: var(--orange); }
+  .dots { font-size: 26px; fill: var(--grey); }
+  .box, .cap, .tag { box-sizing: border-box; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; line-height: 1.2; color: var(--ink); }
+  .box { background: #fff; border: 2px solid #b8b8b8; border-radius: 10px; padding: 4px 8px; overflow-wrap: anywhere; font-family: 'TWK Everett', 'Poppins', sans-serif; font-size: 15px; }
+  .box b { font-weight: 400; }
+  .box span { font-family: 'Poppins', sans-serif; font-size: 12px; color: var(--grey); margin-top: 3px; }
+  .box.lmc { background: var(--orange-btn); border-color: var(--orange-btn); color: #fff; font-size: 18px; }
+  .box.lmc span { color: var(--cream-deep); }
+  .box.loads { background: var(--cream); border-color: #f9c4ab; }
+  .cap { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--grey); }
+  .tag { font-size: 12px; color: var(--grey); justify-content: flex-end; }
+  .sch-legend { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 28px; padding: 0; margin: 14px 0 0; color: var(--grey); }
+  .sch-legend li { display: flex; align-items: center; gap: 10px; }
+  .k { display: inline-block; width: 30px; height: 0; border-top: 3px solid var(--ink); }
+  .k.dt { border-color: var(--orange); }
+  .k.ms { border-top: 3px dashed var(--grey); }
+</style>

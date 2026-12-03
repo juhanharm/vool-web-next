@@ -12,6 +12,7 @@ import NightCharge from './NightCharge.astro';
 import CostCompare from './CostCompare.astro';
 import LoadDemo from './LoadDemo.astro';
 import SolarDemo from './SolarDemo.astro';
+import Schematic from './Schematic.astro';
 import { posts, blogIndex, dateKey } from '../content/site';
 
 // Latest articles for the "news" block: only articles less than a year old.
@@ -200,6 +201,14 @@ const { sections, lang } = Astro.props;
       <section class:list={['section', { soft: s.soft }]} id={s.id}><div class="wrap">
         <h2>{s.title}</h2>{s.lead && <p class="lead" style="margin-bottom:28px">{s.lead}</p>}
         <LoadDemo labels={s.labels} />
+      </div></section>
+    )}
+
+    {s.type === 'schematic' && (
+      <section class:list={['section', { soft: s.soft }]} id={s.id}><div class="wrap">
+        <h2>{s.title}</h2>{s.lead && <p class="lead">{s.lead}</p>}
+        <Schematic labels={s.labels} />
+        {s.points && <ul class="checks fig-points">{s.points.map((x: string) => <li>{x}</li>)}</ul>}
       </div></section>
     )}
 

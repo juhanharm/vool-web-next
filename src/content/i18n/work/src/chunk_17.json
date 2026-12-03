@@ -1,4 +1,25 @@
 [
  "Contact us",
- "+372 5666 3339"
+ "+372 5666 3339",
+ "One LMC Pro controls all the chargers",
+ "The LMC Pro sits in the main distribution board. It measures the building’s total load at the main fuse and tells each charger how much power it can take.",
+ "Schematic: one VOOL LMC Pro connected to the main fuse and to all the chargers",
+ "Main distribution board",
+ "Grid connection",
+ "Current transformers",
+ "measures every phase",
+ "Mobile internet, WiFi or Ethernet",
+ "Building loads",
+ "100+ chargers",
+ "Power",
+ "Data: Ethernet or CAN",
+ "Each charger has its own power cable and circuit breaker",
+ "Add chargers later without changing the main board",
+ "Answers and troubleshooting",
+ "Warranty terms and how to get help",
+ "Installation and user guides",
+ "Common questions, short answers",
+ "For apartment associations",
+ "Sales and support contacts",
+ "Who we are"
 ]
