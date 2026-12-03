@@ -993,6 +993,54 @@
         "email": "",
         "installer": true,
         "wholesaler": false
+      },
+      {
+        "name": "GreenUp",
+        "website": "https://greenup.lt",
+        "phone": "",
+        "email": "",
+        "installer": true,
+        "wholesaler": false
+      },
+      {
+        "name": "NASK",
+        "website": "https://nask.lt",
+        "phone": "",
+        "email": "",
+        "installer": true,
+        "wholesaler": false
+      },
+      {
+        "name": "Litsol",
+        "website": "https://litsol.lt",
+        "phone": "",
+        "email": "",
+        "installer": true,
+        "wholesaler": false
+      },
+      {
+        "name": "Unosol",
+        "website": "https://unosol.lt",
+        "phone": "",
+        "email": "",
+        "installer": true,
+        "wholesaler": false
+      },
+      {
+        "name": "Žalias pulsas",
+        "website": "https://zaliaspulsas.lt",
+        "phone": "",
+        "email": "",
+        "installer": true,
+        "wholesaler": false
+      },
+      {
+        "name": "NRGY",
+        "website": "https://nrgy.lt",
+        "phone": "",
+        "email": "",
+        "installer": true,
+        "wholesaler": false
       }
     ]
   },
