@@ -157,45 +157,15 @@
       ]
     },
     {
-      "type": "table",
+      "type": "links",
       "title": "Who installs",
       "lead": "VOOL makes the chargers, the load management and the software. Installation is done by local partners.",
-      "head": [
-        "Country",
-        "Site",
-        "Installation partner"
-      ],
-      "rows": [
+      "items": [
         {
-          "cells": [
-            "Estonia",
-            "Apartment buildings and offices",
-            "Elemeks, Diotech"
-          ]
-        },
-        {
-          "cells": [
-            "Estonia",
-            "Private homes",
-            "Hepa Elekter"
-          ]
-        },
-        {
-          "cells": [
-            "Finland",
-            "All sites",
-            "EV Lataus"
-          ]
-        },
-        {
-          "cells": [
-            "Other countries",
-            "All sites",
-            "See the partner list on the where-to-buy page"
-          ]
+          "label": "Find an installer",
+          "href": "/where-to-buy/"
         }
-      ],
-      "note": "Already have an electrician? Any qualified installer can install VOOL. The manuals are on our product manuals page."
+      ]
     },
     {
       "type": "cards",

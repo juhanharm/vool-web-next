@@ -16,13 +16,8 @@ export const projectSteps = { type: 'steps', soft: true, title: 'How a project r
   { title: 'Support for the life of the system', text: 'Remote diagnostics, software updates and a 5-year warranty on the chargers.' },
 ] };
 
-export const installers = { type: 'table', title: 'Who installs', lead: 'VOOL makes the chargers, the load management and the software. Installation is done by local partners.',
-  head: ['Country', 'Site', 'Installation partner'], rows: [
-    ['Estonia', 'Apartment buildings and offices', 'Elemeks, Diotech'],
-    ['Estonia', 'Private homes', 'Hepa Elekter'],
-    ['Finland', 'All sites', 'EV Lataus'],
-    ['Other countries', 'All sites', 'See the partner list on the where-to-buy page'],
-  ], note: 'Already have an electrician? Any qualified installer can install VOOL. The manuals are on our product manuals page.' };
+export const installers = { type: 'links', title: 'Who installs', lead: 'VOOL makes the chargers, the load management and the software. Installation is done by local partners.',
+  items: [{ label: 'Find an installer', href: '/where-to-buy/' }] };
 
 export const commercialPages: Record<string, any> = {
   '/get-a-quote/': {
