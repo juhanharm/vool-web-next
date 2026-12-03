@@ -58,16 +58,48 @@
           "src": "/img/logos/omniva.webp"
         },
         {
-          "name": "Hansabuss",
-          "src": "/img/logos/hansabuss.webp"
+          "name": "Tallinn Airport",
+          "src": "/img/logos/tallinn-airport.svg"
+        },
+        {
+          "name": "Telia",
+          "src": "/img/logos/telia.svg"
+        },
+        {
+          "name": "DPD",
+          "src": "/img/logos/dpd.svg"
+        },
+        {
+          "name": "DSV",
+          "src": "/img/logos/dsv.svg"
+        },
+        {
+          "name": "Alexela",
+          "src": "/img/logos/alexela.svg"
+        },
+        {
+          "name": "Elering",
+          "src": "/img/logos/elering.svg"
+        },
+        {
+          "name": "Heidelberg Materials",
+          "src": "/img/logos/heidelberg-materials.svg"
+        },
+        {
+          "name": "AkzoNobel",
+          "src": "/img/logos/akzonobel.svg"
         },
         {
           "name": "Europcar",
           "src": "/img/logos/europcar.webp"
         },
         {
-          "name": "Alexela",
-          "src": "/img/logos/alexela.svg"
+          "name": "Hansabuss",
+          "src": "/img/logos/hansabuss.webp"
+        },
+        {
+          "name": "Paulig",
+          "src": "/img/logos/paulig.svg"
         }
       ]
     },
