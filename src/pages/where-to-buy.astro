@@ -78,7 +78,14 @@ const total = countries.reduce((n, c) => n + c.partners.length, 0);
   const BY_LANG: Record<string, string> = { et: 'Estonia', lv: 'Latvia', lt: 'Lithuania', fi: 'Finland', sv: 'Sweden', nb: 'Norway', no: 'Norway', da: 'Denmark', de: 'Germany', pl: 'Poland', pt: 'Portugal', fr: 'France', it: 'Italy', es: 'Spain', sk: 'Slovakia', nl: 'Netherlands', is: 'Iceland', cs: 'Czech Republic', hu: 'Hungary', el: 'Greece', tr: 'Turkey' };
   const BY_REGION: Record<string, string> = { EE: 'Estonia', LV: 'Latvia', LT: 'Lithuania', FI: 'Finland', SE: 'Sweden', NO: 'Norway', DK: 'Denmark', DE: 'Germany', AT: 'Austria', CH: 'Switzerland', PL: 'Poland', PT: 'Portugal', FR: 'France', IT: 'Italy', ES: 'Spain', SK: 'Slovakia', NL: 'Netherlands', BE: 'Belgium', LU: 'Luxembourg', IS: 'Iceland', CZ: 'Czech Republic', IE: 'Ireland', GB: 'United Kingdom' };
   const [l, r] = (navigator.language || '').split('-');
-  const guess = BY_REGION[(r || '').toUpperCase()] || BY_LANG[l];
+  // The site language the visitor came from (/et/..., /lt/...) wins over the browser setting.
+  let site = '';
+  try {
+    const ref = document.referrer ? new URL(document.referrer) : null;
+    if (ref && ref.host === location.host) { site = (ref.pathname.match(/^\/([a-z]{2})\//) || [])[1] || 'en'; sessionStorage.setItem('vool-site-lang', site); }
+    else site = sessionStorage.getItem('vool-site-lang') || '';
+  } catch {}
+  const guess = BY_LANG[site] || (site === 'en' ? '' : BY_REGION[(r || '').toUpperCase()] || BY_LANG[l]);
   if (guess && [...sel.options].some((o) => o.value === guess)) { sel.value = guess; state.country = guess; apply(); }
   const type = new URLSearchParams(location.search).get('type');
   apply();
