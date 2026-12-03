@@ -8,7 +8,14 @@
         "phone": "+41 62 832 42 40",
         "email": "e-mobility@partino.ch",
         "installer": false,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Industriestrasse 23, 5036 Oberentfelden, Switzerland",
+            "lat": 47.35634,
+            "lng": 8.05671
+          }
+        ]
       }
     ]
   },
@@ -21,7 +28,14 @@
         "phone": "+372 580 91130",
         "email": "lasna@akukeskus.eu",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "J. Smuuli tee 43, Tallinn, Estonia",
+            "lat": 59.42776,
+            "lng": 24.83891
+          }
+        ]
       },
       {
         "name": "Akukeskus Tallinn, Mustamäe",
@@ -29,7 +43,14 @@
         "phone": "+372 6 556 321",
         "email": "tallinn@akukeskus.eu",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Akadeemia tee 40, Tallinn, Estonia",
+            "lat": 59.39893,
+            "lng": 24.6628
+          }
+        ]
       },
       {
         "name": "Akukeskus Tartu",
@@ -37,7 +58,14 @@
         "phone": "+372 5546464",
         "email": "tartu@akukeskus.eu",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Aardla 23/2, Tartu, Estonia",
+            "lat": 58.35481,
+            "lng": 26.71587
+          }
+        ]
       },
       {
         "name": "Alexela",
@@ -45,7 +73,19 @@
         "phone": "+372 629 0000",
         "email": "alexela@alexela.ee",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Roseni 11, 10111 Tallinn",
+            "lat": 59.43928,
+            "lng": 24.75548
+          },
+          {
+            "address": "Audēju iela 15-4, Central District, Riga, LV-1050, Latvia",
+            "lat": 56.94724,
+            "lng": 24.11265
+          }
+        ]
       },
       {
         "name": "Diotech",
@@ -53,7 +93,19 @@
         "phone": "+372 5159938",
         "email": "info@diotech.ee",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Lõõtsa 2a, 11415 Tallinn, Estonia",
+            "lat": 59.42286,
+            "lng": 24.80152
+          },
+          {
+            "address": "Riia tänav 181a, Tartu, Estonia",
+            "lat": 58.35592,
+            "lng": 26.67985
+          }
+        ]
       },
       {
         "name": "Eleväli",
@@ -61,7 +113,14 @@
         "phone": "+372 5620 2992",
         "email": "taavi@elevali.ee",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Tallinna 58, Viljandi, Viljandi maakond, Estonia",
+            "lat": 58.36752,
+            "lng": 25.59793
+          }
+        ]
       },
       {
         "name": "Energiakaubamaja",
@@ -69,7 +128,14 @@
         "phone": "+372 5332 0533",
         "email": "info@energiakaubamaja.ee",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Kadaka tee 181, 12618, Tallinn",
+            "lat": 59.40199,
+            "lng": 24.65353
+          }
+        ]
       },
       {
         "name": "Erlin",
@@ -77,7 +143,14 @@
         "phone": "+372 51 79 291",
         "email": "info@erlin.ee",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Vägiheina tee 52, Maardu, Harju County, Estonia",
+            "lat": 59.47296,
+            "lng": 24.9279
+          }
+        ]
       },
       {
         "name": "E-Service",
@@ -85,7 +158,14 @@
         "phone": "+372 670 1066",
         "email": "info@eservice.ee",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Salve 2a, Tallinn, Estonia",
+            "lat": 59.38157,
+            "lng": 24.66009
+          }
+        ]
       },
       {
         "name": "EV Power",
@@ -93,7 +173,14 @@
         "phone": "+372 5460 0580",
         "email": "evpower@evpower.ee",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Vana-Tartu mnt 79a, Peetri, Estonia",
+            "lat": 59.3865,
+            "lng": 24.8105
+          }
+        ]
       },
       {
         "name": "FirstEV",
@@ -101,7 +188,14 @@
         "phone": "+372 69 91620",
         "email": "info@firstev.ee",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Lõõtsa 12, Tallinn, Estonia",
+            "lat": 59.41957,
+            "lng": 24.80185
+          }
+        ]
       },
       {
         "name": "Hepa Elekter OÜ",
@@ -109,7 +203,14 @@
         "phone": "+372 5666 2359",
         "email": "hepaelekter@gmail.com",
         "installer": true,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "A. H. Tammsaare tee 47, Tallinn, Estonia",
+            "lat": 59.40165,
+            "lng": 24.71616
+          }
+        ]
       },
       {
         "name": "Kadakas OÜ",
@@ -117,7 +218,14 @@
         "phone": "+372 5620 3831",
         "email": "tarmo@kadakas.ee",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Tallinna maantee 73, Uuemõisa, Lääne County, Estonia",
+            "lat": 58.93889,
+            "lng": 23.57214
+          }
+        ]
       },
       {
         "name": "Kodulaadija.ee",
@@ -125,7 +233,14 @@
         "phone": "+372 5623 6556",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Lauliku 2b, Tallinn, Estonia",
+            "lat": 59.38085,
+            "lng": 24.6577
+          }
+        ]
       },
       {
         "name": "Onninen",
@@ -133,7 +248,54 @@
         "phone": "+372 610 5550",
         "email": "klienditugi@onninen.com",
         "installer": false,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Linda 15c, 41536 Jõhvi",
+            "lat": 59.36382,
+            "lng": 27.43473
+          },
+          {
+            "address": "Vahtra 5, 21003 Narva",
+            "lat": 59.37878,
+            "lng": 28.15898
+          },
+          {
+            "address": "Kirsi 48, 80010 Pärnu",
+            "lat": 58.40412,
+            "lng": 24.50894
+          },
+          {
+            "address": "Taevavärava Tee 2, 75301 Rae vald",
+            "lat": 59.36382,
+            "lng": 24.89182
+          },
+          {
+            "address": "Erika 14, 10416 Tallinn",
+            "lat": 59.45701,
+            "lng": 24.71672
+          },
+          {
+            "address": "Betooni 6/2, 13816 Tallinn",
+            "lat": 59.42543,
+            "lng": 24.84888
+          },
+          {
+            "address": "Kadaka Tee 42b, 12915 Tallinn",
+            "lat": 59.41608,
+            "lng": 24.67481
+          },
+          {
+            "address": "Tehnika 30, 50104 Tartu",
+            "lat": 58.34771,
+            "lng": 26.74529
+          },
+          {
+            "address": "Valdmäe Põik 2, 76406 Tänassilma",
+            "lat": 59.34402,
+            "lng": 24.62679
+          }
+        ]
       },
       {
         "name": "Places & Phases OÜ",
@@ -141,7 +303,14 @@
         "phone": "+371 2774 4375",
         "email": "martins@placenphase.lv",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Tornimäe tn 5, Tallinn, Estonia",
+            "lat": 59.43323,
+            "lng": 24.76097
+          }
+        ]
       },
       {
         "name": "Revolta.ee",
@@ -149,7 +318,14 @@
         "phone": "+372 5323 2362",
         "email": "revolta.ee@gmail.com",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Kurni tänav 16a, 11623 Tallinn, Estonia",
+            "lat": 59.38926,
+            "lng": 24.71628
+          }
+        ]
       },
       {
         "name": "Solarlink",
@@ -157,7 +333,14 @@
         "phone": "+372 5555 0788",
         "email": "teet.solarlink@gmail.com",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Riia mnt 13-2, Pärnu, Pärnu County, Estonia",
+            "lat": 58.38502,
+            "lng": 24.51356
+          }
+        ]
       },
       {
         "name": "TT Elekter",
@@ -165,7 +348,14 @@
         "phone": "+372 5359 5116",
         "email": "raido.teekel@tt-elekter.ee",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Jõe 42, Keila, Estonia",
+            "lat": 59.3111,
+            "lng": 24.4209
+          }
+        ]
       },
       {
         "name": "Tulipunane",
@@ -173,7 +363,14 @@
         "phone": "+372 5346 0035",
         "email": "info@saarevool.ee",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Tallinna 1, Kuressaare, Saare County, Estonia",
+            "lat": 58.25317,
+            "lng": 22.48463
+          }
+        ]
       },
       {
         "name": "Viru Energo",
@@ -181,7 +378,14 @@
         "phone": "+372 5626 6622",
         "email": "andres.meesak@viruev.ee",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Paul Kerese 11, Narva, Estonia",
+            "lat": 59.37482,
+            "lng": 28.18694
+          }
+        ]
       },
       {
         "name": "W.EG. EESTI",
@@ -189,7 +393,14 @@
         "phone": "",
         "email": "",
         "installer": false,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Suur-Sõjamäe põik 11, Tallinn, Estonia",
+            "lat": 59.42015,
+            "lng": 24.83673
+          }
+        ]
       },
       {
         "name": "EV Infra",
@@ -197,7 +408,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Laki 9a, Tallinn, Estonia",
+            "lat": 59.4179,
+            "lng": 24.6834
+          }
+        ]
       },
       {
         "name": "Kinema",
@@ -205,7 +423,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Kesk tee 23, Jüri, Estonia",
+            "lat": 59.3558,
+            "lng": 24.9024
+          }
+        ]
       },
       {
         "name": "Elelevi",
@@ -213,7 +438,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Reinu tee 18, Viljandi, Estonia",
+            "lat": 58.3645,
+            "lng": 25.5878
+          }
+        ]
       }
     ]
   },
@@ -226,7 +458,14 @@
         "phone": "+358 20 584 5365",
         "email": "sami.menyhart@ahlsell.fi",
         "installer": false,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Vihiojantie 1, Tampere, Finland",
+            "lat": 61.4769,
+            "lng": 23.7853
+          }
+        ]
       },
       {
         "name": "EV Lataus",
@@ -234,7 +473,14 @@
         "phone": "041 318 3836",
         "email": "ville@evlataus.fi",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Takamaanrinne 14, Tampere, Finland",
+            "lat": 61.43615,
+            "lng": 23.80492
+          }
+        ]
       },
       {
         "name": "Kotilaturi Finland Oy",
@@ -242,7 +488,14 @@
         "phone": "+358453325576",
         "email": "info@kotilaturi.fi",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Pehulantie 10, 32740 Keikyä, Sastamala, Finland",
+            "lat": 61.28396,
+            "lng": 22.70234
+          }
+        ]
       },
       {
         "name": "Laturiin",
@@ -250,7 +503,14 @@
         "phone": "010 200 1830",
         "email": "info@laturiin.fi",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Koivulantie 3, 90450 Kempele, Finland",
+            "lat": 64.8869,
+            "lng": 25.55993
+          }
+        ]
       },
       {
         "name": "LaturiX",
@@ -266,7 +526,14 @@
         "phone": "",
         "email": "",
         "installer": false,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Työpajankatu 12, Helsinki, Finland",
+            "lat": 60.18807,
+            "lng": 24.97828
+          }
+        ]
       },
       {
         "name": "Sähköasennus Ranta-Virta Oy",
@@ -274,7 +541,14 @@
         "phone": "040 734 2724",
         "email": "Jarkko.rantala@rantavirta.fi",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Irmelintie 1b, Vihti, Finland",
+            "lat": 60.41841,
+            "lng": 24.34541
+          }
+        ]
       },
       {
         "name": "Sähkö Uusimaa",
@@ -298,7 +572,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Hallamäenkuja 28, Turku, Finland",
+            "lat": 60.566,
+            "lng": 22.3698
+          }
+        ]
       }
     ]
   },
@@ -311,7 +592,14 @@
         "phone": "+41 62 832 42 40",
         "email": "e-mobility@partino.ch",
         "installer": false,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Industriestrasse 23, 5036 Oberentfelden, Switzerland",
+            "lat": 47.35634,
+            "lng": 8.05671
+          }
+        ]
       }
     ]
   },
@@ -337,7 +625,14 @@
         "phone": "+37060486024",
         "email": "mindaugas.karpauskas@accdistribution.eu",
         "installer": false,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Raudondvario pl. 131b, Kaunas, Kaunas City Municipality, Lithuania",
+            "lat": 54.90919,
+            "lng": 23.85123
+          }
+        ]
       },
       {
         "name": "Alexela",
@@ -345,7 +640,19 @@
         "phone": "+371 27 33 77 22",
         "email": "alexela@alexela.lv",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Roseni 11, 10111 Tallinn",
+            "lat": 59.43928,
+            "lng": 24.75548
+          },
+          {
+            "address": "Audēju iela 15-4, Central District, Riga, LV-1050, Latvia",
+            "lat": 56.94724,
+            "lng": 24.11265
+          }
+        ]
       },
       {
         "name": "KVIC",
@@ -353,7 +660,14 @@
         "phone": "+371 20002724",
         "email": "info@kvic.lv",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Annas Brigaderes iela 7, Rīga, Latvia",
+            "lat": 56.9501,
+            "lng": 24.192
+          }
+        ]
       },
       {
         "name": "MMX Energy",
@@ -361,7 +675,14 @@
         "phone": "+37126427797",
         "email": "info@mmxenergy.lv",
         "installer": true,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Antenas iela 3A, Zemgale Suburb, Riga, Latvia",
+            "lat": 56.91751,
+            "lng": 24.11331
+          }
+        ]
       },
       {
         "name": "Places & Phases",
@@ -377,7 +698,14 @@
         "phone": "+37122336760",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Braslas iela 22b, Vidzeme Suburb, Riga, Rīga, Latvia",
+            "lat": 56.95958,
+            "lng": 24.1651
+          }
+        ]
       },
       {
         "name": "SIA KVIC GROUP",
@@ -385,7 +713,14 @@
         "phone": "+371 20002724",
         "email": "info@kvic.lv",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Annas Brigaderes iela 7, Rīga, Latvia",
+            "lat": 56.9501,
+            "lng": 24.192
+          }
+        ]
       },
       {
         "name": "Elelevi",
@@ -401,7 +736,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Slocenes iela 4, Tukums, Latvia",
+            "lat": 56.9628,
+            "lng": 23.1748
+          }
+        ]
       },
       {
         "name": "IV Solar",
@@ -409,7 +751,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Jūras iela 5, Carnikava, Latvia",
+            "lat": 57.1301,
+            "lng": 24.2723
+          }
+        ]
       },
       {
         "name": "Sila Saule",
@@ -430,7 +779,14 @@
         "phone": "+37060486024",
         "email": "mindaugas.karpauskas@accdistribution.eu",
         "installer": false,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Raudondvario pl. 131b, Kaunas, Kaunas City Municipality, Lithuania",
+            "lat": 54.90919,
+            "lng": 23.85123
+          }
+        ]
       },
       {
         "name": "Chargein UAB",
@@ -438,7 +794,14 @@
         "phone": "+370 (655) 99998",
         "email": "info@chargein.lt",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Kauno gatvė 34, Vilnius, Vilnius City Municipality, Lithuania",
+            "lat": 54.66942,
+            "lng": 25.26224
+          }
+        ]
       },
       {
         "name": "Domanai, MB",
@@ -446,7 +809,14 @@
         "phone": "+370 660 11055",
         "email": "sun@domanai.lt",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Šiaurės prospektas 11, Klaipėda, Klaipeda City Municipality, Lithuania",
+            "lat": 55.72809,
+            "lng": 21.13774
+          }
+        ]
       },
       {
         "name": "Evioni UAB",
@@ -454,7 +824,14 @@
         "phone": "+370 (647) 70380",
         "email": "info@evioni.com",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Veiverių g. 134, Kaunas, 46359 Kaunas City Municipality, Lithuania",
+            "lat": 54.87367,
+            "lng": 23.89019
+          }
+        ]
       },
       {
         "name": "Ikrautas",
@@ -462,7 +839,14 @@
         "phone": "+370 647 00009",
         "email": "info@ikrautas.lt",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Ozo g. 3-5, Vilnius, Vilnius City Municipality, Lithuania",
+            "lat": 54.71497,
+            "lng": 25.28546
+          }
+        ]
       },
       {
         "name": "MB „Kontaktus“",
@@ -470,7 +854,14 @@
         "phone": "+370 640 60411",
         "email": "info@kontaktus.lt",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Žirmūnų verslo centras, Žirmūnų, Vilnius, 09120 Vilnius City Municipality, Lithuania",
+            "lat": 54.72516,
+            "lng": 25.29755
+          }
+        ]
       },
       {
         "name": "Places & Phases",
@@ -518,7 +909,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Uosio g. 8B, Kaunas, Lithuania",
+            "lat": 54.9153,
+            "lng": 23.9396
+          }
+        ]
       },
       {
         "name": "Energway",
@@ -539,7 +937,14 @@
         "phone": "+352 661 990 660",
         "email": "charge@ampxvolt.eu",
         "installer": true,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "4 Rue de Bitbourg, 1273 Hamm, Luxembourg",
+            "lat": 49.61183,
+            "lng": 6.16821
+          }
+        ]
       },
       {
         "name": "WES",
@@ -560,7 +965,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Triq L- Irmigg, Msida, Malta",
+            "lat": 35.89502,
+            "lng": 14.48727
+          }
+        ]
       }
     ]
   },
@@ -573,7 +985,14 @@
         "phone": "+47 95 04 02 27",
         "email": "post@enokgrossisten.no",
         "installer": false,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Gjellebekkstubben 10, 3420 Lierskogen, Norway",
+            "lat": 59.9279,
+            "lng": 10.78914
+          }
+        ]
       },
       {
         "name": "Pay N Charge Norge AS",
@@ -581,7 +1000,14 @@
         "phone": "+4792091926",
         "email": "Victor@payncharge.as",
         "installer": true,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Pilestredet 55e, 0350 Oslo, Norway",
+            "lat": 59.92296,
+            "lng": 10.73178
+          }
+        ]
       }
     ]
   },
@@ -594,7 +1020,14 @@
         "phone": "+48 503 941 872",
         "email": "biuro@acev.pl",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "29 Grudnia 4A, Nowe Skalmierzyce, Poland",
+            "lat": 51.71129,
+            "lng": 17.9975
+          }
+        ]
       },
       {
         "name": "Elektryka Od A do Z Michał Bąk",
@@ -602,7 +1035,14 @@
         "phone": "+48 508 325 834",
         "email": "kontakt@ladujEV.pl",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Kasztanowa 9/lokal 23, Gdańsk, Poland",
+            "lat": 54.40377,
+            "lng": 18.66072
+          }
+        ]
       },
       {
         "name": "eSparks.pl",
@@ -610,7 +1050,14 @@
         "phone": "48 453 402 222",
         "email": "info@esparks.pl",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Karola Borowieckiego 3/24, Łódź, Poland",
+            "lat": 51.74953,
+            "lng": 19.57581
+          }
+        ]
       },
       {
         "name": "Evelutions",
@@ -618,7 +1065,14 @@
         "phone": "+48 666 310 796",
         "email": "Biuro@evelutions.com.pl",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Marka 9, Kalisz, Poland",
+            "lat": 51.72441,
+            "lng": 18.10561
+          }
+        ]
       },
       {
         "name": "EVLOP Sp. z o.o.",
@@ -626,7 +1080,14 @@
         "phone": "",
         "email": "kontakt@evlop.pl",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Święty Marcin 29/8, 61-806 Poznań, Poland",
+            "lat": 52.4061,
+            "lng": 16.92587
+          }
+        ]
       },
       {
         "name": "Firma Handlowo - Usługowa \"BATLAMP 2\" Michał SZUBARTOWSKI",
@@ -634,7 +1095,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Street: ul. Osiedle Zacisze, nr 1, 72-420",
+            "lat": 54.02547,
+            "lng": 14.77497
+          }
+        ]
       },
       {
         "name": "GreenKick Sp. z o.o.",
@@ -642,7 +1110,14 @@
         "phone": "",
         "email": "kontakt@greenkick.com.pl",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Antoniego Słonimskiego 2/3, 50-304 Wrocław, Polska",
+            "lat": 51.12839,
+            "lng": 17.04558
+          }
+        ]
       },
       {
         "name": "Greto Polska Sp. z o.o.",
@@ -650,7 +1125,14 @@
         "phone": "+48 882 557 266",
         "email": "a.bochan@greto.com.pl",
         "installer": false,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Legionów 112/21, 81-378 Gdynia, Poland",
+            "lat": 54.4918,
+            "lng": 18.54262
+          }
+        ]
       },
       {
         "name": "GRUPA INSTA sp. z o.o.",
@@ -658,7 +1140,14 @@
         "phone": "667447800",
         "email": "biuro@grupainsta.pl",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Mechaników 15, Gliwice, Poland",
+            "lat": 50.35673,
+            "lng": 18.61699
+          }
+        ]
       },
       {
         "name": "INFUSE ENERGY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
@@ -666,7 +1155,14 @@
         "phone": "786270344",
         "email": "infuse.energy@op.pl",
         "installer": false,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Św. Marcina 144, Marcyporęba, Poland",
+            "lat": 49.93959,
+            "lng": 19.59457
+          }
+        ]
       },
       {
         "name": "INFUSE ENERGY Sp. z o.o.",
@@ -674,7 +1170,14 @@
         "phone": "+48 786 270 344",
         "email": "infuse.energy@op.pl",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "św. Marcina, 34-114 Marcyporęba, Poland",
+            "lat": 49.93947,
+            "lng": 19.59522
+          }
+        ]
       },
       {
         "name": "PowerPlug",
@@ -682,7 +1185,14 @@
         "phone": "+48730882967",
         "email": "kontakt@powerplug.pl",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Małe Błonia 57, Szczecin, Poland",
+            "lat": 53.4722,
+            "lng": 14.56418
+          }
+        ]
       },
       {
         "name": "Rayhold Energia Sp. Z o.o",
@@ -690,7 +1200,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Piastowska 44C, 30-070 Kraków",
+            "lat": 50.0735,
+            "lng": 19.90494
+          }
+        ]
       },
       {
         "name": "REVON ENERGY Sp. z o.o",
@@ -698,7 +1215,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Bracka 28a, 40-858 Katowice, Polska",
+            "lat": 50.26844,
+            "lng": 18.99183
+          }
+        ]
       },
       {
         "name": "Solutions 30 Telecom Sp. z o.o.",
@@ -706,7 +1230,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Terespolska 12, 08-106 Zbuczyn, Siedlce County, Poland",
+            "lat": 52.08773,
+            "lng": 22.44142
+          }
+        ]
       },
       {
         "name": "Stan Energia Polska",
@@ -714,7 +1245,14 @@
         "phone": "",
         "email": "info@stanenergiapolska.pl",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Plac Na Stawach 1, Kraków, Poland",
+            "lat": 50.05495,
+            "lng": 19.92158
+          }
+        ]
       }
     ]
   },
@@ -727,7 +1265,14 @@
         "phone": "+351 244 870 700",
         "email": "info@ibcharge.pt",
         "installer": true,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Rua das Flores 214, 2400-016 Leiria, Portugal",
+            "lat": 39.75197,
+            "lng": -8.86682
+          }
+        ]
       },
       {
         "name": "Socilux",
@@ -735,7 +1280,14 @@
         "phone": "+351 911 752 651",
         "email": "geral@socilux.pt",
         "installer": false,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Rua Casal do Cego, Marrazes, Portugal",
+            "lat": 39.76753,
+            "lng": -8.79278
+          }
+        ]
       },
       {
         "name": "IBFlock",
@@ -743,7 +1295,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Rua das Flores 214, Leiria, Portugal",
+            "lat": 39.7758,
+            "lng": -8.8257
+          }
+        ]
       },
       {
         "name": "UCharge",
@@ -751,7 +1310,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Av. Dom João I 709, Rio Tinto, Portugal",
+            "lat": 41.1686,
+            "lng": -8.5519
+          }
+        ]
       }
     ]
   },
@@ -764,7 +1330,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Pod brehmi 4, Karlova Ves, Slovakia",
+            "lat": 48.17453,
+            "lng": 17.06109
+          }
+        ]
       },
       {
         "name": "Voltarea",
@@ -772,7 +1345,14 @@
         "phone": "+421 951 966 081",
         "email": "info@voltarea.sk",
         "installer": true,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Záhumenská 377, 900 50 Kráľová pri Senci, Slovakia",
+            "lat": 48.1947,
+            "lng": 17.44966
+          }
+        ]
       }
     ]
   },
@@ -785,7 +1365,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Goteborg, Sweden",
+            "lat": 57.70887,
+            "lng": 11.97456
+          }
+        ]
       },
       {
         "name": "PayNCharge",
@@ -793,7 +1380,14 @@
         "phone": "010-585 84 00",
         "email": "info@payncharge.se",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Flygfältsgatan 28, 423 37 Torslanda, Sweden",
+            "lat": 57.71033,
+            "lng": 11.78478
+          }
+        ]
       },
       {
         "name": "VP SalesTech",
@@ -801,7 +1395,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Flygfältsgatan 28, Torslanda, Sweden",
+            "lat": 57.7089,
+            "lng": 11.7811
+          }
+        ]
       }
     ]
   },
@@ -814,7 +1415,14 @@
         "phone": "+41 62 832 42 40",
         "email": "e-mobility@partino.ch",
         "installer": false,
-        "wholesaler": true
+        "wholesaler": true,
+        "locations": [
+          {
+            "address": "Industriestrasse 23, 5036 Oberentfelden, Switzerland",
+            "lat": 47.35634,
+            "lng": 8.05671
+          }
+        ]
       },
       {
         "name": "AEW Energie",
@@ -822,7 +1430,14 @@
         "phone": "",
         "email": "",
         "installer": true,
-        "wholesaler": false
+        "wholesaler": false,
+        "locations": [
+          {
+            "address": "Aarau, Switzerland",
+            "lat": 47.3927,
+            "lng": 8.0444
+          }
+        ]
       },
       {
         "name": "EN-CO",

@@ -26,12 +26,13 @@ const total = countries.reduce((n, c) => n + c.partners.length, 0);
           <h2>{c.country}</h2>
           <div class="grid c3">
             {c.partners.map((p) => (
-              <div class="card partner" data-installer={String(p.installer)} data-wholesaler={String(p.wholesaler)}>
+              <div class="card partner" data-installer={String(p.installer)} data-wholesaler={String(p.wholesaler)} data-pname={p.name} data-locs={JSON.stringify(((p as any).locations ?? []).map((l: any) => [l.lat, l.lng, l.address]))}>
                 <h3>{p.name}</h3>
                 <p class="tags">{p.installer && <span class="badge">Installer</span>} {p.wholesaler && <span class="badge">Wholesaler</span>}</p>
                 {p.website && <a href={p.website} rel="noopener" aria-label={`${p.name} website`}>{p.website.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]} ↗</a>}
                 {p.phone && <a href={`tel:${p.phone.replace(/\s/g, '')}`}>{p.phone}</a>}
                 {p.email && <a href={`mailto:${p.email}`}>{p.email}</a>}
+                {((p as any).locations ?? []).map((l: any) => <span class="addr">{l.address}</span>)}
               </div>
             ))}
           </div>
@@ -50,6 +51,7 @@ const total = countries.reduce((n, c) => n + c.partners.length, 0);
 
 <script>
   const state = { filter: 'all', country: '', q: '' };
+  let refit = () => {};
   const apply = () => {
     document.querySelectorAll<HTMLElement>('.country').forEach((c) => {
       let shown = 0;
@@ -61,6 +63,7 @@ const total = countries.reduce((n, c) => n + c.partners.length, 0);
       // With every country on screen, show six per country until asked for more.
       c.classList.toggle('short', state.country === '' && !state.q && !c.dataset.all);
     });
+    refit();
   };
   document.querySelectorAll<HTMLButtonElement>('[data-filter]').forEach((b) => b.addEventListener('click', () => {
     state.filter = b.dataset.filter!;
@@ -81,8 +84,7 @@ const total = countries.reduce((n, c) => n + c.partners.length, 0);
   apply();
   if (type) document.querySelector<HTMLButtonElement>(`[data-filter="${type}"]`)?.click();
 
-  // Map: one marker per country, sized by the number of partners. The list below works without it.
-  const CENTRES: Record<string, [number, number]> = { Austria: [47.6, 14.1], Belgium: [50.6, 4.6], Croatia: [45.1, 15.2], 'Czech Republic': [49.8, 15.5], Denmark: [56.0, 9.5], Estonia: [58.7, 25.5], Finland: [62.0, 26.0], France: [46.6, 2.4], Germany: [51.0, 10.3], Greece: [39.0, 22.0], Hungary: [47.2, 19.4], Iceland: [64.9, -18.6], Ireland: [53.2, -8.0], Italy: [42.8, 12.5], Latvia: [56.9, 24.6], Lithuania: [55.3, 23.9], Luxembourg: [49.8, 6.1], Malta: [35.9, 14.4], Netherlands: [52.2, 5.3], Norway: [61.0, 9.0], Poland: [52.0, 19.3], Portugal: [39.6, -8.0], Slovakia: [48.7, 19.5], Slovenia: [46.1, 14.8], Spain: [40.2, -3.6], Sweden: [60.5, 15.5], Switzerland: [46.8, 8.2], 'United Kingdom': [53.5, -1.8] };
+  // Map: one pin per partner business address. Partners without a known address appear in the list only.
   const mapEl = document.getElementById('map')!;
   const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css'; document.head.append(css);
   const js = document.createElement('script'); js.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
@@ -90,14 +92,28 @@ const total = countries.reduce((n, c) => n + c.partners.length, 0);
   js.onload = () => {
     const L = (window as any).L;
     const map = L.map(mapEl, { scrollWheelZoom: false }).setView([55, 12], 4);
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 8, attribution: '© OpenStreetMap contributors' }).addTo(map);
-    document.querySelectorAll<HTMLElement>('.country').forEach((c) => {
-      const at = CENTRES[c.dataset.name!]; if (!at) return;
-      const n = c.querySelectorAll('.partner').length;
-      L.circleMarker(at, { radius: 8 + Math.min(14, Math.sqrt(n) * 3), color: '#eb4e20', fillColor: '#eb4e20', fillOpacity: 0.85, weight: 0 })
-        .addTo(map).bindTooltip(`${c.dataset.name}: ${n}`)
-        .on('click', () => { sel.value = c.dataset.name!; state.country = sel.value; apply(); c.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 15, attribution: '© OpenStreetMap contributors' }).addTo(map);
+    const pins: { m: any; country: string; card: HTMLElement }[] = [];
+    document.querySelectorAll<HTMLElement>('.partner').forEach((card) => {
+      const country = card.closest<HTMLElement>('.country')!.dataset.name!;
+      (JSON.parse(card.dataset.locs || '[]') as [number, number, string][]).forEach(([lat, lng, address]) => {
+        const m = L.circleMarker([lat, lng], { radius: 7, color: '#fff', weight: 2, fillColor: '#eb4e20', fillOpacity: 0.95 }).addTo(map);
+        const tip = document.createElement('div'); const b = document.createElement('strong'); b.textContent = card.dataset.pname || ''; tip.append(b, document.createElement('br'), address);
+        m.bindTooltip(tip);
+        m.on('click', () => {
+          sel.value = country; state.country = country; card.closest<HTMLElement>('.country')!.dataset.all = '1'; apply();
+          card.scrollIntoView({ behavior: 'smooth', block: 'center' }); card.classList.add('hit'); setTimeout(() => card.classList.remove('hit'), 2200);
+        });
+        pins.push({ m, country, card });
+      });
     });
+    // Show only the pins of partners that are in the list right now, and zoom to them.
+    const fit = () => {
+      const shown = pins.filter((p) => !p.card.hidden && !p.card.closest<HTMLElement>('.country')!.hidden);
+      pins.forEach((p) => (shown.includes(p) ? p.m.addTo(map) : p.m.remove()));
+      if (shown.length) map.fitBounds(L.latLngBounds(shown.map((p) => p.m.getLatLng())).pad(0.25), { maxZoom: 11 });
+    };
+    refit = fit; fit();
   };
   document.head.append(js);
 </script>
@@ -118,6 +134,8 @@ const total = countries.reduce((n, c) => n + c.partners.length, 0);
   .country h2 { font-size: 1.5rem; margin-bottom: 16px; }
   .partner { display: flex; flex-direction: column; gap: 4px; padding: 22px; }
   .partner h3 { font-size: 1.1rem; margin: 0; }
+  .partner .addr { color: var(--grey); font-size: .86rem; padding-top: 6px; }
+  .partner.hit { box-shadow: 0 0 0 2px var(--orange-btn); transition: box-shadow .2s; }
   .partner a { color: var(--grey); text-decoration: none; font-size: .92rem; word-break: break-word; padding: 7px 0; }
   .partner a:first-of-type { color: var(--orange-text); font-weight: 500; }
   @media (max-width: 760px) { .partner a { padding: 11px 0; } .filters button, .filters select, .filters input[type=search] { min-height: 46px; } }
