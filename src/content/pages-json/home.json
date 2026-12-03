@@ -82,10 +82,6 @@
           "src": "/img/logos/alexela.svg"
         },
         {
-          "name": "Elering",
-          "src": "/img/logos/elering.svg"
-        },
-        {
           "name": "Ülemiste City",
           "src": "/img/logos/ulemiste-city.svg"
         },
@@ -104,10 +100,6 @@
         {
           "name": "RMK",
           "src": "/img/logos/rmk.svg"
-        },
-        {
-          "name": "Veho",
-          "src": "/img/logos/veho.svg"
         },
         {
           "name": "AkzoNobel",
@@ -132,6 +124,18 @@
         {
           "name": "Paulig",
           "src": "/img/logos/paulig.svg"
+        },
+        {
+          "name": "Partino",
+          "src": "/img/logos/partino.svg"
+        },
+        {
+          "name": "BDO",
+          "src": "/img/logos/partner/bdo.png"
+        },
+        {
+          "name": "AMP X VOLT",
+          "src": "/img/logos/amp-x-volt.svg"
         }
       ]
     },
