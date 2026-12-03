@@ -2,7 +2,7 @@
   "path": "/products/vool-lmc-s/",
   "title": "VOOL LMC S – load management for homes and small sites",
   "description": "Load management for up to four chargers. Measures with current clamps and is set up over Bluetooth in the VOOL App. From January 2027.",
-  "image": "/img/lmc-cabinet.webp",
+  "image": "/img/lmc-s.webp",
   "sections": [
     {
       "type": "hero",
@@ -27,7 +27,9 @@
         "Up to 4 chargers",
         "Current clamps",
         "Set up over Bluetooth"
-      ]
+      ],
+      "image": "/img/lmc-s.webp",
+      "alt": "VOOL LMC S"
     },
     {
       "type": "cards",
