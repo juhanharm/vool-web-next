@@ -1,0 +1,44 @@
+# VOOL
+
+> VOOL makes smart 22 kW AC chargers for electric cars, load management controllers and charging software that work as one system. The products are designed and made in Estonia by MultiCharge OÜ and sold in 15 countries through installers, resellers and wholesalers.
+
+The main idea: most buildings have more grid capacity than they use. VOOL measures the building's load in real time, per phase, and gives the spare capacity to the cars, moving each car to the least loaded phase. More chargers fit on the grid connection the building already has, without upgrading it.
+
+## Products
+
+- [VOOL Charger](https://www.vool.com/products/vool-charger/): AC wallbox, up to 22 kW three-phase with automatic phase switching, 6.5 m Type 2 cable, IP55 and IK10, −30 °C to +45 °C, mobile internet, WiFi, Ethernet and Bluetooth, OCPP 1.6 (OCPP 2.0.1 through the VOOL LMC), 5-year warranty. Front panel in black, aluminium or wood; wall or pole mounting. The casing and the charge controller are separate, so parking spaces can be prepared first and controllers added later.
+- VOOL Charger with ISO 15118: same charger, produced from December 2026, with ISO 15118-2 and ISO 15118-20 and Plug & Charge, as required by the EU AFIR rules for chargers installed from 1 January 2027. Bidirectional charging (V2G) follows as a firmware update in Q1 2027. Existing VOOL chargers can be upgraded by swapping the charge controller.
+- [VOOL LMC Pro](https://www.vool.com/products/vool-lmc/): load management controller for apartment buildings, offices and car parks. Dynamic load management per phase at several fuse levels (building, riser, sub-board), 100+ chargers, current clamps, Modbus TCP, runs locally without internet, solar charging.
+- [VOOL LMC S](https://www.vool.com/products/vool-lmc-s/): load management for houses and small sites with up to four chargers. Current clamps in the box, set up over Bluetooth in the VOOL App. Available from January 2027.
+- [VOOL Commercial Pole](https://www.vool.com/products/commercial-pole/): public charging pole with two 22 kW charging points, display, QR code payment, RFID and an optional MID meter.
+- [VOOL App](https://www.vool.com/products/vool-app/): free app for drivers. Charges in the cheapest hours using Nord Pool prices.
+- [VOOL Portal](https://www.vool.com/products/vool-portal/): web portal for site owners: users, prices, billing and reports. Works with OCPP 1.6 and 2.0.1 chargers of other brands too.
+
+## Who it is for
+
+- [Apartment buildings](https://www.vool.com/solutions/apartment-blocks/): shared infrastructure with load management, each owner pays for their own charger and electricity.
+- [Offices and workplaces](https://www.vool.com/solutions/workplace/)
+- [Homes](https://www.vool.com/solutions/ev-charger-for-home/)
+- [Fleets](https://www.vool.com/solutions/electrical-fleet-owners/)
+- [Public charging](https://www.vool.com/solutions/public-charging/): the owner sets the price; drivers pay in the VOOL App or in the browser at charge.vool.com.
+- [Solar charging](https://www.vool.com/solutions/solar-charging/): with a VOOL LMC the car charges on surplus solar power; 6 A on any one phase is enough to start.
+- [Developers and designers](https://www.vool.com/solutions/developers/): sizing, cabling and tender specification text.
+
+## Facts and references
+
+- [Case studies](https://www.vool.com/case-studies/): 45 chargers on one 125 A connection at a business campus; 300 chargers for the postal operator Omniva; 40 chargers shared by 11 companies in one office building.
+- [Compare](https://www.vool.com/compare/): VOOL load management compared with static limits and ordinary dynamic load balancing.
+- [AFIR and ISO 15118](https://www.vool.com/afir/): what changes for new chargers on 1 January 2027.
+- [Integrations](https://www.vool.com/integrations/): OCPP, Modbus TCP, OCPI, Hubject roaming, Home Assistant.
+- [Pricing](https://www.vool.com/pricing/): hardware is bought once from a reseller, installation is quoted by a local partner, the software is free until VOOL collects money for the owner.
+- [FAQ](https://www.vool.com/faq/)
+
+## Buying and support
+
+- [Find an installer or reseller](https://www.vool.com/where-to-buy/)
+- [Get a quote](https://www.vool.com/get-a-quote/): reply within 1–2 working days.
+- [Manuals](https://www.vool.com/resources/product-manuals/)
+- [Warranty and support](https://www.vool.com/support/warranty/)
+- Contact: info@vool.com, +372 5656 7172. MultiCharge OÜ, Veerenni 38, 10138 Tallinn, Estonia.
+
+The site is available in 19 languages; each language has its own home page, for example https://www.vool.com/de/ and https://www.vool.com/et/.

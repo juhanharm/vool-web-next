@@ -22,3 +22,8 @@ Also out of date and not replaceable from here: the seven translated charger and
 | Beginning of 2027 | "Reading the car’s battery level returns at the beginning of 2027" and "The vehicle and inverter integration returns at the beginning of 2027" → available, or a new date | Software page, Solar charging page |
 | Any time | "225 sites in nine countries have solar charging switched on (December 2026)" → refresh the count from Databot | Solar charging page |
 | January 2027 | "VOOL LMC S from January 2027" → available | Solar charging page |
+
+## Prices and crawlers (3 December 2026)
+
+- No hardware prices are published anywhere: not on pages, not in structured data, not in `public/llms.txt`.
+- `public/robots.txt` blocks all crawlers while this is a preview. Open it on launch day.

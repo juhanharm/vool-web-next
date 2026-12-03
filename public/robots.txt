@@ -1,2 +1,6 @@
+# PREVIEW SITE: everything is blocked on purpose.
+# On launch day replace the two lines below with:  User-agent: *  /  Allow: /
 User-agent: *
 Disallow: /
+
+Sitemap: https://www.vool.com/sitemap.xml

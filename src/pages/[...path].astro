@@ -8,7 +8,8 @@
 import Base from '../layouts/Base.astro';
 import Sections from '../components/Sections.astro';
 import { pages } from '../content/pagesStore';
-import { imported, posts, blogIndex, type Imported } from '../content/site';
+import { imported, posts, blogIndex, dateKey, type Imported } from '../content/site';
+import { PRODUCTS } from '../content/products';
 import { tr } from '../content/pagesStore';
 import { ui, langNames, type Lang } from '../content/ui';
 
@@ -28,15 +29,50 @@ const { kind, page, item, lang: blogLang } = Astro.props as { kind: string; page
 const lang: Lang = kind === 'page' ? (page.lang ?? 'en') : kind === 'item' ? item!.lang : blogLang!;
 const list = kind === 'blog' ? posts(lang) : [];
 const idx = blogIndex(lang);
+
+// ---- schema.org data for this page ----
+const site = 'https://www.vool.com';
+const url = new URL(Astro.url.pathname, site).href;
+const plain = (h: string) => String(h ?? '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+const jsonld: Record<string, unknown>[] = [];
+if (kind === 'page') {
+  const faqs = (page.sections ?? []).filter((s: any) => s.type === 'faq').flatMap((s: any) => s.items ?? []).filter((i: any) => i.q && i.a);
+  if (faqs.length) jsonld.push({ '@type': 'FAQPage', '@id': url + '#faq', inLanguage: lang, mainEntity: faqs.map((i: any) => ({ '@type': 'Question', name: plain(tr(lang, i.q)), acceptedAnswer: { '@type': 'Answer', text: plain(tr(lang, i.a)) } })) });
+  const product = Object.keys(PRODUCTS).find((k) => Astro.url.pathname.endsWith(k));
+  if (product) {
+    const P = PRODUCTS[product];
+    // Recommended retail prices are given in euros including VAT, so they are left out for markets that do not use the euro.
+    const euro = !['sv', 'no', 'pl', 'hu', 'cs', 'tr'].includes(lang);
+    jsonld.push({
+      '@type': 'Product', '@id': url + '#product', name: P.name, description: page.description, url, category: P.category,
+      image: page.image ? new URL(page.image, site).href : undefined,
+      brand: { '@type': 'Brand', name: 'VOOL' }, manufacturer: { '@id': site + '/#org' }, countryOfOrigin: 'EE',
+      additionalProperty: P.props.map(([name, value]) => ({ '@type': 'PropertyValue', name, value })),
+      ...(P.offers && euro ? { offers: P.offers.map((o) => ({
+        '@type': 'Offer', name: o.name, price: o.price.toFixed(2), priceCurrency: 'EUR', url, availability: 'https://schema.org/InStock',
+        priceSpecification: { '@type': 'UnitPriceSpecification', price: o.price.toFixed(2), priceCurrency: 'EUR', valueAddedTaxIncluded: true, priceType: 'https://schema.org/SRP' },
+      })) } : {}),
+    });
+  }
+}
+if (kind === 'item' && item!.kind === 'blog') {
+  const k = dateKey(item!.date || ''); const y = Math.floor(k / 10000), m = Math.floor(k / 100) % 100, d = k % 100;
+  jsonld.push({
+    '@type': 'Article', '@id': url + '#article', headline: item!.title, description: item!.description || undefined, inLanguage: lang, mainEntityOfPage: url,
+    image: item!.image ? new URL(item!.image, site).href : undefined,
+    datePublished: y && m && d ? `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}` : undefined,
+    author: { '@id': site + '/#org' }, publisher: { '@id': site + '/#org' },
+  });
+}
 ---
 {kind === 'page' && (
-  <Base lang={lang} title={page.title} description={page.description} image={page.image} alternates={page.alternates}>
+  <Base lang={lang} title={page.title} description={page.description} image={page.image} alternates={page.alternates} jsonld={jsonld}>
     <Sections sections={page.sections} lang={lang} />
   </Base>
 )}
 
 {kind === 'item' && (
-  <Base lang={lang} title={item!.seoTitle || item!.title} description={item!.description} image={item!.image}>
+  <Base lang={lang} title={item!.seoTitle || item!.title} description={item!.description} image={item!.image} jsonld={jsonld}>
     {item!.kind === 'generic' ? (
       <section class="section"><div class="wrap prose"><h1>{item!.title}</h1><Fragment set:html={item!.body} /></div></section>
     ) : (

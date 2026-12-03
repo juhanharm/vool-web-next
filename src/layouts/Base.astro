@@ -12,8 +12,19 @@ interface Props {
   /** The same page in other languages, e.g. { en: '/daei/', lt: '/lt/daei/' } */
   alternates?: Partial<Record<Lang, string>>;
   image?: string;
+  /** Extra schema.org objects for this page (Product, FAQPage, Article…). */
+  jsonld?: Record<string, unknown>[];
 }
-const { lang, title, description, alternates = {}, image } = Astro.props;
+const { lang, title, description, alternates = {}, image, jsonld = [] } = Astro.props;
+// Machine-readable facts for search engines and AI assistants.
+const ORG = {
+  '@type': 'Organization', '@id': 'https://www.vool.com/#org', name: 'VOOL', legalName: 'MultiCharge OÜ', url: 'https://www.vool.com/',
+  logo: 'https://www.vool.com/favicon.svg', email: 'info@vool.com', telephone: '+372 5656 7172',
+  description: 'Estonian maker of 22 kW smart EV chargers, load management controllers and charging software.',
+  address: { '@type': 'PostalAddress', streetAddress: 'Veerenni 38', postalCode: '10138', addressLocality: 'Tallinn', addressCountry: 'EE' },
+  sameAs: [company.linkedin, company.instagram],
+};
+const graph = { '@context': 'https://schema.org', '@graph': [ORG, ...jsonld] };
 const t = uiFor(lang);
 const blog = blogIndex(lang);
 // "News" opens this language's own articles when it has any, otherwise the English ones.
@@ -42,6 +53,7 @@ const tidy = (s: string) => (s === s.toUpperCase() ? s.charAt(0) + s.slice(1).to
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
     {Object.entries(alternates).map(([l, href]) => <link rel="alternate" hreflang={l} href={new URL(href, Astro.site)} />)}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
     <link rel="preload" href="/fonts/TWKEverett-Regular.woff2" as="font" type="font/woff2" crossorigin />
     {import.meta.env.PUBLIC_PLAUSIBLE_DOMAIN && <script defer data-domain={import.meta.env.PUBLIC_PLAUSIBLE_DOMAIN} src="https://plausible.io/js/script.js"></script>}
   </head>
