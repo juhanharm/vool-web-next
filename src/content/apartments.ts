@@ -61,7 +61,7 @@ export const apartments = {
     },
     form: {
       title: 'Küsi pakkumist oma majale',
-      intro: 'Vastame 1–2 tööpäeva jooksul.',
+      intro: 'Vastame 1–2 tööpäeva jooksul. Või võta otse ühendust: Ken Sarapuu, +372 5666 3339, ken.sarapuu@vool.com.',
       fields: [
         { name: 'association', label: 'Korteriühistu nimi', required: true },
         { name: 'address', label: 'Maja aadress', required: true, half: true },
@@ -139,7 +139,7 @@ export const apartments = {
     },
     form: {
       title: 'Get a quote for your building',
-      intro: 'We reply within 1–2 working days.',
+      intro: 'We reply within 1–2 working days. Or contact Ken Sarapuu directly: +372 5666 3339, ken.sarapuu@vool.com.',
       fields: [
         { name: 'association', label: 'Apartment association', required: true },
         { name: 'address', label: 'Building address', required: true, half: true },

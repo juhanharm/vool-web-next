@@ -211,6 +211,21 @@
       ]
     },
     {
+      "type": "links",
+      "soft": true,
+      "title": "Apartment buildings in Estonia: talk to Ken Sarapuu",
+      "items": [
+        {
+          "label": "+372 5666 3339",
+          "href": "tel:+37256663339"
+        },
+        {
+          "label": "ken.sarapuu@vool.com",
+          "href": "mailto:ken.sarapuu@vool.com"
+        }
+      ]
+    },
+    {
       "type": "cta",
       "title": "Tell us about your building",
       "lead": "Number of parking spaces, main fuse size and how many chargers you need now. We reply within 1–2 working days.",
