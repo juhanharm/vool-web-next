@@ -72,18 +72,16 @@
       "labels": {
         "alt": "Schematic: one VOOL LMC Pro connected to the main fuse and to all the chargers",
         "board": "Main distribution board",
-        "grid": "Grid connection",
+        "grid": "Grid",
         "fuse": "Main fuse",
         "ct": "Current transformers",
-        "lmcsub": "measures every phase",
+        "ctsub": "50, 100, 250 A and up",
+        "lmcsub": "11 modules, LAN or 4G",
         "portal": "VOOL Portal",
-        "net": "Mobile internet, WiFi or Ethernet",
-        "loads": "Building loads",
         "charger": "Charger",
-        "more": "100+ chargers",
-        "lpower": "Power",
-        "ldata": "Data: Ethernet or CAN",
-        "lmeas": "Measurement"
+        "lpower": "Power: each charger has its own line and breaker, typically 5G6 and a C32 RCBO",
+        "ldata": "Data: CAT6 from a switch, a CAN chain or WiFi",
+        "lmeas": "Measurement: every phase"
       },
       "points": [
         "Each charger has its own power cable and circuit breaker",

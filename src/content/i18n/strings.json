@@ -1669,5 +1669,11 @@
 "Common questions, short answers",
 "For apartment associations",
 "Sales and support contacts",
-"Who we are"
+"Who we are",
+"Grid",
+"50, 100, 250 A and up",
+"11 modules, LAN or 4G",
+"Power: each charger has its own line and breaker, typically 5G6 and a C32 RCBO",
+"Data: CAT6 from a switch, a CAN chain or WiFi",
+"Measurement: every phase"
 ]

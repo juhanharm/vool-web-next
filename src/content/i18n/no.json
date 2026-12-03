@@ -1681,6 +1681,12 @@
 "Vanlige spørsmål, korte svar",
 "For borettslag og sameier",
 "Kontakter for salg og support",
-"Hvem vi er"
+"Hvem vi er",
+"Strømnett",
+"50, 100, 250 A og større",
+"11 moduler, LAN eller 4G",
+"Strøm: hver lader har egen kurs og eget vern, vanligvis 5G6 og C32 jordfeilautomat",
+"Data: CAT6 fra en switch, en CAN-kjede eller WiFi",
+"Måling: hver fase"
 ]
 }
