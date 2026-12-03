@@ -161,7 +161,7 @@ const { sections, lang } = Astro.props;
     {s.type === 'logos' && (
       <section class="section logos"><div class="wrap">
         <p class="eyebrow">{s.title}</p>
-        <div class="logo-row">{s.items.map((l: any) => <img src={l.src} alt={l.name} loading="lazy" />)}</div>
+        <div class="logo-row">{s.items.map((l: any) => <img src={l.src} alt={l.name} loading="lazy" class={l.w ? 'sized' : undefined} style={l.w ? `--w:${l.w}` : undefined} />)}</div>
       </div></section>
     )}
 
@@ -299,13 +299,14 @@ const { sections, lang } = Astro.props;
   @media (max-width: 760px) { .stats-in { grid-template-columns: 1fr 1fr; justify-content: stretch; } }
   .logos { padding: 48px 0; }
   .logo-row { display: flex; flex-wrap: wrap; gap: 28px 64px; align-items: center; margin-top: 12px; }
-  .logo-row img[src$="amp-x-volt.svg"] { height: 54px; }
   .logo-row img { height: 38px; width: auto; max-width: 160px; object-fit: contain; filter: grayscale(1); opacity: .65; transition: filter .2s, opacity .2s; }
   .logo-row img:hover { filter: none; opacity: 1; }
+  /* Logos with a measured width (w) are drawn so their artwork has the same visual size; see scripts/logo-sizes.mjs */
+  .logo-row img.sized { width: calc(var(--w) * 1px); height: auto; max-width: none; }
   @media (max-width: 760px) {
     .logo-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px 20px; justify-items: center; }
     .logo-row img { height: 24px; max-width: 100%; }
-    .logo-row img[src$="amp-x-volt.svg"] { height: 36px; }
+    .logo-row img.sized { width: calc(var(--w) * .64px); height: auto; max-width: 100%; }
   }
   .cmp-wrap { overflow-x: auto; margin: 28px 0 12px; border-radius: 14px; background: linear-gradient(to right, #fff 30%, rgba(255,255,255,0)) left / 40px 100% no-repeat local, linear-gradient(to left, #fff 30%, rgba(255,255,255,0)) right / 40px 100% no-repeat local, linear-gradient(to left, rgba(0,0,0,.16), rgba(0,0,0,0)) right / 18px 100% no-repeat scroll, #fff; }
   .cmp { border-collapse: collapse; width: 100%; min-width: 760px; background: transparent; }

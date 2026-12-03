@@ -55,127 +55,158 @@
       "items": [
         {
           "name": "Omniva",
-          "src": "/img/logos/omniva.webp"
+          "src": "/img/logos/omniva.webp",
+          "w": 119
         },
         {
           "name": "Tallinn Airport",
-          "src": "/img/logos/tallinn-airport.svg"
+          "src": "/img/logos/tallinn-airport.svg",
+          "w": 128
         },
         {
           "name": "Telia",
-          "src": "/img/logos/telia.svg"
+          "src": "/img/logos/telia.svg",
+          "w": 86
         },
         {
           "name": "Bolt",
-          "src": "/img/logos/bolt.svg"
+          "src": "/img/logos/bolt.svg",
+          "w": 58
         },
         {
           "name": "DPD",
-          "src": "/img/logos/dpd.svg"
+          "src": "/img/logos/dpd.svg",
+          "w": 83
         },
         {
           "name": "SEB",
-          "src": "/img/logos/seb.svg"
+          "src": "/img/logos/seb.svg",
+          "w": 77
         },
         {
           "name": "DSV",
-          "src": "/img/logos/dsv.svg"
+          "src": "/img/logos/dsv.svg",
+          "w": 86
         },
         {
           "name": "Scania",
-          "src": "/img/logos/scania.svg"
+          "src": "/img/logos/scania.svg",
+          "w": 109
         },
         {
           "name": "Alexela",
-          "src": "/img/logos/alexela.svg"
+          "src": "/img/logos/alexela.svg",
+          "w": 148
         },
         {
           "name": "Ülemiste City",
-          "src": "/img/logos/ulemiste-city.svg"
+          "src": "/img/logos/ulemiste-city.svg",
+          "w": 93
         },
         {
           "name": "Smartposti",
-          "src": "/img/logos/smartposti.webp"
+          "src": "/img/logos/smartposti.webp",
+          "w": 135
         },
         {
           "name": "A. Le Coq",
-          "src": "/img/logos/a-le-coq.svg"
+          "src": "/img/logos/a-le-coq.svg",
+          "w": 72
         },
         {
           "name": "Heidelberg Materials",
-          "src": "/img/logos/heidelberg-materials.svg"
+          "src": "/img/logos/heidelberg-materials.svg",
+          "w": 103
         },
         {
           "name": "RMK",
-          "src": "/img/logos/rmk.svg"
+          "src": "/img/logos/rmk.svg",
+          "w": 76
         },
         {
           "name": "AkzoNobel",
-          "src": "/img/logos/akzonobel.svg"
+          "src": "/img/logos/akzonobel.svg",
+          "w": 132
         },
         {
           "name": "Tallinna Linnatransport",
-          "src": "/img/logos/tallinna-linnatransport.svg"
+          "src": "/img/logos/tallinna-linnatransport.svg",
+          "w": 34
         },
         {
           "name": "Europcar",
-          "src": "/img/logos/europcar.webp"
+          "src": "/img/logos/europcar.webp",
+          "w": 129
         },
         {
           "name": "Foxway",
-          "src": "/img/logos/foxway.svg"
+          "src": "/img/logos/foxway.svg",
+          "w": 126
         },
         {
           "name": "Hansabuss",
-          "src": "/img/logos/hansabuss.webp"
+          "src": "/img/logos/hansabuss.webp",
+          "w": 158
         },
         {
           "name": "Paulig",
-          "src": "/img/logos/paulig.svg"
+          "src": "/img/logos/paulig.svg",
+          "w": 94
         },
         {
           "name": "Partino",
-          "src": "/img/logos/partino.svg"
+          "src": "/img/logos/partino.svg",
+          "w": 109
         },
         {
           "name": "BDO",
-          "src": "/img/logos/partner/bdo.png"
+          "src": "/img/logos/partner/bdo.png",
+          "w": 78
         },
         {
           "name": "AMP X VOLT",
-          "src": "/img/logos/amp-x-volt.svg"
+          "src": "/img/logos/amp-x-volt.svg",
+          "w": 24
         },
         {
           "name": "Thermo Fisher Scientific",
-          "src": "/img/logos/thermo-fisher.svg"
+          "src": "/img/logos/thermo-fisher.svg",
+          "w": 125
         },
         {
           "name": "AEW Energie",
-          "src": "/img/logos/aew.svg"
+          "src": "/img/logos/aew.svg",
+          "w": 56
         },
         {
           "name": "Trisa",
-          "src": "/img/logos/trisa.svg"
+          "src": "/img/logos/trisa.svg",
+          "w": 81
         },
         {
           "name": "Brink’s",
-          "src": "/img/logos/brinks.svg"
+          "src": "/img/logos/brinks.svg",
+          "w": 106
         },
         {
           "name": "Mitsubishi Electric",
-          "src": "/img/logos/mitsubishi-electric.svg"
+          "src": "/img/logos/mitsubishi-electric.svg",
+          "w": 108
         },
         {
           "name": "Gaso",
-          "src": "/img/logos/gaso.svg"
+          "src": "/img/logos/gaso.svg",
+          "w": 52
         },
         {
           "name": "Crédito Agrícola",
-          "src": "/img/logos/credito-agricola.svg"
+          "src": "/img/logos/credito-agricola.svg",
+          "w": 65
         },
         {
           "name": "Amserv",
-          "src": "/img/logos/amserv.svg"
+          "src": "/img/logos/amserv.svg",
+          "w": 123
         }
       ]
     },
