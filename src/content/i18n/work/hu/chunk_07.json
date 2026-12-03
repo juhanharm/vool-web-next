@@ -95,7 +95,7 @@
  "A ház és a töltésvezérlő különálló. Az építkezés során szerelje fel a házakat minden parkolóhelyre, a vezérlőket pedig akkor tegye be, amikor az autósok elektromosra váltanak.",
  "Alacsonyabb költség az első napon",
  "Nincs második kábelezési kör",
- "A töltők kommunikálnak egymással, és megosztják a rendelkezésre álló teljesítményt",
+ "A töltők az LMC-vel kommunikálnak, és megosztják a rendelkezésre álló teljesítményt",
  "Újdonság 2026. december közepétől",
  "Mostantól ISO 15118-20 támogatással",
  "Felkészülve a 2027. január 1-jén életbe lépő AFIR-előírásra",

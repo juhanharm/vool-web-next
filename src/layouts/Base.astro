@@ -18,6 +18,9 @@ const t = uiFor(lang);
 const blog = blogIndex(lang);
 // "News" opens this language's own articles when it has any, otherwise the English ones.
 const items = navFor(lang).map((n) => (n.href && n.href.endsWith('/resources/blog/') ? { ...n, href: blog ?? '/resources/blog/' } : n));
+/** True when a menu link points at the page being shown. */
+const here = Astro.url.pathname.replace(/\/?$/, '/');
+const same = (href: string) => href.split(/[?#]/)[0] === here && !/[?#]/.test(href);
 const langs = (Object.keys(langNames) as Lang[]).filter((l) => alternates[l] || hasHome(l)).map((l) => ({ code: l, href: alternates[l] ?? homeOf(l) }));
 const legalPages = legal(lang);
 const seen = new Set<string>();
@@ -51,12 +54,12 @@ const tidy = (s: string) => (s === s.toUpperCase() ? s.charAt(0) + s.slice(1).to
         <nav class="nav" id="nav" aria-label="Main">
           {items.map((n) => n.children ? (
             <div class="drop">
-              <button type="button" aria-expanded="false">{n.label}</button>
+              <button type="button" aria-expanded="false" class={n.children.some((c) => same(c.href)) ? 'on' : undefined}>{n.label}</button>
               <div class="panel">
-                {n.children.map((c) => <a href={c.href}><strong>{c.label}</strong>{c.note && <span>{c.note}</span>}</a>)}
+                {n.children.map((c) => <a href={c.href} class={c.sub ? 'sub' : undefined} aria-current={same(c.href) ? 'page' : undefined}><strong>{c.label}</strong>{c.note && <span>{c.note}</span>}</a>)}
               </div>
             </div>
-          ) : <a class="link" href={n.href}>{n.label}</a>)}
+          ) : <a class={same(n.href!) ? 'link on' : 'link'} href={n.href} aria-current={same(n.href!) ? 'page' : undefined}>{n.label}</a>)}
           <div class="right">
             <details class="langs">
               <summary aria-label="Language"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.500 5.600 12 3z"/></svg><span>{langNames[lang]}</span></summary>
@@ -114,6 +117,12 @@ const tidy = (s: string) => (s === s.toUpperCase() ? s.charAt(0) + s.slice(1).to
   .panel a { display: flex; flex-direction: column; padding: 10px 12px; border-radius: 8px; text-decoration: none; }
   .panel a:hover { background: var(--soft); }
   .panel span { font-size: .82rem; color: var(--grey); }
+  .panel a.sub { margin-left: 14px; padding: 6px 12px; border-left: 2px solid var(--line); border-radius: 0 8px 8px 0; }
+  .panel a.sub strong { font-weight: 400; font-size: .92rem; }
+  .panel a.sub span { display: none; }
+  .panel a[aria-current] { background: var(--soft); }
+  .panel a[aria-current] strong { color: var(--orange-btn); }
+  .nav .link.on, .drop > button.on { font-weight: 500; box-shadow: inset 0 -2px 0 var(--orange-btn); border-radius: 8px 8px 0 0; }
   .right { display: flex; align-items: center; gap: 10px; margin-left: auto; }
   .langs { position: relative; margin-right: 4px; }
   .langs summary { list-style: none; cursor: pointer; font-size: .88rem; font-weight: 500; padding: 7px 12px; border-radius: 999px; color: var(--ink); display: flex; align-items: center; gap: 7px; box-shadow: inset 0 0 0 1px var(--line); white-space: nowrap; }

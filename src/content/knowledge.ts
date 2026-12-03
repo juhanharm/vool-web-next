@@ -11,8 +11,8 @@ export const demoLabels = {
     without: 'Without load management, this connection fits', chargers: 'chargers at 11 kW', with: 'With VOOL, cars charging right now', each: 'about {kw} kW per car now, or roughly {km} km of range in 8 hours',
     note: 'Simplified simulation with an example load curve. Without load management, 16 A per phase is reserved for each charger at the building’s peak. With VOOL, the spare current on each phase is shared and each car is moved to the freest phase (minimum 6 A).' },
   et: { fuse: 'Peakaitse', cars: 'Ühendatud autosid', time: 'Kellaaeg', play: 'Mängi 24 tundi', building: 'Maja', charging: 'Laadimine', limit: 'Kaitsme piir →',
-    without: 'Ilma koormusjuhtimiseta mahub sellele liitumisele', chargers: '11 kW laadijat', with: 'VOOLiga laeb praegu autosid', each: 'umbes {kw} kW auto kohta ehk ligikaudu {km} km sõiduulatust 8 tunniga',
-    note: 'Lihtsustatud simulatsioon näidiskoormusega. Ilma koormusjuhtimiseta reserveeritakse igale laadijale maja tipukoormuse ajal 16 A faasi kohta. VOOLiga jagatakse iga faasi vaba vool autode vahel ja auto lülitatakse kõige vabamale faasile (vähemalt 6 A).' },
+    without: 'Ilma koormusjuhtimiseta mahub sellele liitumisele', chargers: '11 kW laadijat', with: 'VOOLuga laeb praegu autosid', each: 'umbes {kw} kW auto kohta ehk ligikaudu {km} km sõiduulatust 8 tunniga',
+    note: 'Lihtsustatud simulatsioon näidiskoormusega. Ilma koormusjuhtimiseta reserveeritakse igale laadijale maja tipukoormuse ajal 16 A faasi kohta. VOOLuga jagatakse iga faasi vaba vool autode vahel ja auto lülitatakse kõige vabamale faasile (vähemalt 6 A).' },
 };
 
 export const costLabels = {
@@ -184,7 +184,7 @@ export const morePages: Record<string, any> = {
       { type: 'prose', title: 'Pane tähele', paragraphs: ['See leht on üldine info, mitte õigusnõu. Seadused ja toetuse tingimused muutuvad; allikad on eespool lingitud.'] },
       { type: 'form', form: 'guide', title: 'Saa juhend PDF-ina', intro: 'Juhatusele välja printimiseks või omanikele enne koosolekut saatmiseks.',
         fields: [ { name: 'email', label: 'E-post', type: 'email', required: true, half: true }, { name: 'organisation', label: 'Ühistu või ettevõte', half: true },
-          { name: 'newsletter', label: 'Saatke mulle VOOLi uudiseid toetuste ja uute toodete kohta (mõni kord aastas)', type: 'checkbox' } ],
+          { name: 'newsletter', label: 'Saatke mulle VOOLu uudiseid toetuste ja uute toodete kohta (mõni kord aastas)', type: 'checkbox' } ],
         submit: 'Saada PDF', thanks: 'Aitäh! Sinu juhend:', download: { label: 'Laadi juhend alla (PDF)', href: '/downloads/vool-uldkoosoleku-juhend.pdf' },
         error: 'Midagi läks valesti. Proovi uuesti või kirjuta info@vool.com.', consent: 'Olen nõus, et VOOL töötleb minu andmeid juhendi saatmiseks (privaatsuspoliitika).' },
       { type: 'cta', title: 'Vajad koosolekuks arve?', lead: 'Koostame pakkumise ja toetuse arvestuse koos paigalduspartneriga.', buttons: [{ label: 'Küsi pakkumist', href: '/et/kortermajad/#form' }] },

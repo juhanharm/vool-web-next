@@ -64,11 +64,11 @@
       "image": "/img/product-modular.webp",
       "alt": "VOOL Charger opened: casing, orange charge controller and front panel",
       "title": "Prepare every parking space now, finish later",
-      "text": "The casing and the charging controller are separate. Install casings for all spaces during building work and add controllers as drivers switch to electric.",
+      "text": "The casing and the charging controller are separate. Install casings for all spaces during building work and add controllers later, as drivers switch to electric.",
       "points": [
         "Lower cost on day one",
         "No second round of cabling",
-        "Chargers talk to each other and share the available power"
+        "Chargers communicate with the LMC and share the available power"
       ]
     },
     {
@@ -118,6 +118,12 @@
           "cells": [
             "Connectivity",
             "Mobile internet, WiFi, Ethernet, Bluetooth"
+          ]
+        },
+        {
+          "cells": [
+            "OCPP",
+            "OCPP 1.6; OCPP 2.0.1 through the VOOL LMC"
           ]
         },
         {

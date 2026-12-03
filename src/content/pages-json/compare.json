@@ -97,7 +97,7 @@
         "play": "Play 24 hours",
         "building": "Building",
         "charging": "Charging",
-        "limit": "Fuse limit →",
+        "limit": "Fuse limit",
         "without": "Without load management, this connection fits",
         "chargers": "chargers at 11 kW",
         "with": "With VOOL, cars charging right now",

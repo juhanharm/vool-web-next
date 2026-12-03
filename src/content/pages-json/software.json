@@ -90,7 +90,7 @@
         },
         {
           "title": "Any OCPP charger",
-          "text": "Add chargers from other makers over OCPP 1.6 or 2.0."
+          "text": "Add chargers from other makers over OCPP 1.6 or 2.0.1."
         }
       ]
     },

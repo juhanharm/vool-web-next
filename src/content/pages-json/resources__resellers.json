@@ -16,10 +16,6 @@
         {
           "label": "Become a partner",
           "href": "#form"
-        },
-        {
-          "label": "Reseller login",
-          "href": "https://shop.vool.com/"
         }
       ]
     },
@@ -131,9 +127,7 @@
       "items": [
         {
           "title": "Stock and prices online",
-          "text": "Log in to see what is in stock and your own prices, and place orders.",
-          "href": "https://shop.vool.com/",
-          "more": "Reseller login"
+          "text": "Log in to see what is in stock and your own prices, and place orders."
         },
         {
           "title": "Tools for installers",

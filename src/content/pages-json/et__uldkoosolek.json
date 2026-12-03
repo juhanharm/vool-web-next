@@ -93,9 +93,9 @@
         "limit": "Kaitsme piir →",
         "without": "Ilma koormusjuhtimiseta mahub sellele liitumisele",
         "chargers": "11 kW laadijat",
-        "with": "VOOLiga laeb praegu autosid",
+        "with": "VOOLuga laeb praegu autosid",
         "each": "umbes {kw} kW auto kohta ehk ligikaudu {km} km sõiduulatust 8 tunniga",
-        "note": "Lihtsustatud simulatsioon näidiskoormusega. Ilma koormusjuhtimiseta reserveeritakse igale laadijale maja tipukoormuse ajal 16 A faasi kohta. VOOLiga jagatakse iga faasi vaba vool autode vahel ja auto lülitatakse kõige vabamale faasile (vähemalt 6 A)."
+        "note": "Lihtsustatud simulatsioon näidiskoormusega. Ilma koormusjuhtimiseta reserveeritakse igale laadijale maja tipukoormuse ajal 16 A faasi kohta. VOOLuga jagatakse iga faasi vaba vool autode vahel ja auto lülitatakse kõige vabamale faasile (vähemalt 6 A)."
       }
     },
     {
@@ -171,7 +171,7 @@
         },
         {
           "name": "newsletter",
-          "label": "Saatke mulle VOOLi uudiseid toetuste ja uute toodete kohta (mõni kord aastas)",
+          "label": "Saatke mulle VOOLu uudiseid toetuste ja uute toodete kohta (mõni kord aastas)",
           "type": "checkbox"
         }
       ],

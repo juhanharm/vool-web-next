@@ -59,7 +59,7 @@
         },
         {
           "q": "We already have chargers from another maker.",
-          "a": "Chargers that support OCPP 1.6 or 2.0 can be added to the VOOL Portal."
+          "a": "Chargers that support OCPP 1.6 or 2.0.1 can be added to the VOOL Portal."
         }
       ],
       "soft": true

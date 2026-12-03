@@ -41,7 +41,7 @@
  "Kõigepealt kasutatakse päikeseelektrit ja ülejäänu tuleb võrgust, nii et auto laeb edasi ka siis, kui päikest ei jätku.",
  "Mõõdetud",
  "Üks päris päev: Šveits, 30. november 2026",
- "Ühiskasutuses hoone kahe VOOLi laadijaga 100 A liitumise taga. Kogu päeva ostab hoone võrgust 6–9 kWh tunnis. Viie tunni jooksul keskpäeva paiku ei osta see peaaegu midagi ja auto laeb päikeserežiimis 29 kWh.",
+ "Ühiskasutuses hoone kahe VOOLu laadijaga 100 A liitumise taga. Kogu päeva ostab hoone võrgust 6–9 kWh tunnis. Viie tunni jooksul keskpäeva paiku ei osta see peaaegu midagi ja auto laeb päikeserežiimis 29 kWh.",
  "Virntulpdiagramm kõigi 24 tunni kohta: hoone ostab võrgust igas tunnis 6–9 kWh, välja arvatud kella 10:00 ja 15:00 vahel. Nende viie tunni tulbad näitavad 39 kWh päikeseenergia ülejääki, millest 29 kWh läks autosse ja 10 kWh võrku",
  "Mõõtnud VOOL LMC liitumispunktis, kohalik aeg. LMC ei mõõda paneele endid, seega näitab graafik ülejääki, mis jääb pärast hoone enda tarbimist. Energia on arvutatud mõõdetud vooludest pingel 230 V.",
  "Kell 10:04 läheb hoone 8 kW ostmiselt üle 5,7 kW võrku andmisele. Kaheksa minutit hiljem laeb auto sellest.",

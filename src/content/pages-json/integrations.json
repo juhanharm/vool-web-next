@@ -34,7 +34,7 @@
       "rows": [
         {
           "cells": [
-            "OCPP 1.6 and 2.0",
+            "OCPP 1.6 and 2.0.1",
             "Connect VOOL chargers to another back end, or other makers’ chargers to the VOOL Portal",
             "Mixed sites, operators with their own platform"
           ]

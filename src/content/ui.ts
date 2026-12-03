@@ -2,7 +2,7 @@ export type Lang = 'en' | 'et' | 'lt' | 'lv' | 'fi' | 'sv' | 'no' | 'pl' | 'pt' 
 export const langNames: Record<Lang, string> = { en: 'English', et: 'Eesti', lt: 'Lietuvių', lv: 'Latviešu', fi: 'Suomi', sv: 'Svenska', no: 'Norsk', pl: 'Polski', pt: 'Português', de: 'Deutsch', fr: 'Français', it: 'Italiano', sk: 'Slovenčina', es: 'Español', ru: 'Русский', hu: 'Magyar', el: 'Ελληνικά', tr: 'Türkçe', cs: 'Čeština' };
 /** Languages planned next (pages not translated yet): pl, de, pt. */
 
-export interface NavItem { label: string; href?: string; children?: { label: string; href: string; note?: string }[] }
+export interface NavItem { label: string; href?: string; children?: { label: string; href: string; note?: string; sub?: boolean }[] }
 
 export const homeOf = (l: Lang) => (l === 'en' ? '/' : `/${l}/`);
 
@@ -16,18 +16,16 @@ export const nav: Partial<Record<Lang, NavItem[]>> = {
       { label: 'VOOL Commercial Pole', href: '/products/commercial-pole/', note: 'New: 2 × 22 kW with MID' },
       { label: 'VOOL App', href: '/products/vool-app/', note: 'Smart charging on your phone' },
       { label: 'VOOL Portal', href: '/products/vool-portal/', note: 'Manage sites, users and billing' },
-      { label: 'Software features', href: '/software/', note: 'Everything the platform does' },
-      { label: 'Billing and payments', href: '/software/billing-and-payments/', note: 'How drivers pay and you get paid' },
-      { label: 'Integrations', href: '/integrations/', note: 'OCPP, Modbus, OCPI, roaming' },
+      { sub: true, label: 'Software features', href: '/software/', note: 'Everything the platform does' },
+      { sub: true, label: 'Billing and payments', href: '/software/billing-and-payments/', note: 'How drivers pay and you get paid' },
+      { sub: true, label: 'Integrations', href: '/integrations/', note: 'OCPP, Modbus, OCPI, roaming' },
       { label: 'Accessories', href: '/products/accessories/', note: 'Poles, panels and parts' },
     ] },
     { label: 'Solutions', children: [
-      { label: 'Get a quote', href: '/get-a-quote/', note: 'A sized proposal in 1–2 working days' },
       { label: 'Apartment buildings', href: '/solutions/apartment-blocks/', note: 'Shared charging, fair billing per user' },
       { label: 'Offices and workplaces', href: '/solutions/workplace/', note: 'Staff and visitor charging' },
       { label: 'Developers and designers', href: '/solutions/developers/', note: 'Sizing, cabling and tender text' },
       { label: 'KIK grant (Estonia)', href: '/apartment-buildings/', note: 'Grant for apartment associations' },
-      { label: 'Guide: the general meeting', href: '/knowledge/general-meeting/', note: 'How to get the decision passed' },
       { label: 'Homes', href: '/solutions/ev-charger-for-home/', note: 'Charge when electricity is cheapest' },
       { label: 'Solar charging', href: '/solutions/solar-charging/', note: 'Charge on your own solar surplus' },
       { label: 'Fleets', href: '/solutions/electrical-fleet-owners/', note: 'Costs and status per vehicle' },
@@ -51,7 +49,6 @@ export const nav: Partial<Record<Lang, NavItem[]>> = {
       { label: 'Integrations', href: '/integrations/', note: 'OCPP, Modbus, OCPI' },
       { label: 'Tender specification text', href: '/solutions/developers/#spec' },
       { label: 'Asset bank', href: '/partners/asset-bank/', note: 'Logo, photos, brochures' },
-      { label: 'Reseller login', href: RESELLER_URL, note: 'Stock, prices and orders' },
     ] },
     { label: 'News', href: '/resources/blog/' },
     { label: 'Support', children: [
@@ -59,6 +56,7 @@ export const nav: Partial<Record<Lang, NavItem[]>> = {
       { label: 'Warranty and support', href: '/support/warranty/' },
       { label: 'Product manuals', href: '/resources/product-manuals/' },
       { label: 'FAQ', href: '/faq/' },
+      { label: 'Guide: the general meeting', href: '/knowledge/general-meeting/' },
       { label: 'Contact', href: '/resources/contact/' },
       { label: 'About VOOL', href: '/about-us/our-story-new/' },
     ] },

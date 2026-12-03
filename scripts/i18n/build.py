@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Writes src/content/i18n/<lang>.json from the batch files in this folder (batch_*.py).
 Each language is 14 segments of 10 strings, in the order of src/content/i18n/strings.json. None = same as English."""
-import json, glob, runpy
+import json, glob, runpy, re
+# Estonian: the company name declines like the word 'vool' (VOOLu, VOOLuga, VOOLust), never 'VOOLi'.
+ET_VOOL = re.compile(r'VOOLi(?=(?:ga|st|le|lt|l|s)?\b)')
 src = json.load(open('src/content/i18n/strings.json'))
 for f in sorted(glob.glob('scripts/i18n/batch_*.py')):
     for lang, d in runpy.run_path(f)['L'].items():
@@ -16,6 +18,7 @@ for f in sorted(glob.glob('scripts/i18n/batch_*.py')):
                 a, b = json.load(open(c)), json.load(open(d0)); assert len(a) == len(b), (lang, d0); flat += b
         for i, v in json.load(open('scripts/i18n/overrides.json')).get(lang, {}).items():
             if int(i) < len(flat): flat[int(i)] = v  # later wording changes, see overrides.json
+        if lang == 'et': flat = [ET_VOOL.sub('VOOLu', x) for x in flat]  # house rule, see docs/TRANSLATION-RULES.md
         json.dump({'ui': d['ui'], 'strings': flat}, open(f'src/content/i18n/{lang}.json', 'w'), ensure_ascii=False, indent=0)
         print(lang, len(flat))
 

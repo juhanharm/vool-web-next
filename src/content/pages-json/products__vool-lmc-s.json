@@ -1,7 +1,7 @@
 {
   "path": "/products/vool-lmc-s/",
   "title": "VOOL LMC S – load management for homes and small sites",
-  "description": "Load management for up to four chargers. Reads the meter’s P1 port or current clamps and is set up over Bluetooth in the VOOL App. From January 2027.",
+  "description": "Load management for up to four chargers. Measures with current clamps and is set up over Bluetooth in the VOOL App. From January 2027.",
   "image": "/img/lmc-cabinet.webp",
   "sections": [
     {
@@ -25,7 +25,7 @@
       ],
       "facts": [
         "Up to 4 chargers",
-        "P1 port or current clamps",
+        "Current clamps",
         "Set up over Bluetooth"
       ]
     },
@@ -45,7 +45,7 @@
         },
         {
           "title": "Quick to install",
-          "text": "Connect to the meter’s P1 port, or use the current clamps included in the box. Chargers connect over CAN."
+          "text": "Clip the current clamps from the box onto the incoming cables. Chargers connect over CAN or the local network."
         },
         {
           "title": "Solar charging",
@@ -65,7 +65,7 @@
         },
         {
           "title": "Measure",
-          "text": "Plug into the P1 port or clip the clamps on the incoming cables. The arrows point in the direction of energy flow."
+          "text": "Clip the clamps on the incoming cables. The arrows point in the direction of energy flow."
         },
         {
           "title": "Commission",
@@ -100,7 +100,7 @@
         {
           "cells": [
             "Measurement",
-            "P1 port or current clamps",
+            "Current clamps",
             "Current clamps"
           ]
         },
@@ -115,7 +115,7 @@
           "cells": [
             "Setup",
             "Bluetooth, VOOL App",
-            "VOOL App"
+            "Bluetooth, VOOL App"
           ]
         },
         {

@@ -1,7 +1,7 @@
 {
   "path": "/products/vool-portal/",
   "title": "VOOL Portal – manage EV chargers, users and billing",
-  "description": "One place to manage charging sites, users, prices and invoices. Works with any OCPP 1.6 or 2.0 charger.",
+  "description": "One place to manage charging sites, users, prices and invoices. Works with any OCPP 1.6 or 2.0.1 charger.",
   "image": "/img/portal-screen.webp",
   "sections": [
     {
@@ -42,7 +42,7 @@
         },
         {
           "title": "Use any charger",
-          "text": "Works with all OCPP 1.6 and 2.0 chargers, including other brands."
+          "text": "Works with all OCPP 1.6 and 2.0.1 chargers, including other brands."
         },
         {
           "title": "Open to the public",

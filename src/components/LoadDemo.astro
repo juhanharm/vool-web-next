@@ -33,13 +33,16 @@ const { labels: L } = Astro.props;
     // Building load per phase (A) as a share of the main fuse, by hour. Evening peak, uneven phases.
     const shape = [.18,.16,.15,.15,.16,.2,.28,.36,.34,.3,.28,.29,.3,.29,.28,.31,.38,.47,.54,.56,.5,.4,.3,.22];
     const skew = [1.12, 0.94, 0.82];
+    const morning: Record<number, number> = { 6: 0.2, 7: 0.46, 8: 0.3 };
     const each = o('each'); const tmpl = each.dataset.t || '';
     const update = () => {
       const fuse = +i('fuse').value, cars = +i('cars').value, hour = +i('time').value;
       o('fuse').textContent = String(fuse); o('cars').textContent = String(cars);
       o('time').textContent = String(hour).padStart(2, '0') + ':00';
-      const build = skew.map((s) => Math.min(fuse * 0.95, fuse * shape[hour] * s));
-      const peak = skew.map((s) => fuse * Math.max(...shape) * s);
+      // Morning peak: one phase (L1) carries the kettles and ovens and comes close to the fuse limit.
+      const load = (h: number, p: number) => Math.min(0.95, shape[h] * skew[p] + (p === 0 ? morning[h] ?? 0 : 0));
+      const build = skew.map((_, p) => fuse * load(hour, p));
+      const peak = skew.map((_, p) => fuse * Math.max(...shape.map((_, h) => load(h, p))));
       // Without load management every charger needs 16 A reserved on all three phases at the building's peak.
       const stat = Math.max(0, Math.floor((fuse - Math.max(...peak)) / 16));
       // With VOOL: spare current on each phase is shared; a car needs at least 6 A on one phase and is moved to the freest phase.

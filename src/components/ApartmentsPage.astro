@@ -9,7 +9,7 @@ interface Props { lang: 'et' | 'en' }
 const { lang } = Astro.props;
 const c = apartments[lang];
 const alt = lang === 'et'
-  ? { gallery: 'VOOLi laadijad kortermajade juures', garage: 'VOOLi laadijad kortermaja maa-aluses parklas', pole: 'VOOLi laadija kortermaja maa-aluses parklas, naine jälgib laadimist telefonist', wall: 'VOOLi laadijate rida uue kortermaja parkla seinal', top: 'VOOLi laadijad kortermaja parkimiskohtadel, vaade ülalt' }
+  ? { gallery: 'VOOLu laadijad kortermajade juures', garage: 'VOOLu laadijad kortermaja maa-aluses parklas', pole: 'VOOLu laadija kortermaja maa-aluses parklas, naine jälgib laadimist telefonist', wall: 'VOOLu laadijate rida uue kortermaja parkla seinal', top: 'VOOLu laadijad kortermaja parkimiskohtadel, vaade ülalt' }
   : { gallery: 'VOOL chargers at apartment buildings', garage: 'VOOL chargers in the underground car park of an apartment building', pole: 'VOOL charger in an apartment building garage; a woman follows the charging on her phone', wall: 'A row of VOOL chargers on the garage wall of a new apartment building', top: 'VOOL chargers at apartment parking spaces, seen from above' };
 const b = lang === 'et'
   ? {
