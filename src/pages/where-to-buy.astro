@@ -93,6 +93,14 @@ const total = countries.reduce((n, c) => n + c.partners.length, 0);
     const L = (window as any).L;
     const map = L.map(mapEl, { scrollWheelZoom: false }).setView([55, 12], 4);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 15, attribution: '© OpenStreetMap contributors' }).addTo(map);
+    // Plain scrolling moves the page; Ctrl/Cmd + scroll, or a trackpad pinch, zooms the map.
+    let acc = 0;
+    mapEl.addEventListener('wheel', (e) => {
+      if (!(e.ctrlKey || e.metaKey)) return;
+      e.preventDefault(); acc += e.deltaY;
+      if (Math.abs(acc) < 30) return;
+      map.setZoomAround(map.mouseEventToContainerPoint(e), map.getZoom() + (acc < 0 ? 1 : -1)); acc = 0;
+    }, { passive: false });
     const pins: { m: any; country: string; card: HTMLElement }[] = [];
     document.querySelectorAll<HTMLElement>('.partner').forEach((card) => {
       const country = card.closest<HTMLElement>('.country')!.dataset.name!;
