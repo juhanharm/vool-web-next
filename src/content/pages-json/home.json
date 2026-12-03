@@ -74,6 +74,10 @@
           "src": "/img/logos/dsv.svg"
         },
         {
+          "name": "Scania",
+          "src": "/img/logos/scania.svg"
+        },
+        {
           "name": "Alexela",
           "src": "/img/logos/alexela.svg"
         },
@@ -82,16 +86,44 @@
           "src": "/img/logos/elering.svg"
         },
         {
+          "name": "Ülemiste City",
+          "src": "/img/logos/ulemiste-city.svg"
+        },
+        {
+          "name": "Smartposti",
+          "src": "/img/logos/smartposti.webp"
+        },
+        {
+          "name": "A. Le Coq",
+          "src": "/img/logos/a-le-coq.svg"
+        },
+        {
           "name": "Heidelberg Materials",
           "src": "/img/logos/heidelberg-materials.svg"
+        },
+        {
+          "name": "RMK",
+          "src": "/img/logos/rmk.svg"
+        },
+        {
+          "name": "Veho",
+          "src": "/img/logos/veho.svg"
         },
         {
           "name": "AkzoNobel",
           "src": "/img/logos/akzonobel.svg"
         },
         {
+          "name": "Tallinna Linnatransport",
+          "src": "/img/logos/tallinna-linnatransport.svg"
+        },
+        {
           "name": "Europcar",
           "src": "/img/logos/europcar.webp"
+        },
+        {
+          "name": "Foxway",
+          "src": "/img/logos/foxway.svg"
         },
         {
           "name": "Hansabuss",
