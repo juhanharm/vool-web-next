@@ -164,6 +164,18 @@
         {
           "name": "Mitsubishi Electric",
           "src": "/img/logos/mitsubishi-electric.svg"
+        },
+        {
+          "name": "Gaso",
+          "src": "/img/logos/gaso.svg"
+        },
+        {
+          "name": "Crédito Agrícola",
+          "src": "/img/logos/credito-agricola.svg"
+        },
+        {
+          "name": "Amserv",
+          "src": "/img/logos/amserv.svg"
         }
       ]
     },
