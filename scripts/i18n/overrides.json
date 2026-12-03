@@ -16,7 +16,8 @@
   "1056": "Funktioniert mit allen Wallboxen mit OCPP 1.6 und 2.0.1, auch von anderen Marken.",
   "1503": "Wallboxen mit OCPP 1.6 oder 2.0.1 lassen sich an das VOOL Portal anbinden.",
   "318": "Sicherungsgrenze",
-  "1214": "Binden Sie Wallboxen anderer Hersteller über OCPP 1.6 oder 2.0.1 an."
+  "1214": "Binden Sie Wallboxen anderer Hersteller über OCPP 1.6 oder 2.0.1 an.",
+  "1648": "Kontaktieren Sie uns"
  },
  "es": {
   "328": "Cuéntanos cómo es tu instalación. Respondemos en 1–2 días laborables.",
@@ -35,7 +36,8 @@
   "1056": "Funciona con todos los cargadores OCPP 1.6 y 2.0.1, también de otras marcas.",
   "1503": "Los cargadores compatibles con OCPP 1.6 o 2.0.1 se pueden añadir al VOOL Portal.",
   "318": "Límite del fusible",
-  "1214": "Añade cargadores de otros fabricantes por OCPP 1.6 o 2.0.1."
+  "1214": "Añade cargadores de otros fabricantes por OCPP 1.6 o 2.0.1.",
+  "1648": "Contáctanos"
  },
  "et": {
   "328": "Räägi meile oma objektist. Vastame 1–2 tööpäeva jooksul.",
@@ -54,7 +56,8 @@
   "1056": "Töötab kõigi OCPP 1.6 ja 2.0.1 laadijatega, ka teiste tootjate omadega.",
   "1503": "Laadijad, mis toetavad OCPP 1.6 või 2.0.1, saab VOOL Portali lisada.",
   "318": "Kaitsme piir",
-  "1214": "Lisa teiste tootjate laadijaid OCPP 1.6 või 2.0.1 kaudu."
+  "1214": "Lisa teiste tootjate laadijaid OCPP 1.6 või 2.0.1 kaudu.",
+  "1648": "Võta meiega ühendust"
  },
  "fi": {
   "328": "Kerro meille kohteestasi. Vastaamme 1–2 arkipäivän kuluessa.",
@@ -73,7 +76,8 @@
   "1056": "Toimii kaikkien OCPP 1.6- ja 2.0.1 -latauslaitteiden kanssa, myös muiden merkkien.",
   "1503": "Latauslaitteet, jotka tukevat OCPP 1.6:ta tai 2.0.1:aa, voi lisätä VOOL Portaliin.",
   "318": "Sulakkeen raja",
-  "1214": "Lisää muiden valmistajien latauslaitteita OCPP 1.6:n tai 2.0.1:n kautta."
+  "1214": "Lisää muiden valmistajien latauslaitteita OCPP 1.6:n tai 2.0.1:n kautta.",
+  "1648": "Ota yhteyttä"
  },
  "fr": {
   "328": "Parlez-nous de votre site. Nous répondons sous 1 à 2 jours ouvrés.",
@@ -92,7 +96,8 @@
   "1056": "Compatible avec toutes les bornes OCPP 1.6 et 2.0.1, y compris d’autres marques.",
   "1503": "Les bornes compatibles OCPP 1.6 ou 2.0.1 peuvent être ajoutées au VOOL Portal.",
   "318": "Limite du fusible",
-  "1214": "Ajoutez des bornes d’autres fabricants via OCPP 1.6 ou 2.0.1."
+  "1214": "Ajoutez des bornes d’autres fabricants via OCPP 1.6 ou 2.0.1.",
+  "1648": "Contactez-nous"
  },
  "it": {
   "328": "Parlaci del tuo sito. Rispondiamo entro 1–2 giorni lavorativi.",
@@ -111,7 +116,8 @@
   "1056": "Funziona con tutte le wallbox OCPP 1.6 e 2.0.1, anche di altre marche.",
   "1503": "Le wallbox che supportano OCPP 1.6 o 2.0.1 si possono aggiungere al VOOL Portal.",
   "318": "Limite del fusibile",
-  "1214": "Aggiungi wallbox di altri produttori tramite OCPP 1.6 o 2.0.1."
+  "1214": "Aggiungi wallbox di altri produttori tramite OCPP 1.6 o 2.0.1.",
+  "1648": "Contattaci"
  },
  "lt": {
   "328": "Papasakokite apie savo objektą. Atsakome per 1–2 darbo dienas.",
@@ -130,7 +136,8 @@
   "1056": "Veikia su visomis OCPP 1.6 ir 2.0.1 stotelėmis, taip pat ir kitų gamintojų.",
   "1503": "Stoteles, palaikančias OCPP 1.6 arba 2.0.1, galima pridėti prie VOOL Portal.",
   "318": "Saugiklio riba",
-  "1214": "Pridėkite kitų gamintojų stoteles per OCPP 1.6 arba 2.0.1."
+  "1214": "Pridėkite kitų gamintojų stoteles per OCPP 1.6 arba 2.0.1.",
+  "1648": "Susisiekite su mumis"
  },
  "lv": {
   "328": "Pastāstiet par savu objektu. Atbildēsim 1–2 darba dienu laikā.",
@@ -149,7 +156,8 @@
   "1056": "Darbojas ar visām OCPP 1.6 un 2.0.1 uzlādes stacijām, arī citu zīmolu.",
   "1503": "Stacijas, kas atbalsta OCPP 1.6 vai 2.0.1, var pievienot VOOL Portal.",
   "318": "Drošinātāja robeža",
-  "1214": "Pievienojiet citu ražotāju uzlādes stacijas, izmantojot OCPP 1.6 vai 2.0.1."
+  "1214": "Pievienojiet citu ražotāju uzlādes stacijas, izmantojot OCPP 1.6 vai 2.0.1.",
+  "1648": "Sazinieties ar mums"
  },
  "no": {
   "328": "Fortell oss om anlegget ditt. Vi svarer innen 1–2 virkedager.",
@@ -168,7 +176,8 @@
   "1056": "Fungerer med alle ladebokser med OCPP 1.6 og 2.0.1, også andre merker.",
   "1503": "Ladebokser som støtter OCPP 1.6 eller 2.0.1, kan legges til i VOOL Portal.",
   "318": "Sikringsgrense",
-  "1214": "Legg til ladebokser fra andre produsenter via OCPP 1.6 eller 2.0.1."
+  "1214": "Legg til ladebokser fra andre produsenter via OCPP 1.6 eller 2.0.1.",
+  "1648": "Kontakt oss"
  },
  "pl": {
   "328": "Opowiedz nam o swoim obiekcie. Odpowiadamy w ciągu 1–2 dni roboczych.",
@@ -187,7 +196,8 @@
   "1056": "Działa ze wszystkimi ładowarkami OCPP 1.6 i 2.0.1, także innych marek.",
   "1503": "Ładowarki obsługujące OCPP 1.6 lub 2.0.1 można dodać do VOOL Portal.",
   "318": "Limit zabezpieczenia",
-  "1214": "Dodawaj ładowarki innych producentów przez OCPP 1.6 lub 2.0.1."
+  "1214": "Dodawaj ładowarki innych producentów przez OCPP 1.6 lub 2.0.1.",
+  "1648": "Skontaktuj się z nami"
  },
  "pt": {
   "328": "Fale-nos do seu local. Respondemos em 1–2 dias úteis.",
@@ -206,7 +216,8 @@
   "1056": "Funciona com todos os carregadores OCPP 1.6 e 2.0.1, incluindo os de outras marcas.",
   "1503": "Os carregadores que suportam OCPP 1.6 ou 2.0.1 podem ser adicionados ao VOOL Portal.",
   "318": "Limite do fusível",
-  "1214": "Adicione carregadores de outros fabricantes por OCPP 1.6 ou 2.0.1."
+  "1214": "Adicione carregadores de outros fabricantes por OCPP 1.6 ou 2.0.1.",
+  "1648": "Contacte-nos"
  },
  "ru": {
   "328": "Расскажите о своём объекте. Мы ответим в течение 1–2 рабочих дней.",
@@ -225,7 +236,8 @@
   "1056": "Работает со всеми станциями OCPP 1.6 и 2.0.1, в том числе других марок.",
   "1503": "Станции с поддержкой OCPP 1.6 или 2.0.1 можно добавить в VOOL Portal.",
   "318": "Лимит предохранителя",
-  "1214": "Добавляйте станции других производителей по OCPP 1.6 или 2.0.1."
+  "1214": "Добавляйте станции других производителей по OCPP 1.6 или 2.0.1.",
+  "1648": "Свяжитесь с нами"
  },
  "sk": {
   "328": "Povedzte nám o svojom objekte. Odpovieme do 1–2 pracovných dní.",
@@ -244,7 +256,8 @@
   "1056": "Funguje so všetkými nabíjačkami s OCPP 1.6 a 2.0.1, aj iných značiek.",
   "1503": "Nabíjačky s podporou OCPP 1.6 alebo 2.0.1 možno pridať do VOOL Portal.",
   "318": "Limit ističa",
-  "1214": "Pridajte nabíjačky iných výrobcov cez OCPP 1.6 alebo 2.0.1."
+  "1214": "Pridajte nabíjačky iných výrobcov cez OCPP 1.6 alebo 2.0.1.",
+  "1648": "Kontaktujte nás"
  },
  "sv": {
   "328": "Berätta om din anläggning. Vi svarar inom 1–2 arbetsdagar.",
@@ -263,6 +276,7 @@
   "1056": "Fungerar med alla laddboxar med OCPP 1.6 och 2.0.1, även andra märken.",
   "1503": "Laddboxar som stöder OCPP 1.6 eller 2.0.1 kan läggas till i VOOL Portal.",
   "318": "Säkringsgräns",
-  "1214": "Lägg till laddboxar från andra tillverkare via OCPP 1.6 eller 2.0.1."
+  "1214": "Lägg till laddboxar från andra tillverkare via OCPP 1.6 eller 2.0.1.",
+  "1648": "Kontakta oss"
  }
 }
