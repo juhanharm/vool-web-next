@@ -74,6 +74,10 @@
           "src": "/img/logos/dpd.svg"
         },
         {
+          "name": "SEB",
+          "src": "/img/logos/seb.svg"
+        },
+        {
           "name": "DSV",
           "src": "/img/logos/dsv.svg"
         },
@@ -156,6 +160,10 @@
         {
           "name": "Brink’s",
           "src": "/img/logos/brinks.svg"
+        },
+        {
+          "name": "Mitsubishi Electric",
+          "src": "/img/logos/mitsubishi-electric.svg"
         }
       ]
     },
