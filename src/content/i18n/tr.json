@@ -1687,6 +1687,9 @@
 "11 modül, LAN veya 4G",
 "Güç: her şarj cihazının kendi hattı ve koruması vardır, genellikle 5G6 ve C32 RCBO",
 "Veri: switch'ten CAT6, CAN zinciri veya WiFi",
-"Ölçüm: her faz"
+"Ölçüm: her faz",
+"ISO 15118 şarj cihazlarıyla çalışır",
+"ISO 15118-20 destekli yeni VOOL şarj cihazı aynı yük yönetimini kullanır. Yeni ve önceki VOOL şarj cihazları aynı sahada birlikte çalışır; böylece mevcut kurulum genişletilebilir.",
+"Yeni ISO 15118 şarj cihazları ve önceki VOOL şarj cihazları aynı LMC ile birlikte çalışır"
 ]
 }

@@ -1687,6 +1687,9 @@
 "11 moduļi, LAN vai 4G",
 "Barošana: katrai uzlādes stacijai sava līnija un aizsardzība, parasti 5G6 un C32 RCBO",
 "Dati: CAT6 no komutatora, CAN ķēde vai WiFi",
-"Mērīšana: katra fāze"
+"Mērīšana: katra fāze",
+"Darbojas ar ISO 15118 uzlādes stacijām",
+"Jaunā VOOL uzlādes stacija ar ISO 15118-20 izmanto to pašu slodzes vadību. Jaunās un agrākās VOOL uzlādes stacijas vienā objektā darbojas kopā, tāpēc esošu uzstādījumu var paplašināt.",
+"Jaunās ISO 15118 uzlādes stacijas un agrākās VOOL stacijas darbojas kopā ar vienu un to pašu LMC"
 ]
 }

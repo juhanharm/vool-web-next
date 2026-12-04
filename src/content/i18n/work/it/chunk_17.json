@@ -27,5 +27,8 @@
  "11 moduli, LAN o 4G",
  "Alimentazione: ogni stazione ha la propria linea e la propria protezione, di norma 5G6 e un magnetotermico differenziale C32",
  "Dati: CAT6 da uno switch, catena CAN o WiFi",
- "Misura: ogni fase"
+ "Misura: ogni fase",
+ "Funziona con le stazioni ISO 15118",
+ "La nuova stazione di ricarica VOOL con ISO 15118-20 usa la stessa gestione del carico. Le stazioni VOOL nuove e quelle precedenti lavorano insieme nello stesso sito, quindi un impianto esistente si può ampliare.",
+ "Le nuove stazioni ISO 15118 e le stazioni VOOL precedenti lavorano insieme sullo stesso LMC"
 ]

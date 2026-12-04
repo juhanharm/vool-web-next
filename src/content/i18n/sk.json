@@ -1687,6 +1687,9 @@
 "11 modulov, LAN alebo 4G",
 "Napájanie: každá nabíjačka má vlastný vývod a istenie, zvyčajne 5G6 a prúdový chránič s ističom C32",
 "Dáta: CAT6 zo switchu, reťazec CAN alebo WiFi",
-"Meranie: každá fáza"
+"Meranie: každá fáza",
+"Funguje s nabíjačkami ISO 15118",
+"Nová nabíjačka VOOL s ISO 15118-20 využíva to isté riadenie záťaže. Nové a staršie nabíjačky VOOL pracujú spolu na jednom mieste, takže existujúcu inštaláciu možno rozšíriť.",
+"Nové nabíjačky ISO 15118 a staršie nabíjačky VOOL pracujú spolu na tom istom LMC"
 ]
 }

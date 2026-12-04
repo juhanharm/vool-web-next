@@ -1680,6 +1680,9 @@
 "11 modulių, LAN arba 4G",
 "Maitinimas: kiekvienai stotelei atskira linija ir apsauga, paprastai 5G6 ir C32 RCBO",
 "Duomenys: CAT6 iš komutatoriaus, CAN grandinė arba WiFi",
-"Matavimas: kiekviena fazė"
+"Matavimas: kiekviena fazė",
+"Veikia su ISO 15118 stotelėmis",
+"Nauja VOOL įkrovimo stotelė su ISO 15118-20 naudoja tą patį apkrovos valdymą. Naujos ir ankstesnės VOOL stotelės veikia kartu tame pačiame objekte, todėl esamą įrengimą galima plėsti.",
+"Naujos ISO 15118 stotelės ir ankstesnės VOOL stotelės veikia kartu su tuo pačiu LMC"
 ]
 }

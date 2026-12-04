@@ -27,5 +27,8 @@
  "11 módulos, LAN o 4G",
  "Alimentación: cada cargador tiene su propia línea y protección, normalmente 5G6 y un RCBO C32",
  "Datos: CAT6 desde un switch, cadena CAN o WiFi",
- "Medición: cada fase"
+ "Medición: cada fase",
+ "Funciona con cargadores ISO 15118",
+ "El nuevo cargador VOOL con ISO 15118-20 usa la misma gestión de carga. Los cargadores VOOL nuevos y los anteriores funcionan juntos en la misma instalación, por lo que una instalación existente se puede ampliar.",
+ "Los nuevos cargadores ISO 15118 y los cargadores VOOL anteriores funcionan juntos con el mismo LMC"
 ]

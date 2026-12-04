@@ -1687,6 +1687,9 @@
 "11 modułów, LAN lub 4G",
 "Zasilanie: każda ładowarka ma własny obwód i zabezpieczenie, zwykle 5G6 i RCBO C32",
 "Dane: CAT6 ze switcha, łańcuch CAN lub WiFi",
-"Pomiar: każda faza"
+"Pomiar: każda faza",
+"Działa z ładowarkami ISO 15118",
+"Nowa ładowarka VOOL z ISO 15118-20 korzysta z tego samego zarządzania obciążeniem. Nowe i wcześniejsze ładowarki VOOL pracują razem w jednym obiekcie, więc istniejącą instalację można rozbudować.",
+"Nowe ładowarki ISO 15118 i wcześniejsze ładowarki VOOL pracują razem z tym samym LMC"
 ]
 }

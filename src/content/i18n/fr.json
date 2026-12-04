@@ -1687,6 +1687,9 @@
 "11 modules, LAN ou 4G",
 "Alimentation : chaque borne a sa propre ligne et sa protection, en général 5G6 et un disjoncteur différentiel C32",
 "Données : CAT6 depuis un switch, chaîne CAN ou WiFi",
-"Mesure : chaque phase"
+"Mesure : chaque phase",
+"Compatible avec les bornes ISO 15118",
+"La nouvelle borne VOOL avec ISO 15118-20 utilise la même gestion de charge. Les nouvelles bornes VOOL et les précédentes fonctionnent ensemble sur un même site : une installation existante peut donc être étendue.",
+"Les nouvelles bornes ISO 15118 et les bornes VOOL précédentes fonctionnent ensemble sur le même LMC"
 ]
 }

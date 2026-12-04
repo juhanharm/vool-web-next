@@ -54,6 +54,12 @@
           "text": "Have solar panels? The car charges on the surplus instead of sending it to the grid.",
           "href": "/solutions/solar-charging/",
           "more": "Solar charging"
+        },
+        {
+          "title": "Works with ISO 15118 chargers",
+          "text": "The new VOOL Charger with ISO 15118-20 runs on the same load management. New and earlier VOOL chargers work together on one site, so you can extend an existing installation.",
+          "href": "/products/vool-charger/",
+          "more": "VOOL Charger"
         }
       ]
     },

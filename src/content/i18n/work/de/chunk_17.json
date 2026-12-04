@@ -27,5 +27,8 @@
  "11 Teilungseinheiten, LAN oder 4G",
  "Strom: jede Ladestation mit eigener Zuleitung und eigenem Schutz, typisch 5G6 und FI/LS C32",
  "Daten: CAT6 vom Switch, CAN-Kette oder WLAN",
- "Messung: jede Phase"
+ "Messung: jede Phase",
+ "Funktioniert mit ISO-15118-Ladestationen",
+ "Die neue VOOL-Ladestation mit ISO 15118-20 nutzt dasselbe Lastmanagement. Neue und frühere VOOL-Ladestationen arbeiten am selben Standort zusammen, sodass sich eine bestehende Anlage erweitern lässt.",
+ "Neue ISO-15118-Ladestationen und frühere VOOL-Ladestationen arbeiten am selben LMC zusammen"
 ]

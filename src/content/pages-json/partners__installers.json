@@ -76,7 +76,8 @@
       },
       "points": [
         "Each charger has its own power cable and circuit breaker",
-        "Add chargers later without changing the main board"
+        "Add chargers later without changing the main board",
+        "New ISO 15118 chargers and earlier VOOL chargers work together on the same LMC"
       ]
     },
     {

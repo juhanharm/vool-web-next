@@ -1687,6 +1687,9 @@
 "11 moduler, LAN eller 4G",
 "Strøm: hver lader har egen kurs og eget vern, vanligvis 5G6 og C32 jordfeilautomat",
 "Data: CAT6 fra en switch, en CAN-kjede eller WiFi",
-"Måling: hver fase"
+"Måling: hver fase",
+"Fungerer med ISO 15118-ladere",
+"Den nye VOOL-laderen med ISO 15118-20 bruker den samme laststyringen. Nye og tidligere VOOL-ladere fungerer sammen på samme anlegg, så et eksisterende anlegg kan utvides.",
+"Nye ISO 15118-ladere og tidligere VOOL-ladere fungerer sammen på samme LMC"
 ]
 }

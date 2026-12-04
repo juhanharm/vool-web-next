@@ -1680,6 +1680,9 @@
 "11 moodulikohta, LAN või 4G",
 "Toide: igal laadijal oma liin ja kaitse, tavaliselt 5G6 ja C32 kombineeritud rikkevoolu- ja liinikaitse",
 "Andmeside: CAT6 switchist, CAN-ahel või WiFi",
-"Mõõtmine: iga faas"
+"Mõõtmine: iga faas",
+"Töötab ISO 15118 laadijatega",
+"Uus ISO 15118-20 toega VOOLu laadija kasutab sama koormusjuhtimist. Uued ja varasemad VOOLu laadijad töötavad samal objektil koos, nii et olemasolevat paigaldust saab laiendada.",
+"Uued ISO 15118 laadijad ja varasemad VOOLu laadijad töötavad koos sama LMC-ga"
 ]
 }

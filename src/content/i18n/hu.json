@@ -1687,6 +1687,9 @@
 "11 modul, LAN vagy 4G",
 "Tápellátás: minden töltőnek saját áramköre és védelme van, jellemzően 5G6 és C32 kombinált védőkapcsoló",
 "Adat: CAT6 switchről, CAN-lánc vagy WiFi",
-"Mérés: minden fázis"
+"Mérés: minden fázis",
+"Működik az ISO 15118 töltőkkel",
+"Az új, ISO 15118-20 szabványú VOOL töltő ugyanazt a terheléskezelést használja. Az új és a korábbi VOOL töltők egy helyszínen együtt működnek, így a meglévő telepítés bővíthető.",
+"Az új ISO 15118 töltők és a korábbi VOOL töltők ugyanazon az LMC-n együtt működnek"
 ]
 }

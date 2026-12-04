@@ -27,5 +27,8 @@
  "11 moduler, LAN eller 4G",
  "Kraft: varje laddare har egen ledning och eget skydd, vanligen 5G6 och C32 personskyddsbrytare",
  "Data: CAT6 från en switch, en CAN-slinga eller WiFi",
- "Mätning: varje fas"
+ "Mätning: varje fas",
+ "Fungerar med ISO 15118-laddare",
+ "Den nya VOOL-laddaren med ISO 15118-20 använder samma lastbalansering. Nya och tidigare VOOL-laddare fungerar tillsammans på samma anläggning, så en befintlig installation kan byggas ut.",
+ "Nya ISO 15118-laddare och tidigare VOOL-laddare fungerar tillsammans på samma LMC"
 ]

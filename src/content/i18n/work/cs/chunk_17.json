@@ -27,5 +27,8 @@
  "11 modulů, LAN nebo 4G",
  "Napájení: každá nabíječka má vlastní vývod a jištění, obvykle 5G6 a proudový chránič s jističem C32",
  "Data: CAT6 ze switche, řetězec CAN nebo WiFi",
- "Měření: každá fáze"
+ "Měření: každá fáze",
+ "Funguje s nabíječkami ISO 15118",
+ "Nová nabíječka VOOL s ISO 15118-20 využívá stejné řízení zátěže. Nové a starší nabíječky VOOL pracují společně na jednom místě, takže stávající instalaci lze rozšířit.",
+ "Nové nabíječky ISO 15118 a starší nabíječky VOOL pracují společně na stejném LMC"
 ]

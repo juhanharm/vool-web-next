@@ -1675,5 +1675,8 @@
 "11 modules, LAN or 4G",
 "Power: each charger has its own line and breaker, typically 5G6 and a C32 RCBO",
 "Data: CAT6 from a switch, a CAN chain or WiFi",
-"Measurement: every phase"
+"Measurement: every phase",
+"Works with ISO 15118 chargers",
+"The new VOOL Charger with ISO 15118-20 runs on the same load management. New and earlier VOOL chargers work together on one site, so you can extend an existing installation.",
+"New ISO 15118 chargers and earlier VOOL chargers work together on the same LMC"
 ]
