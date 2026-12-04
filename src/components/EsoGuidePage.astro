@@ -1,0 +1,97 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from './Faq.astro';
+import EsoIllo from './EsoIllo.astro';
+import { esoGuide } from '../content/esoGuide';
+
+interface Props { lang: 'lt' | 'en' }
+const { lang } = Astro.props;
+const c = esoGuide[lang];
+const howTo = {
+  '@type': 'HowTo', name: c.title, description: c.meta.description, inLanguage: lang,
+  step: c.steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.title, text: s.text })),
+};
+---
+<Base lang={lang} title={c.meta.title} description={c.meta.description}
+  alternates={{ lt: esoGuide.lt.path, en: esoGuide.en.path }} jsonld={[howTo]}>
+
+  <section class="section dark">
+    <div class="wrap narrow">
+      <a class="back" href={c.back.href}>← {c.back.label}</a>
+      <span class="eyebrow">{c.eyebrow}</span>
+      <h1>{c.title}</h1>
+      <p class="lead">{c.lead}</p>
+      <ul class="facts">{c.facts.map((f) => <li>{f}</li>)}</ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap two">
+      <div>
+        <h2>{c.whyTitle}</h2>
+        {c.why.map((p) => <p class="muted">{p}</p>)}
+      </div>
+      <div class="card">
+        <h3>{c.needTitle}</h3>
+        <ul class="checks">{c.need.map((n) => <li>{n}</li>)}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="wrap">
+      <h2>{c.stepsTitle}</h2>
+      <ol class="gsteps">
+        {c.steps.map((s, i) => (
+          <li>
+            <div class="txt">
+              <span class="num">{i + 1}</span>
+              <h3>{s.title}</h3>
+              <p class="muted">{s.text}</p>
+              {s.link && <p><a class="ext" href={s.link.href} target="_blank" rel="noopener">{s.link.label} ↗</a></p>}
+            </div>
+            <div class="pic"><EsoIllo step={i + 1} alt={s.title} /></div>
+          </li>
+        ))}
+      </ol>
+      <p class="small muted">{c.illo}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <h2>{c.afterTitle}</h2>
+      <ul class="checks">{c.after.map((n) => <li>{n}</li>)}</ul>
+    </div>
+  </section>
+
+  <Faq title={c.faqTitle} items={c.faq as any} />
+
+  <section class="section soft">
+    <div class="wrap narrow cta">
+      <h2>{c.cta.title}</h2>
+      <a class="btn primary" href={c.cta.href}>{c.cta.label}</a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .narrow { max-width: 860px; }
+  .back { display: inline-block; margin-bottom: 22px; color: #cfcfcf; font-size: .9rem; text-decoration: none; }
+  .back:hover { color: #fff; }
+  .facts { list-style: none; padding: 0; margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .facts li { border: 1px solid #4a4a4a; border-radius: 999px; padding: 6px 14px; font-size: .86rem; color: #e6e6e6; }
+  .two { display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: start; }
+  .two p { margin-top: 14px; }
+  @media (max-width: 900px) { .two { grid-template-columns: 1fr; gap: 28px; } }
+  .checks { list-style: none; padding: 0; margin: 16px 0 0; }
+  .checks li { padding: 7px 0 7px 30px; position: relative; }
+  .checks li::before { content: '✓'; position: absolute; left: 0; color: var(--green); font-weight: 700; }
+  .gsteps { list-style: none; padding: 0; margin: 32px 0 20px; display: grid; gap: 22px; }
+  .gsteps li { display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px; align-items: center; background: #fff; border-radius: var(--radius); padding: 28px 32px; }
+  @media (max-width: 800px) { .gsteps li { grid-template-columns: 1fr; gap: 18px; padding: 22px 18px; } }
+  .num { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--orange-btn); color: #fff; font-weight: 600; margin-bottom: 14px; }
+  .gsteps h3 { margin-bottom: 8px; }
+  .ext { color: var(--orange); }
+  .cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+</style>

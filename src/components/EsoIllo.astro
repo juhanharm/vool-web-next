@@ -1,0 +1,127 @@
+---
+// Our own simplified drawings of the seven ESO self-service steps. Not screenshots:
+// a generic window with the one control the step is about highlighted in orange.
+interface Props { step: number; alt: string }
+const { step, alt } = Astro.props;
+const menu = ['', 'Objektai', '', ''];
+---
+<svg class="eso" viewBox="0 0 560 320" role="img" aria-label={alt}>
+  <rect x="1" y="1" width="558" height="318" rx="14" class="win" />
+  <path d="M1 44H559" class="ln" />
+  <circle cx="22" cy="23" r="5" class="dot" /><circle cx="40" cy="23" r="5" class="dot" /><circle cx="58" cy="23" r="5" class="dot" />
+  <rect x="190" y="12" width="180" height="22" rx="11" class="pill" />
+  <text x="280" y="27" text-anchor="middle" class="s">mano.eso.lt</text>
+
+  {step === 1 && (
+    <g>
+      <rect x="150" y="80" width="260" height="196" rx="12" class="card" />
+      <rect x="180" y="104" width="120" height="10" rx="5" class="bar" />
+      <rect x="180" y="124" width="200" height="8" rx="4" class="bar l" />
+      <rect x="180" y="156" width="200" height="40" rx="8" class="hi" />
+      <text x="280" y="181" text-anchor="middle" class="t w">Namai</text>
+      <rect x="180" y="208" width="200" height="40" rx="8" class="btn" />
+      <text x="280" y="233" text-anchor="middle" class="t">Verslas</text>
+    </g>
+  )}
+
+  {step > 1 && (
+    <g>
+      <path d="M150 44V319" class="ln" />
+      {menu.map((m, i) => m
+        ? <g><rect x="14" y={66 + i * 40} width="122" height="30" rx="8" class={step === 2 ? 'hi' : 'sel'} /><text x="28" y={86 + i * 40} class={step === 2 ? 't w' : 't'}>{m}</text></g>
+        : <rect x="24" y={76 + i * 40} width={[70, 0, 86, 60][i]} height="9" rx="4.5" class="bar l" />)}
+    </g>
+  )}
+
+  {step === 2 && (
+    <g>
+      <rect x="174" y="68" width="150" height="12" rx="6" class="bar" />
+      {[0, 1, 2].map((i) => <rect x="174" y={104 + i * 56} width="362" height="42" rx="8" class="card" />)}
+      {[0, 1, 2].map((i) => <rect x="190" y={121 + i * 56} width={[190, 150, 170][i]} height="8" rx="4" class="bar l" />)}
+    </g>
+  )}
+
+  {step === 3 && (
+    <g>
+      <rect x="174" y="68" width="90" height="12" rx="6" class="bar" />
+      <rect x="290" y="58" width="246" height="34" rx="8" class="hi" />
+      <text x="413" y="80" text-anchor="middle" class="s w">Priskirti teises rinkos dalyviams</text>
+      {[0, 1, 2].map((i) => <rect x="174" y={112 + i * 56} width="362" height="42" rx="8" class="card" />)}
+      {[0, 1, 2].map((i) => <rect x="190" y={129 + i * 56} width={[190, 150, 170][i]} height="8" rx="4" class="bar l" />)}
+    </g>
+  )}
+
+  {step === 4 && (
+    <g>
+      <rect x="174" y="68" width="150" height="12" rx="6" class="bar" />
+      {[0, 1].map((i) => <rect x="174" y={100 + i * 56} width="362" height="42" rx="8" class="card" />)}
+      <rect x="188" y="112" width="18" height="18" rx="4" class="hi" /><path d="M192 121l4 4 7-8" class="tick" />
+      <rect x="188" y="168" width="18" height="18" rx="4" class="box" />
+      <rect x="220" y="117" width="200" height="8" rx="4" class="bar" />
+      <rect x="220" y="173" width="160" height="8" rx="4" class="bar l" />
+      <rect x="426" y="246" width="110" height="38" rx="8" class="hi" />
+      <text x="481" y="270" text-anchor="middle" class="t w">Toliau</text>
+    </g>
+  )}
+
+  {step === 5 && (
+    <g>
+      <rect x="174" y="62" width="362" height="36" rx="8" class="card" />
+      <text x="190" y="85" class="t">Trečiosios šalys</text>
+      <path d="M512 76l6 6 6-6" class="chev" />
+      {[0, 1, 2].map((i) => <rect x="174" y={112 + i * 46} width="362" height="36" rx="8" class="card" />)}
+      <rect x="188" y="121" width="18" height="18" rx="4" class="box" />
+      <rect x="220" y="126" width="150" height="8" rx="4" class="bar l" />
+      <rect x="188" y="167" width="18" height="18" rx="4" class="hi" /><path d="M192 176l4 4 7-8" class="tick" />
+      <text x="220" y="181" class="t">UAB „Baltpool“</text>
+      <rect x="188" y="213" width="18" height="18" rx="4" class="box" />
+      <rect x="220" y="218" width="180" height="8" rx="4" class="bar l" />
+    </g>
+  )}
+
+  {step === 6 && (
+    <g>
+      <text x="174" y="78" class="s">Teisės galiojimas iki</text>
+      <rect x="174" y="88" width="210" height="38" rx="8" class="hi o" />
+      <text x="190" y="112" class="t">+ 1 metai (366 d.)</text>
+      <rect x="352" y="98" width="18" height="18" rx="3" class="cal" /><path d="M352 104H370" class="cal" />
+      {[0, 1].map((i) => <g><rect x="174" y={150 + i * 36} width="18" height="18" rx="4" class="hi" /><path d={`M178 ${159 + i * 36}l4 4 7-8`} class="tick" /><rect x="206" y={155 + i * 36} width={[250, 210][i]} height="8" rx="4" class="bar l" /></g>)}
+      <rect x="426" y="246" width="110" height="38" rx="8" class="hi" />
+      <text x="481" y="270" text-anchor="middle" class="t w">Toliau</text>
+    </g>
+  )}
+
+  {step === 7 && (
+    <g>
+      <rect x="174" y="62" width="362" height="62" rx="8" class="card" />
+      <text x="190" y="86" class="t">UAB „Baltpool“</text>
+      <text x="190" y="108" class="s">366 d.</text>
+      <rect x="174" y="140" width="250" height="40" rx="8" class="hi" />
+      <text x="299" y="165" text-anchor="middle" class="t w">Suteikti prieigos teises</text>
+      <rect x="174" y="208" width="362" height="54" rx="8" class="ok" />
+      <circle cx="200" cy="235" r="11" class="okdot" /><path d="M194 235l4 4 8-9" class="tick" />
+      <text x="222" y="240" class="s d">Sveikiname, jūsų sutikimas pateiktas.</text>
+    </g>
+  )}
+</svg>
+
+<style>
+  .eso { display: block; width: 100%; height: auto; font-family: 'Poppins', system-ui, sans-serif; }
+  .win { fill: #fff; stroke: var(--line); stroke-width: 2; }
+  .ln { stroke: var(--line); stroke-width: 1.5; fill: none; }
+  .dot { fill: #d6d6d6; }
+  .pill { fill: #f4f4f4; }
+  .card { fill: #fff; stroke: #d6d6d6; stroke-width: 1.5; }
+  .btn { fill: #fff; stroke: #b8b8b8; stroke-width: 1.5; }
+  .bar { fill: #b8b8b8; } .bar.l { fill: #e2e2e2; }
+  .sel { fill: #f4f4f4; }
+  .box { fill: #fff; stroke: #b8b8b8; stroke-width: 1.5; }
+  .hi { fill: var(--orange-btn); }
+  .hi.o { fill: #fff; stroke: var(--orange-btn); stroke-width: 2.5; }
+  .ok { fill: #eaf3de; stroke: #97c459; stroke-width: 1.5; }
+  .okdot { fill: #3b6d11; }
+  .tick { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .chev, .cal { fill: none; stroke: #757575; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .t { font-size: 14px; fill: var(--ink); } .s { font-size: 12px; fill: var(--grey); }
+  .w { fill: #fff; } .d { fill: #27500a; }
+</style>

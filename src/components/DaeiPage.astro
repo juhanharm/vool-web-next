@@ -4,6 +4,7 @@ import Steps from './Steps.astro';
 import Faq from './Faq.astro';
 import LeadForm from './LeadForm.astro';
 import { daei } from '../content/daei';
+import { esoGuide } from '../content/esoGuide';
 
 interface Props { lang: 'lt' | 'en' }
 const { lang } = Astro.props;
@@ -41,6 +42,7 @@ const locale = lang === 'lt' ? 'lt-LT' : 'en-IE';
   </section>
 
   <Steps title={c.steps.title} steps={c.steps.items as any} soft />
+  <section class="section soft guide-link"><div class="wrap"><a href={esoGuide[lang].path}>{esoGuide[lang].title} →</a></div></section>
 
   <section class="section">
     <div class="wrap two">
@@ -97,6 +99,8 @@ const locale = lang === 'lt' ? 'lt-LT' : 'en-IE';
 </script>
 
 <style>
+  .guide-link { padding-top: 0; margin-top: -28px; }
+  .guide-link a { color: var(--orange); font-weight: 500; }
   .hero { padding-top: 72px; }
   .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
   @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } }
