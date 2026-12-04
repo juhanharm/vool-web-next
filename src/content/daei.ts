@@ -25,7 +25,7 @@ export const daei = {
       items: [
         { title: 'Užsiregistruokite', text: 'Palikite el. paštą ir nurodykite, kokią stotelę turite. Tai užtruks mažiau nei minutę.' },
         { title: 'Pasirašykite sutartį', text: 'Atsiųsime nuorodą. Sutartį pasirašysite elektroniniu parašu ir nurodysite banko sąskaitą.' },
-        { title: 'Duokite sutikimą ESO', text: 'ESO savitarnoje patvirtinate duomenų mainus, kad galėtume deklaruoti jūsų suvartotą elektrą.' },
+        { title: 'Duokite sutikimą ESO', text: 'ESO savitarnoje per 5 darbo dienas nuo sutarties pasirašymo patvirtinate duomenų mainus, kad galėtume deklaruoti jūsų suvartotą elektrą. DAEI aktyvuojama per 5 darbo dienas.' },
         { title: 'Gaukite pajamas', text: 'VOOL automatiškai surenka įkrovimo duomenis, pateikia juos „Baltpool“ ir perveda jūsų dalį.' },
       ],
     },
@@ -124,7 +124,7 @@ export const daei = {
       items: [
         { title: 'Join the waitlist', text: 'Leave your email and tell us which charger you have. It takes less than a minute.' },
         { title: 'Sign the agreement', text: 'We send you a link. You sign with an electronic signature and add your bank account.' },
-        { title: 'Give consent at ESO', text: 'In ESO’s self-service you approve the data exchange, so we can declare the electricity you used.' },
+        { title: 'Give consent at ESO', text: 'In ESO’s self-service you approve the data exchange within 5 working days of signing, so we can declare the electricity you used. DAEI is activated within 5 working days.' },
         { title: 'Get paid', text: 'VOOL collects your charging data, submits it to Baltpool and pays your share.' },
       ],
     },
