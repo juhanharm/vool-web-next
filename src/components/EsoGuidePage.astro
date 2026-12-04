@@ -7,6 +7,7 @@ import { esoGuide } from '../content/esoGuide';
 interface Props { lang: 'lt' | 'en' }
 const { lang } = Astro.props;
 const c = esoGuide[lang];
+const phoneSteps = [c.steps[0], c.phoneStep, ...c.steps.slice(1)];
 const howTo = {
   '@type': 'HowTo', name: c.title, description: c.meta.description, inLanguage: lang,
   step: c.steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.title, text: s.text })),
@@ -41,19 +42,26 @@ const howTo = {
   <section class="section soft">
     <div class="wrap">
       <h2>{c.stepsTitle}</h2>
-      <ol class="gsteps">
-        {c.steps.map((s, i) => (
-          <li>
-            <div class="txt">
-              <span class="num">{i + 1}</span>
-              <h3>{s.title}</h3>
-              <p class="muted">{s.text}</p>
-              {s.link && <p><a class="ext" href={s.link.href} target="_blank" rel="noopener">{s.link.label} ↗</a></p>}
-            </div>
-            <div class="pic"><EsoIllo step={i + 1} alt={s.title} /></div>
-          </li>
-        ))}
-      </ol>
+      <p class="deadline">{c.deadline}</p>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" class="on" data-tab="pc">{c.tabs.pc}</button>
+        <button type="button" role="tab" data-tab="phone">{c.tabs.phone}</button>
+      </div>
+      {[{ k: 'pc', list: c.steps }, { k: 'phone', list: phoneSteps }].map(({ k, list }) => (
+        <ol class="gsteps" data-list={k} hidden={k === 'phone'}>
+          {list.map((s: any, i: number) => (
+            <li>
+              <div class="txt">
+                <span class="num">{i + 1}</span>
+                <h3>{s.title}</h3>
+                <p class="muted">{s.text}</p>
+                {s.link && <p><a class="ext" href={s.link.href} target="_blank" rel="noopener">{s.link.label} ↗</a></p>}
+              </div>
+              <div class="pic"><EsoIllo step={i + 1} alt={s.title} phone={k === 'phone'} /></div>
+            </li>
+          ))}
+        </ol>
+      ))}
       <p class="small muted">{c.illo}</p>
     </div>
   </section>
@@ -75,6 +83,16 @@ const howTo = {
   </section>
 </Base>
 
+<script>
+  const tabs = document.querySelectorAll<HTMLButtonElement>('[data-tab]');
+  const show = (k: string) => {
+    tabs.forEach((b) => b.classList.toggle('on', b.dataset.tab === k));
+    document.querySelectorAll<HTMLElement>('[data-list]').forEach((l) => { l.hidden = l.dataset.list !== k; });
+  };
+  tabs.forEach((b) => b.addEventListener('click', () => show(b.dataset.tab!)));
+  if (matchMedia('(max-width: 700px)').matches) show('phone');
+</script>
+
 <style>
   .narrow { max-width: 860px; }
   .back { display: inline-block; margin-bottom: 22px; color: #cfcfcf; font-size: .9rem; text-decoration: none; }
@@ -87,7 +105,12 @@ const howTo = {
   .checks { list-style: none; padding: 0; margin: 16px 0 0; }
   .checks li { padding: 7px 0 7px 30px; position: relative; }
   .checks li::before { content: '✓'; position: absolute; left: 0; color: var(--green); font-weight: 700; }
-  .gsteps { list-style: none; padding: 0; margin: 32px 0 20px; display: grid; gap: 22px; }
+  .deadline { margin-top: 14px; font-weight: 500; }
+  .tabs { display: inline-flex; gap: 4px; margin-top: 24px; padding: 4px; background: #fff; border-radius: 999px; }
+  .tabs button { border: 0; background: transparent; padding: 9px 20px; border-radius: 999px; font: inherit; cursor: pointer; color: var(--ink); }
+  .tabs button.on { background: var(--ink); color: #fff; }
+  .gsteps[hidden] { display: none; }
+  .gsteps { list-style: none; padding: 0; margin: 22px 0 20px; display: grid; gap: 22px; }
   .gsteps li { display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px; align-items: center; background: #fff; border-radius: var(--radius); padding: 28px 32px; }
   @media (max-width: 800px) { .gsteps li { grid-template-columns: 1fr; gap: 18px; padding: 22px 18px; } }
   .num { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--orange-btn); color: #fff; font-weight: 600; margin-bottom: 14px; }
