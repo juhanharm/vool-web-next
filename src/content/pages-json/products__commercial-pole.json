@@ -28,8 +28,8 @@
         "MID meter option",
         "Display + QR payment"
       ],
-      "image": "/img/product-commercial-pole.webp",
-      "alt": "VOOL Commercial Pole with the service hatches open"
+      "image": "/img/photo-commercial-pole-car-park.webp",
+      "alt": "VOOL Commercial Pole"
     },
     {
       "type": "cards",
@@ -63,6 +63,13 @@
           "more": "VOOL software"
         }
       ]
+    },
+    {
+      "type": "split",
+      "image": "/img/product-commercial-pole.webp",
+      "alt": "VOOL Commercial Pole with the service hatches open",
+      "title": "Made for outdoors",
+      "text": "IK10 impact protection and IP54, on a 1.5 m aluminium pole."
     },
     {
       "type": "specs",
