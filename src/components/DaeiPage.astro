@@ -26,9 +26,16 @@ const locale = lang === 'lt' ? 'lt-LT' : 'en-IE';
         </div>
         <ul class="facts">{c.hero.facts.map((f) => <li>{f}</li>)}</ul>
       </div>
-      <LeadForm id="waitlist" form="daei" lang={lang} title={c.form.title} intro={c.form.intro}
-        fields={c.form.fields as any} submit={c.form.submit} thanks={c.form.thanks}
-        error={c.form.error} consent={c.form.consent} />
+      <div class="join-card" id="join">
+        <h2>{c.join.title}</h2>
+        <p class="muted">{c.join.text}</p>
+        <ol class="join-steps">{c.join.items.map((i) => <li>{i}</li>)}</ol>
+        <div class="btn-row">
+          <a class="btn" href={c.join.href}>{c.join.cta}</a>
+          <a class="btn ghost" href="#subscribe">{c.join.subscribe}</a>
+        </div>
+        <p class="small muted">{c.join.note}</p>
+      </div>
     </div>
   </section>
 
@@ -76,6 +83,14 @@ const locale = lang === 'lt' ? 'lt-LT' : 'en-IE';
     </div>
   </section>
 
+  <section class="section dark">
+    <div class="wrap narrow-form">
+      <LeadForm id="subscribe" form="daei" lang={lang} title={c.form.title} intro={c.form.intro}
+        fields={c.form.fields as any} submit={c.form.submit} thanks={c.form.thanks}
+        error={c.form.error} consent={c.form.consent} />
+    </div>
+  </section>
+
   <Faq title={c.faq.title} items={c.faq.items as any} />
 </Base>
 
@@ -100,6 +115,14 @@ const locale = lang === 'lt' ? 'lt-LT' : 'en-IE';
 
 <style>
   .guide-link { padding-top: 0; margin-top: -28px; }
+  .join-card { background: #fff; color: var(--ink); border-radius: var(--radius); padding: 36px; box-shadow: 0 20px 60px rgba(0,0,0,.08); }
+  .join-card h2 { font-size: 1.6rem; margin-top: 0; }
+  .join-card .btn-row { margin-top: 1.2em; }
+  .join-card .btn.ghost { color: var(--ink); }
+  .join-steps { margin: 16px 0 0; padding-left: 1.3em; }
+  .join-steps li { padding: 4px 0; }
+  .narrow-form { max-width: 720px; }
+  @media (max-width: 560px) { .join-card { padding: 24px; } }
   .guide-link a { color: var(--orange); font-weight: 500; }
   .hero { padding-top: 72px; }
   .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
