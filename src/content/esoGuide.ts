@@ -50,7 +50,7 @@ export const esoGuide = {
       { q: 'Turiu kelis objektus. Ar reikia pažymėti visus?', a: 'Pažymėkite tik tuos objektus, kuriuose yra įkrovimo stotelės, prijungtos prie VOOL.' },
       { q: 'Ar galiu atšaukti sutikimą?', a: 'Taip. Suteiktas teises matote ESO savitarnoje. Atšaukus sutikimą, DAEI išmokos už tą objektą nebeskaičiuojamos.' },
     ],
-    cta: { title: 'Dar neprisijungėte prie DAEI?', label: 'Registruotis', href: '/lt/daei/#waitlist' },
+    cta: { title: 'Dar neprisijungėte prie DAEI?', label: 'Prisijungti dabar', href: '/lt/daei/#join' },
   },
   en: {
     path: '/daei/eso-guide/',
@@ -102,6 +102,6 @@ export const esoGuide = {
       { q: 'I have several sites. Do I tick them all?', a: 'Tick only the sites that have chargers connected to VOOL.' },
       { q: 'Can I withdraw the consent?', a: 'Yes. You can see the rights you have granted in ESO’s self-service. Once the consent is withdrawn, DAEI payouts for that site are no longer counted.' },
     ],
-    cta: { title: 'Not in DAEI yet?', label: 'Sign up', href: '/daei/#waitlist' },
+    cta: { title: 'Not in DAEI yet?', label: 'Join now', href: '/daei/#join' },
   },
 };
