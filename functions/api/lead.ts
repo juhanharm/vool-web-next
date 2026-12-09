@@ -11,6 +11,9 @@
  *   ODOO_USER_ID    numeric uid of the API user
  *   ODOO_API_KEY    API key of that user (secret)
  *   SLACK_WEBHOOK_URL  Slack incoming-webhook address (secret): every submission is posted to that channel
+ *   SLACK_WEBHOOK_APARTMENT, SLACK_WEBHOOK_DAEI  optional (secret): a separate channel for the apartment-building
+ *                      forms (incl. apartment / property manager / developer quotes) and for the DAEI form.
+ *                      When unset, those forms go to SLACK_WEBHOOK_URL like everything else.
  *   LEAD_WEBHOOK    optional URL that receives the lead as JSON
  * The Odoo variables are optional: leave them unset to use Slack only.
  */
@@ -24,6 +27,8 @@ interface Env {
   ODOO_API_KEY?: string;
   LEAD_WEBHOOK?: string;
   SLACK_WEBHOOK_URL?: string;
+  SLACK_WEBHOOK_APARTMENT?: string;
+  SLACK_WEBHOOK_DAEI?: string;
 }
 
 type FormKind = 'apartment' | 'daei' | 'contact' | 'reseller' | 'quote' | 'guide';
@@ -130,14 +135,15 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   }
 
   // Slack: one message per submission, in the channel behind the webhook.
-  if (env.SLACK_WEBHOOK_URL) {
+  const slackUrl = (kind === 'apartment' || toKen ? env.SLACK_WEBHOOK_APARTMENT : kind === 'daei' ? env.SLACK_WEBHOOK_DAEI : '') || env.SLACK_WEBHOOK_URL;
+  if (slackUrl) {
     const esc = (v: string) => v.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     const LABELS: Record<string, string> = { you_are: 'Who', organisation: 'Organisation', association: 'Association', company: 'Company', name: 'Name', email: 'Email', phone: 'Phone', country: 'Country', city: 'City', address: 'Address', parking_spaces: 'Parking spaces', chargers_now: 'Chargers needed', main_fuse: 'Main fuse', front_panel: 'Front panel', mounting: 'Mounting', load_management: 'Load management', installation: 'Installation', has_installer: 'Has an installer', partner_type: 'Partner type', charger_brand: 'Charger brand', topic: 'Topic', newsletter: 'Wants news', message: 'Message', lang: 'Language' };
     const lines = Object.entries(data)
       .filter(([k, v]) => v && !['form', 'company_website', 'consent'].includes(k))
       .map(([k, v]) => `*${LABELS[k] ?? k}:* ${esc(v)}`);
     const text = `:incoming_envelope: *${esc(route.title(data))}*\n_${route.tag} · for ${route.notify.join(', ')}_\n${lines.join('\n')}\n_From ${esc(request.headers.get('referer') || 'vool.com')}_`;
-    const res = await fetch(env.SLACK_WEBHOOK_URL, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text }) });
+    const res = await fetch(slackUrl, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text }) });
     if (!res.ok) return json({ ok: false, error: 'slack' }, 502);
     results.slack = true;
   }
