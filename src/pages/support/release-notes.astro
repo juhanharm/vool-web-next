@@ -7,24 +7,27 @@ import data from '../../content/releases.json';
 const products = [
   { key: 'charger', name: 'VOOL Charger', sub: 'Wall charger and Commercial Pole', href: '/products/vool-charger/' },
   { key: 'lmc', name: 'VOOL LMC Pro', sub: 'Load management controller', href: '/products/vool-lmc/' },
-] as const;
+  { key: 'app', name: 'VOOL App', sub: 'Mobile app for iOS and Android', href: '/software/' },
+  { key: 'portal', name: 'VOOL Portal', sub: 'Web portal at app.vool.com. The portal is updated continuously; the notes here run to January 2025', href: '/software/', dated: true },
+];
+const ver = (v: string) => (/^\d/.test(v) ? `v${v}` : v);
 const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 const slug = (k: string, v: string) => `${k}-${v.replace(/\./g, '-')}`;
 const TAG = { new: 'New', improved: 'Improved', fixed: 'Fixed' } as Record<string, string>;
-const title = 'Firmware release notes | VOOL';
-const description = 'What changed in each firmware release for the VOOL Charger and the VOOL LMC Pro: new functions, improvements and fixes.';
+const title = 'Release notes: firmware, app and portal | VOOL';
+const description = 'What changed in each release of the VOOL Charger and LMC Pro firmware, the VOOL App and the VOOL Portal: new functions, improvements and fixes.';
 ---
 <Base lang="en" title={title} description={description}>
   <section class="section dark">
     <div class="wrap narrow">
       <span class="eyebrow">Support</span>
-      <h1>Firmware release notes</h1>
-      <p class="lead">What changed in each firmware release for VOOL chargers and load management controllers.</p>
+      <h1>Release notes</h1>
+      <p class="lead">What changed in each release of the charger and LMC Pro firmware, the VOOL App and the VOOL Portal.</p>
       <div class="latest">
-        {products.map((p) => { const r = (data as any)[p.key][0]; return (
+        {products.filter((p) => !p.dated).map((p) => { const r = (data as any)[p.key][0]; return (
           <a href={`#${p.key}`}>
             <small>{p.name}</small>
-            <b>v{r.version}</b>
+            <b>{ver(r.version)}</b>
             <span>{fmt(r.date)}</span>
           </a>
         ); })}
@@ -40,7 +43,7 @@ const description = 'What changed in each firmware release for the VOOL Charger 
         <div class="rels">
           {(data as any)[p.key].map((r: any, i: number) => (
             <details class="rel" id={slug(p.key, r.version)} open={i < 2}>
-              <summary><b>v{r.version}</b><time datetime={r.date}>{fmt(r.date)}</time>{i === 0 && <span class="cur">Current</span>}</summary>
+              <summary><b>{ver(r.version)}</b>{!p.dated && <time datetime={r.date}>{fmt(r.date)}</time>}{i === 0 && !p.dated && <span class="cur">Current</span>}</summary>
               {r.parts.map((part: any) => (
                 <div class="part">
                   {part.name && <h3>{part.name}</h3>}
@@ -60,7 +63,7 @@ const description = 'What changed in each firmware release for the VOOL Charger 
     <div class="wrap narrow">
       <h2>Updating your device</h2>
       <p class="muted">The firmware version of each device is shown in the VOOL App and the VOOL Portal. For how to update, or if an update does not complete, see the <a href="/resources/help-center/">Help Center</a> or <a href="/resources/contact/">contact support</a>.</p>
-      <p class="small muted">Releases before 2025 are not listed here.</p>
+      <p class="small muted">Firmware releases before 2025 and app releases before 2026 are not listed here.</p>
     </div>
   </section>
 </Base>
@@ -68,7 +71,7 @@ const description = 'What changed in each firmware release for the VOOL Charger 
 <style>
   .narrow { max-width: 900px; }
   .latest { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
-  .latest a { display: grid; gap: 2px; min-width: 200px; padding: 16px 20px; border: 1px solid #4a4a4a; border-radius: var(--radius); color: #fff; text-decoration: none; }
+  .latest a { display: grid; gap: 2px; min-width: 180px; padding: 16px 20px; border: 1px solid #4a4a4a; border-radius: var(--radius); color: #fff; text-decoration: none; }
   .latest a:hover { border-color: var(--orange); }
   .latest small { color: #cfcfcf; } .latest b { font-size: 1.5rem; font-weight: 500; } .latest span { color: #cfcfcf; font-size: .86rem; }
   .rels { display: grid; gap: 12px; margin-top: 26px; }

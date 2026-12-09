@@ -1373,5 +1373,407 @@
     }
    ]
   }
+ ],
+ "app": [
+  {
+   "version": "3.41.0",
+   "date": "2026-11-30",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Front panel LED presets in the VOOL charger settings: Standard (green when ready to charge, blue while charging) or Classic (white when ready, green while charging). Christmas mode can be switched on and off. These settings need the charger to be online."
+      },
+      {
+       "tag": "new",
+       "text": "Chargers from other brands show a wrong-password state and a site health notice if they recently tried to connect with a wrong OCPP password."
+      },
+      {
+       "tag": "improved",
+       "text": "The \"Add device\" sheet shows the new VOOL logo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "3.40.0",
+   "date": "2026-11-02",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Any user can switch on installer mode from the profile. Installers can edit their phone number under Account."
+      },
+      {
+       "tag": "new",
+       "text": "The dashboard charger card shows the selected charging strategy, both before a car is plugged in and during a session."
+      },
+      {
+       "tag": "new",
+       "text": "LMC Pro power metering settings list the meter types the LMC supports, with Modbus TCP and Modbus RTU fields."
+      },
+      {
+       "tag": "improved",
+       "text": "Bluetooth discovery explains how to re-enable pairing (three power cycles) and links to the support page when a connection fails."
+      },
+      {
+       "tag": "improved",
+       "text": "Installation summary: an Info group, groups ordered from most to least severe, and notices for the new LMC status codes (power meter faults, ripple control, load management suspensions and others)."
+      },
+      {
+       "tag": "improved",
+       "text": "The outdated-firmware notice now reads \"Device firmware update available\"."
+      },
+      {
+       "tag": "fixed",
+       "text": "The dashboard charger card showed the previous session's information after a new session started."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "3.39.0",
+   "date": "2026-09-15",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Charging history shows the charging program details (mode, time set, strategy values) for each session."
+      },
+      {
+       "tag": "new",
+       "text": "The Bluetooth discovery list shows known charger names, with named chargers first."
+      },
+      {
+       "tag": "improved",
+       "text": "Public sessions and sessions with a pricing rule show the billed amount, so the history matches the invoices."
+      },
+      {
+       "tag": "improved",
+       "text": "Charger and LMC current limit fields accept whole numbers only."
+      },
+      {
+       "tag": "improved",
+       "text": "Bluetooth device configuration stays available regardless of workspace permissions."
+      },
+      {
+       "tag": "fixed",
+       "text": "The \"Please add a charger\" banner was shown to members who can't add devices."
+      },
+      {
+       "tag": "fixed",
+       "text": "Android navigation buttons overlapped bottom sheets, for example the installation handover confirmation."
+      },
+      {
+       "tag": "fixed",
+       "text": "\"Schedule a session\" could be pressed while automatic charging was disabled."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "3.38.0",
+   "date": "2026-07-28",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "The installation summary accounts for available solar power in the current limit of chargers under an LMC."
+      },
+      {
+       "tag": "improved",
+       "text": "Clearer error message when creating an account with an email that is already registered."
+      },
+      {
+       "tag": "improved",
+       "text": "Announcements arrive in the user's language."
+      },
+      {
+       "tag": "improved",
+       "text": "Price components are hidden for public sessions and sessions with a pricing rule."
+      },
+      {
+       "tag": "improved",
+       "text": "Device and site settings are hidden for members."
+      },
+      {
+       "tag": "improved",
+       "text": "New and improved translations."
+      },
+      {
+       "tag": "fixed",
+       "text": "Regular members could not add a vehicle in the app."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "3.37.0",
+   "date": "2026-06-01",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Cancelling the schedule slot configuration and time picker issues. \"Cheapest hours\" is now called \"cheapest time\"."
+      },
+      {
+       "tag": "new",
+       "text": "A note explains that solar charging needs access to the LMC."
+      },
+      {
+       "tag": "new",
+       "text": "A warning when charging slots may change later because electricity prices for the end of the session are not available yet."
+      },
+      {
+       "tag": "improved",
+       "text": "\"Charge with solar outside slots\" is marked as beta."
+      },
+      {
+       "tag": "improved",
+       "text": "The charging panel uses the screen better on smaller phones."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "3.34.0",
+   "date": "2026-03-17",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "Solar charging (beta) support."
+      },
+      {
+       "tag": "new",
+       "text": "Additional warnings for solar charging."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "3.32.0",
+   "date": "2026-03-03",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Free time selection for charging at the cheapest hours."
+      },
+      {
+       "tag": "new",
+       "text": "Company-specific price limits and notifications."
+      },
+      {
+       "tag": "improved",
+       "text": "Graph tooltips."
+      },
+      {
+       "tag": "fixed",
+       "text": "Filtering in Insights."
+      },
+      {
+       "tag": "improved",
+       "text": "The black front panel is the default for chargers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "3.31.0",
+   "date": "2026-02-05",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "User roles in company workspaces."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "portal": [
+  {
+   "version": "January 2025",
+   "date": "2025-01-28",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Grouping in PDF reports by site, charger, vehicle, user, RFID or type."
+      },
+      {
+       "tag": "new",
+       "text": "When adding a charger from another brand over OCPP, installers can enter its ID or serial number and password."
+      },
+      {
+       "tag": "new",
+       "text": "LMC factory reset button. It removes all chargers and multipoints configured under the LMC, resets the LMC settings and removes its WiFi networks."
+      },
+      {
+       "tag": "new",
+       "text": "Billing email in the company details. Subscription invoices are also sent to the addresses entered there."
+      },
+      {
+       "tag": "new",
+       "text": "OCPP connection issue notifications. A message appears when a charger has a conflicting OCPP connection, with step-by-step instructions for solving it; such chargers are also listed under \"Needs attention\" on the dashboard."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "December 2024",
+   "date": "2024-12-31",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Night-time transmission rates can be set for weekends."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "November 2024",
+   "date": "2024-11-30",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "When a device's serial number has already been added, the portal says so, and shows which site it belongs to if you have access to that site."
+      },
+      {
+       "tag": "improved",
+       "text": "The CSV report breaks the price down into energy cost, transmission cost, and other fees and taxes. Only ended transactions are included."
+      },
+      {
+       "tag": "improved",
+       "text": "A workspace with only one site opens directly on the site view."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "October 2024",
+   "date": "2024-10-31",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "The workspace list shows the number of sites, devices, members and RFID cards, with quick links to each."
+      },
+      {
+       "tag": "improved",
+       "text": "Workspace settings moved to the top menu."
+      },
+      {
+       "tag": "new",
+       "text": "Subscription management is available to all users."
+      },
+      {
+       "tag": "new",
+       "text": "Charger update status indicator, showing whether an update is available."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "September 2024",
+   "date": "2024-09-30",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "\"RFID name\" in the sessions filter."
+      },
+      {
+       "tag": "improved",
+       "text": "The \"Revenue\" and \"Profit\" columns are no longer shown for private sites in the device view."
+      },
+      {
+       "tag": "new",
+       "text": "OCPP 1.6 variables sidebar for installers: all variables are shown and searchable together, and several can be changed with one click."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "August 2024",
+   "date": "2024-08-31",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "SEPA direct debit as a payment option, for users whose banks support it."
+      },
+      {
+       "tag": "new",
+       "text": "Public charging can be switched on or off for each charger. The chosen chargers appear on charge.vool.com."
+      },
+      {
+       "tag": "improved",
+       "text": "Access management and workspace settings are separated; company details and invoices are in the top-right menu."
+      },
+      {
+       "tag": "improved",
+       "text": "A user who accepts an installer's handover invitation becomes the owner of the workspace."
+      },
+      {
+       "tag": "new",
+       "text": "RFID name in the reporting view and the CSV report."
+      },
+      {
+       "tag": "new",
+       "text": "Google and Apple login on the invitation page."
+      },
+      {
+       "tag": "new",
+       "text": "The site view shows the status of the communication link between each charger and the LMC (LMC version 4.6.0 or newer)."
+      }
+     ]
+    }
+   ]
+  }
  ]
 }
