@@ -1,0 +1,1377 @@
+{
+ "charger": [
+  {
+   "version": "2.10.0",
+   "date": "2026-11-17",
+   "parts": [
+    {
+     "name": "Gateway v2.8.0",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Starting a session before plugging in the cable works again after a charger restart."
+      },
+      {
+       "tag": "fixed",
+       "text": "Charging sessions are no longer duplicated or lost in the backend after a restart or after switching between load management and direct backend control."
+      },
+      {
+       "tag": "fixed",
+       "text": "A remote stop no longer cancels the next remote start."
+      },
+      {
+       "tag": "fixed",
+       "text": "The charger reports a valid status to the backend while it starts up."
+      },
+      {
+       "tag": "fixed",
+       "text": "LAN load management keeps working when a charger gets a new IP address."
+      },
+      {
+       "tag": "new",
+       "text": "OCPP can't be switched on or off during a charging session, so a session is no longer split in the backend."
+      },
+      {
+       "tag": "new",
+       "text": "The charger restores its backend connection automatically after a long outage."
+      },
+      {
+       "tag": "new",
+       "text": "Groundwork for enhanced device security through bootloader updates."
+      },
+      {
+       "tag": "improved",
+       "text": "The charger takes its time from the backend when no other time source is available."
+      },
+      {
+       "tag": "improved",
+       "text": "Mobile (LTE) connectivity is more reliable."
+      },
+      {
+       "tag": "improved",
+       "text": "WiFi no longer restarts unnecessarily on routers that don't answer network checks."
+      },
+      {
+       "tag": "improved",
+       "text": "More detailed charging diagnostics are available to support."
+      }
+     ]
+    },
+    {
+     "name": "Charge controller (MCU) v3.5.0",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "Starting and stopping a charging session now follow the IEC 61851-1 timing more closely, for better compatibility with electric vehicles."
+      },
+      {
+       "tag": "improved",
+       "text": "When a session ends, power is switched off as soon as the vehicle stops charging."
+      },
+      {
+       "tag": "improved",
+       "text": "After a residual current device (RCD) trip, the charger stays blocked and doesn't switch power back on while the RCD is tripped."
+      },
+      {
+       "tag": "improved",
+       "text": "Live charging values are passed to the gateway for diagnostics."
+      },
+      {
+       "tag": "fixed",
+       "text": "The charging current follows the configured limit more accurately and never exceeds the cable or charger rating."
+      },
+      {
+       "tag": "fixed",
+       "text": "A three-phase vehicle charging after a single-phase one now charges on all three phases."
+      },
+      {
+       "tag": "fixed",
+       "text": "A faulty control pilot signal is no longer mistaken for a connected vehicle or shown as available."
+      },
+      {
+       "tag": "fixed",
+       "text": "Firmware updates of the charge controller keep the charger's logs and settings."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "2.6.1",
+   "date": "2026-10-12",
+   "parts": [
+    {
+     "name": "Gateway v2.5.0",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Advanced expansion card support, which allows connecting external RS485 MID meters."
+      },
+      {
+       "tag": "improved",
+       "text": "Improvements and stability fixes."
+      }
+     ]
+    },
+    {
+     "name": "Charge controller (MCU) v3.3.1",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Charger getting stuck in the suspended EVSE state with an LMC."
+      },
+      {
+       "tag": "fixed",
+       "text": "A state transition that caused a fault on some EVs, where the EV could stay suspended and not resume charging."
+      },
+      {
+       "tag": "fixed",
+       "text": "Possible charging at a lower current than the EV supports when load management is used."
+      },
+      {
+       "tag": "improved",
+       "text": "Other improvements."
+      }
+     ]
+    },
+    {
+     "name": "Front panel v1.9.0",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "NFC now rejects simultaneous reads of several cards. This prevents authentication problems when the user holds several cards while swiping."
+      },
+      {
+       "tag": "improved",
+       "text": "Low-level improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "2.4.0",
+   "date": "2026-07-15",
+   "parts": [
+    {
+     "name": "Gateway v2.3.0",
+     "items": [
+      {
+       "tag": "new",
+       "text": "NFC authorization is decoupled from charging authorization. A card can be swiped at any time, also when no car is plugged in, and its ID is passed to the server."
+      },
+      {
+       "tag": "new",
+       "text": "Load management channels can be changed during an active transaction, so a session doesn't have to be stopped to change or fix the load management channel."
+      },
+      {
+       "tag": "improved",
+       "text": "Low-level improvements."
+      }
+     ]
+    },
+    {
+     "name": "Charge controller (MCU) v3.1.0",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Incorrect thermal derating from invalid temperature readings."
+      },
+      {
+       "tag": "new",
+       "text": "NFC swipe beep on the external display."
+      },
+      {
+       "tag": "improved",
+       "text": "Firmware updates of the charge controller tolerate other CAN traffic, which makes updates over CAN more flexible."
+      },
+      {
+       "tag": "improved",
+       "text": "Low-level improvements."
+      }
+     ]
+    },
+    {
+     "name": "Front panel v1.8.0",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Brightness changes now take effect in real time."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "2.1.2",
+   "date": "2026-04-21",
+   "parts": [
+    {
+     "name": "Gateway v2.1.1",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Possible lockout during WiFi reconnect."
+      }
+     ]
+    },
+    {
+     "name": "Charge controller (MCU) v3.0.2",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Possible current limiting issue when a 6.0 A external limit was set."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "2.1.0",
+   "date": "2026-04-07",
+   "parts": [
+    {
+     "name": "Gateway v2.1.0",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Commercial charger functionality."
+      },
+      {
+       "tag": "new",
+       "text": "On first power-up, Bluetooth pairing is disabled after 1 hour and stays disabled after a normal power cycle."
+      },
+      {
+       "tag": "new",
+       "text": "Bluetooth pairing can be re-enabled at any time with three consecutive power cycles, each shorter than 10 seconds."
+      },
+      {
+       "tag": "improved",
+       "text": "The charger scans all visible WiFi access points and connects to the one with the best signal. This improves connectivity in networks with several access points under the same name."
+      },
+      {
+       "tag": "improved",
+       "text": "WiFi and OCPP connection parameter updates are applied with a delay, which leaves time to also change the WiFi password before the charger connects to a new network."
+      },
+      {
+       "tag": "new",
+       "text": "Local network health check on WiFi."
+      },
+      {
+       "tag": "improved",
+       "text": "Improved internal logs, and many internal improvements and fixes."
+      }
+     ]
+    },
+    {
+     "name": "Charge controller (MCU) v3.0.1",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Commercial charger functionality: external MID meter, display and locking socket support."
+      },
+      {
+       "tag": "improved",
+       "text": "Resuming from the suspended EV state."
+      },
+      {
+       "tag": "fixed",
+       "text": "Possible false autostarts."
+      },
+      {
+       "tag": "improved",
+       "text": "Control pilot signal processing, for better stability and noise immunity."
+      },
+      {
+       "tag": "fixed",
+       "text": "LMC communication alarm potentially not being set after boot."
+      },
+      {
+       "tag": "improved",
+       "text": "EV phase detection."
+      },
+      {
+       "tag": "new",
+       "text": "New status codes."
+      },
+      {
+       "tag": "fixed",
+       "text": "Phase input parameter mapping."
+      },
+      {
+       "tag": "improved",
+       "text": "Power loss handling, internal logging and diagnostics."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.9.40",
+   "date": "2025-11-21",
+   "parts": [
+    {
+     "name": "Gateway v1.17.7",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Modbus TCP/UDP interface."
+      },
+      {
+       "tag": "fixed",
+       "text": "Possible issue with cellular connectivity in v1.17.2."
+      },
+      {
+       "tag": "improved",
+       "text": "When cellular is the only enabled connection, the charger connects to it without delay."
+      },
+      {
+       "tag": "new",
+       "text": "OCPP GetDiagnostics support."
+      },
+      {
+       "tag": "improved",
+       "text": "OCPP stability."
+      },
+      {
+       "tag": "fixed",
+       "text": "Internal data handling, including a possible crash."
+      }
+     ]
+    },
+    {
+     "name": "Charge controller (MCU) v2.12.3",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "Internal stability."
+      },
+      {
+       "tag": "improved",
+       "text": "Phase active power is reported with a resolution of 0.01 kW."
+      },
+      {
+       "tag": "improved",
+       "text": "Control pilot signal control in the suspended EV state."
+      },
+      {
+       "tag": "new",
+       "text": "Support for Modbus functions."
+      },
+      {
+       "tag": "fixed",
+       "text": "Control pilot signal input stability and fault handling."
+      },
+      {
+       "tag": "improved",
+       "text": "Quality of the internal temperature reading."
+      },
+      {
+       "tag": "new",
+       "text": "Input phase configuration parameters. The phase mapping can be changed without rewiring, and phases can be disabled for 1- or 2-phase installations."
+      },
+      {
+       "tag": "improved",
+       "text": "Phase switching."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.9.34",
+   "date": "2025-08-13",
+   "parts": [
+    {
+     "name": "Gateway v1.17.3",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Cellular connection not recovering (introduced in v1.17.2)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.9.33",
+   "date": "2025-07-31",
+   "parts": [
+    {
+     "name": "Gateway v1.17.2",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "OCPP MeterValues are not sent when the charger is not charging."
+      },
+      {
+       "tag": "new",
+       "text": "Modbus TCP/UDP functionality."
+      },
+      {
+       "tag": "improved",
+       "text": "Cellular connection."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.9.30",
+   "date": "2025-06-18",
+   "parts": [
+    {
+     "name": "Gateway v1.16.1",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "WebSocket close reason."
+      },
+      {
+       "tag": "improved",
+       "text": "Longer restart delay for the cellular modem when the network has problems, which improves the chance of recovering the connection."
+      }
+     ]
+    },
+    {
+     "name": "Charge controller (MCU) v2.12.0",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "The firmware update procedure supports larger firmware."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.9.28",
+   "date": "2025-05-22",
+   "parts": [
+    {
+     "name": "Gateway v1.16.0",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "Firmware updates are partly available even when the charger has internal communication problems."
+      },
+      {
+       "tag": "new",
+       "text": "New cellular modem driver for more reliable connectivity."
+      },
+      {
+       "tag": "new",
+       "text": "Support for the OCPP parameters WebSocketPingInterval, TransactionMessageAttempts and TransactionMessageRetryInterval."
+      },
+      {
+       "tag": "improved",
+       "text": "OCPP communication; larger OCPP/WebSocket timeout, buffer size and number of LocalList entries in one request."
+      },
+      {
+       "tag": "improved",
+       "text": "A transaction is ended after a power loss."
+      },
+      {
+       "tag": "improved",
+       "text": "Control channels can't be changed while unsent OCPP messages exist."
+      },
+      {
+       "tag": "improved",
+       "text": "Internet connection detection, and WiFi and GSM signal quality reporting."
+      },
+      {
+       "tag": "improved",
+       "text": "Internal security."
+      }
+     ]
+    },
+    {
+     "name": "Charge controller (MCU) v2.11.9",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "False RCD sensor alarm during reboot."
+      },
+      {
+       "tag": "improved",
+       "text": "Real-time clock."
+      },
+      {
+       "tag": "new",
+       "text": "External current limit and external power limit control are enabled in all setups."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.9.22",
+   "date": "2025-03-12",
+   "parts": [
+    {
+     "name": "Gateway v1.14.5",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "Firmware update and stability improvements."
+      },
+      {
+       "tag": "fixed",
+       "text": "Transaction IdTag was occasionally empty."
+      }
+     ]
+    },
+    {
+     "name": "Charge controller (MCU) v2.11.6",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "Stability."
+      },
+      {
+       "tag": "new",
+       "text": "Phases of an incorrectly wired input connector can be remapped."
+      },
+      {
+       "tag": "fixed",
+       "text": "Some Porsche cars not being able to start charging."
+      },
+      {
+       "tag": "fixed",
+       "text": "Some Range Rover cars not being able to start charging."
+      },
+      {
+       "tag": "fixed",
+       "text": "Occasional load management failures."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.9.17",
+   "date": "2025-02-07",
+   "parts": [
+    {
+     "name": "Charge controller (MCU) v2.11.3",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Occasional \"negative consumption\" sessions."
+      },
+      {
+       "tag": "new",
+       "text": "The charger gateway's numerical parameters can be accessed from the LMC over CAN."
+      }
+     ]
+    },
+    {
+     "name": "Gateway v1.14.3",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Changed charge controller parameters are saved to permanent memory during \"Reset to defaults\"."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.9.16",
+   "date": "2025-01-17",
+   "parts": [
+    {
+     "name": "Charge controller (MCU) v2.11.2",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "The default active level of the local \"Pause\" input (ripple control) and the emergency stop input is inverted."
+      }
+     ]
+    },
+    {
+     "name": "Gateway v1.13.6",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Parameters for inverting the local \"Pause\" input (ripple control) and the emergency stop input."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.9.15",
+   "date": "2025-01-03",
+   "parts": [
+    {
+     "name": "Charge controller (MCU) v2.11.1",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Support for the DI expansion card, which enables a local \"Pause\" input (ripple control)."
+      },
+      {
+       "tag": "new",
+       "text": "New default front panel LED colours. They are not applied automatically during a firmware update; they apply to new chargers or after the user sets default parameters."
+      },
+      {
+       "tag": "fixed",
+       "text": "Possible \"no phase\" lock-up in the suspended EV state after the first charging session."
+      },
+      {
+       "tag": "improved",
+       "text": "\"Enabled control channels\" and \"Reset to defaults\" can't be changed or used while the charger is charging."
+      },
+      {
+       "tag": "fixed",
+       "text": "The \"no communication\" alarm was not set after a reboot when no CAN communication was received."
+      }
+     ]
+    },
+    {
+     "name": "Gateway v1.13.5",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "Firmware error checking during updates; update progress is reported over OCPP."
+      },
+      {
+       "tag": "new",
+       "text": "OCPP heartbeat message triggering."
+      },
+      {
+       "tag": "improved",
+       "text": "More reliable firmware version information through the LMC."
+      },
+      {
+       "tag": "new",
+       "text": "DI expansion card support for the local pause (ripple control) function."
+      },
+      {
+       "tag": "fixed",
+       "text": "OCPP message queue overflow when offline, which could lose transaction data from offline logs."
+      }
+     ]
+    },
+    {
+     "name": "Front panel v1.7.0",
+     "items": [
+      {
+       "tag": "new",
+       "text": "New LED colour scheme."
+      },
+      {
+       "tag": "improved",
+       "text": "Longer timeout against consecutive NFC reads."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "lmc": [
+  {
+   "version": "7.9.0",
+   "date": "2026-11-16",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "False power meter and MCU warnings during startup, restarts and software updates."
+      },
+      {
+       "tag": "fixed",
+       "text": "Measurement issues on older LMC units."
+      },
+      {
+       "tag": "improved",
+       "text": "Charger readings after a LAN connection recovers."
+      },
+      {
+       "tag": "improved",
+       "text": "Update interval of measured values in the web portal."
+      },
+      {
+       "tag": "improved",
+       "text": "Security."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.8.0",
+   "date": "2026-10-13",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Charger and site configuration changes are applied immediately, without waiting for charging sessions to end."
+      },
+      {
+       "tag": "improved",
+       "text": "Connectivity for chargers connected through the LMC."
+      },
+      {
+       "tag": "improved",
+       "text": "OCPP connectivity: connections are kept up during connectivity-check outages, reconnect right after a network failover, and the clock is corrected from the platform when NTP is unavailable."
+      },
+      {
+       "tag": "fixed",
+       "text": "Delayed charger readings on LAN sites with duplicated network packets."
+      },
+      {
+       "tag": "improved",
+       "text": "Load management for equal power sharing."
+      },
+      {
+       "tag": "fixed",
+       "text": "Bluetooth availability on newer hardware."
+      },
+      {
+       "tag": "improved",
+       "text": "General fixes and improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.7.2",
+   "date": "2026-10-05",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "OCPP 1.6 Smart Charging for chargers connected through the LMC: charging profiles (SetChargingProfile, ClearChargingProfile, GetCompositeSchedule, RemoteStartTransaction with a profile)."
+      },
+      {
+       "tag": "new",
+       "text": "LMC status codes are reported to the VOOL platform. Charging limitations are shown with their reason (power meter fault, ripple control, load management conditions, multilevel communication, low power factor)."
+      },
+      {
+       "tag": "improved",
+       "text": "Software update status reporting."
+      },
+      {
+       "tag": "new",
+       "text": "Automatic recovery from a damaged boot configuration."
+      },
+      {
+       "tag": "improved",
+       "text": "Load management algorithm, multilevel communication and power metering."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.5.1",
+   "date": "2026-08-11",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "Software update reliability."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.5.0",
+   "date": "2026-07-30",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "New supported power meter: Siemens PAC2200 (Modbus RTU)."
+      },
+      {
+       "tag": "improved",
+       "text": "Charger firmware updates no longer interrupt other chargers on the same CAN bus. This needs charger firmware v2.2.1 or newer."
+      },
+      {
+       "tag": "new",
+       "text": "OCPP 1.6 proxy: support for the ConnectionTimeOut configuration key and the Local Authorization List."
+      },
+      {
+       "tag": "improved",
+       "text": "Power metering, and general fixes and improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.4.3",
+   "date": "2026-06-29",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Modbus TCP interface for third-party integration, disabled by default. Live measurements, configuration parameters, WiFi credentials and LMC commands are available over Modbus TCP."
+      },
+      {
+       "tag": "new",
+       "text": "Modbus is bound to the LAN only, and writes need a separate write-enable parameter. Modbus has no authentication, so enable writes only on a trusted LAN."
+      },
+      {
+       "tag": "improved",
+       "text": "OCPP connectivity and solar charging."
+      },
+      {
+       "tag": "fixed",
+       "text": "Load management on single-phase sites."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.3.1",
+   "date": "2026-06-03",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "False phase-overload suspension on older units."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.3.0",
+   "date": "2026-06-02",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Per-phase input remapping, for installations where the LMC's phase wiring differs from the charger's."
+      },
+      {
+       "tag": "improved",
+       "text": "GSM stability and OCPP responsiveness."
+      },
+      {
+       "tag": "fixed",
+       "text": "UpdateFirmware requests being silently rejected after a previous failed download."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.2.0",
+   "date": "2026-05-25",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Solar production probing for zero-export PV inverters. Some inverters cap their output to match consumption, so the inverter waits for consumption while the LMC waits for production. The LMC now periodically requests the minimum charging current to make the inverter ramp up; if production rises, normal surplus tracking takes over."
+      },
+      {
+       "tag": "improved",
+       "text": "LTE/GSM stability. Fixed cases where modem restarts silently disabled GSM."
+      },
+      {
+       "tag": "improved",
+       "text": "Automatic nightly software updates are blocked over GSM."
+      },
+      {
+       "tag": "fixed",
+       "text": "Ripple control wrongly triggering phase suspension in load management."
+      },
+      {
+       "tag": "fixed",
+       "text": "Charger parameter changes not saving over OCPP SetConfiguration and autoconfiguration."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.1.0",
+   "date": "2026-04-28",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Solar surplus charging can exceed the nominal grid current limit when on-site generation doesn't flow through the grid current transformer."
+      },
+      {
+       "tag": "improved",
+       "text": "Load management algorithm tuning and stability."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.0.7",
+   "date": "2026-04-17",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "Minor fixes and improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.0.6",
+   "date": "2026-04-16",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Solar boost not working properly."
+      },
+      {
+       "tag": "improved",
+       "text": "Phase assignment when charging starts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.0.5",
+   "date": "2026-04-14",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "Fixes and improvements in the load management algorithm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.0.4",
+   "date": "2026-04-13",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "Minor fixes and improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.0.3",
+   "date": "2026-04-10",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "Minor fixes and improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.0.2",
+   "date": "2026-04-06",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "Memory management."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.0.1",
+   "date": "2026-04-02",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Ripple control logic in nested multilevel configurations."
+      },
+      {
+       "tag": "fixed",
+       "text": "A possible crash when no charging had taken place in the last 7 days (introduced in v7.0.0)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "7.0.0",
+   "date": "2026-04-01",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Major changes in the load management logic."
+      },
+      {
+       "tag": "new",
+       "text": "Solar surplus charging."
+      },
+      {
+       "tag": "improved",
+       "text": "Minor fixes and improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.8.0",
+   "date": "2026-02-02",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Communication with bridged chargers."
+      },
+      {
+       "tag": "improved",
+       "text": "Multilevel logic, and minor fixes and improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.7.0",
+   "date": "2025-11-27",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "General fixes and improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.6.0",
+   "date": "2025-11-24",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Commercial charger updates over the LMC."
+      },
+      {
+       "tag": "improved",
+       "text": "OCPP 1.6 proxy fixes and improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.5.0",
+   "date": "2025-10-20",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "Software update logic and the OCPP 1.6 proxy."
+      },
+      {
+       "tag": "fixed",
+       "text": "Charging problems when some phases were suspended."
+      },
+      {
+       "tag": "new",
+       "text": "Support for the ConMod P1-to-Modbus converter for power metering."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.4.0",
+   "date": "2025-10-20",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "GSM stability and network reconnection."
+      },
+      {
+       "tag": "new",
+       "text": "Chargers connected through the LMC now use OCPP 1.6 instead of OCPP 2.0."
+      },
+      {
+       "tag": "improved",
+       "text": "General fixes and improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.3.2",
+   "date": "2025-08-06",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Graphs and charging sessions for chargers connected through the LMC."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.3.1",
+   "date": "2025-07-17",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "OCPP 1.6 connection over \"ws://\"."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.3.0",
+   "date": "2025-07-07",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Power direction measurement."
+      },
+      {
+       "tag": "new",
+       "text": "Bluetooth on the latest hardware."
+      },
+      {
+       "tag": "improved",
+       "text": "OCPP 1.6."
+      },
+      {
+       "tag": "fixed",
+       "text": "Unicode characters in WiFi network names."
+      },
+      {
+       "tag": "improved",
+       "text": "General fixes and improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.2.4",
+   "date": "2025-06-30",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "General fixes and improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.2.3",
+   "date": "2025-06-17",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Charger update hanging when updating over the LMC."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.2.2",
+   "date": "2025-06-04",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "General fixes and improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.2.1",
+   "date": "2025-04-21",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "RFID parsing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.2.0",
+   "date": "2025-04-21",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "improved",
+       "text": "CAN communication performance, data consumption and charger communication over LAN."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.1.1",
+   "date": "2025-03-12",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "Memory leak introduced in the previous version."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.1.0",
+   "date": "2025-03-07",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "new",
+       "text": "Nested multipoint logic."
+      },
+      {
+       "tag": "improved",
+       "text": "LAN communication."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "version": "6.0.0",
+   "date": "2025-02-18",
+   "parts": [
+    {
+     "name": "",
+     "items": [
+      {
+       "tag": "fixed",
+       "text": "OCPP update success reporting on the automatic update check."
+      },
+      {
+       "tag": "fixed",
+       "text": "Starting a 3-phase car with phase load management when the grid is limited."
+      },
+      {
+       "tag": "improved",
+       "text": "After a communication loss over LAN, the charger is no longer suspended by the LMC when communication returns."
+      },
+      {
+       "tag": "improved",
+       "text": "Communication is slower when a charger is idle, so routers on multi-charger sites are not loaded unnecessarily."
+      },
+      {
+       "tag": "fixed",
+       "text": "Sites with poor network connectivity could fill the LMC's buffer over time and disturb load management."
+      },
+      {
+       "tag": "new",
+       "text": "The default grid current limit is now 0 A, so the installer has to set the correct value (previously 20 A by default)."
+      },
+      {
+       "tag": "new",
+       "text": "Hardware v2.4.0: new LEDs, ripple control and button support, Bluetooth, Gigabit Ethernet and LTE improvements."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

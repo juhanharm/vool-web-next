@@ -55,6 +55,7 @@ export const nav: Partial<Record<Lang, NavItem[]>> = {
       { label: 'Help Center', href: '/resources/help-center/', note: 'Answers and troubleshooting' },
       { label: 'Warranty and support', href: '/support/warranty/', note: 'Warranty terms and how to get help' },
       { label: 'Product manuals', href: '/resources/product-manuals/', note: 'Installation and user guides' },
+      { label: 'Release notes', href: '/support/release-notes/', note: 'Firmware updates and changes' },
       { label: 'FAQ', href: '/faq/', note: 'Common questions, short answers' },
       { label: 'Guide: the general meeting', href: '/knowledge/general-meeting/', note: 'For apartment associations' },
       { label: 'Contact', href: '/resources/contact/', note: 'Sales and support contacts' },
