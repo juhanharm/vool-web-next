@@ -26,6 +26,7 @@ interface Props {
 }
 const { id = 'form', form, lang, title, intro, fields, submit, thanks, error, consent, download } = Astro.props;
 import { company } from '../content/ui';
+import Turnstile from './Turnstile.astro';
 import { legal } from '../content/site';
 const AUTO: Record<string, string> = { name: 'name', organisation: 'organization', company: 'organization', email: 'email', phone: 'tel', city: 'address-level2', address: 'street-address', country: 'country-name' };
 // Country list in the page language; the value sent to VOOL stays in English.
@@ -69,6 +70,7 @@ const privacy = [...legal(lang as any), ...legal('en')].find((p) => /privacy|pri
       ))}
       <label class="check full"><input type="checkbox" name="consent" value="yes" required /> <span>{consent}{privacy && <> <a href={privacy.path} target="_blank" rel="noopener">{privacy.title} ↗</a></>}</span></label>
     </div>
+    <Turnstile />
     <button class="btn" type="submit">{submit}</button>
     <p class="status ok" hidden>{thanks} {download && <a href={download.href} download>{download.label}</a>}</p>
     <p class="status err" hidden role="alert">{error}</p>
@@ -111,6 +113,8 @@ const privacy = [...legal(lang as any), ...legal('en')].find((p) => /privacy|pri
       } catch {
         err.hidden = false;
         if (btn) btn.disabled = false;
+        // A Turnstile token works once: get a fresh one for the next try.
+        (window as any).turnstile?.reset();
       }
     });
   });

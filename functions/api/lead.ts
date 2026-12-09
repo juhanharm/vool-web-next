@@ -15,6 +15,8 @@
  *                      forms (incl. apartment / property manager / developer quotes) and for the DAEI form.
  *                      When unset, those forms go to SLACK_WEBHOOK_URL like everything else.
  *   LEAD_WEBHOOK    optional URL that receives the lead as JSON
+ *   TURNSTILE_SECRET_KEY  Cloudflare Turnstile secret key (secret). When set, every submission must carry a valid
+ *                      Turnstile token; the matching site key is the build variable PUBLIC_TURNSTILE_SITE_KEY.
  * The Odoo variables are optional: leave them unset to use Slack only.
  */
 
@@ -29,6 +31,7 @@ interface Env {
   SLACK_WEBHOOK_URL?: string;
   SLACK_WEBHOOK_APARTMENT?: string;
   SLACK_WEBHOOK_DAEI?: string;
+  TURNSTILE_SECRET_KEY?: string;
 }
 
 type FormKind = 'apartment' | 'daei' | 'contact' | 'reseller' | 'quote' | 'guide';
@@ -81,7 +84,8 @@ const json = (body: unknown, status = 200) =>
 export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   const fd = await request.formData();
   const data: Record<string, string> = {};
-  for (const [k, v] of fd.entries()) data[k] = String(v).slice(0, 2000).trim();
+  // The Turnstile token can be longer than 2000 characters and must arrive whole.
+  for (const [k, v] of fd.entries()) data[k] = String(v).slice(0, k === 'cf-turnstile-response' ? 4096 : 2000).trim();
 
   // Honeypot: bots fill the hidden field. Pretend success.
   if (data.company_website) return json({ ok: true });
@@ -91,6 +95,17 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   const missing = REQUIRED[kind].filter((f) => !data[f]);
   if (missing.length) return json({ ok: false, error: 'missing', fields: missing }, 422);
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(data.email)) return json({ ok: false, error: 'email' }, 422);
+
+  // Spam check: Cloudflare Turnstile, when configured.
+  if (env.TURNSTILE_SECRET_KEY) {
+    const body = new URLSearchParams({ secret: env.TURNSTILE_SECRET_KEY, response: data['cf-turnstile-response'] || '' });
+    const ip = request.headers.get('cf-connecting-ip');
+    if (ip) body.set('remoteip', ip);
+    const check = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body });
+    const out = (await check.json().catch(() => ({}))) as { success?: boolean };
+    if (!out.success) return json({ ok: false, error: 'captcha' }, 403);
+  }
+  delete data['cf-turnstile-response'];
 
   const base = ROUTING[kind];
   // Apartment, property-manager and developer quotes also go to the apartment-buildings sales manager.

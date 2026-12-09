@@ -1,0 +1,22 @@
+---
+/**
+ * Cloudflare Turnstile spam check. Renders nothing until PUBLIC_TURNSTILE_SITE_KEY is set
+ * (Cloudflare Pages → Settings → Environment variables). The server side is in functions/api/lead.ts
+ * and switches on with TURNSTILE_SECRET_KEY.
+ */
+const key = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY;
+---
+{key && <div class="cf-turnstile" data-sitekey={key} data-size="flexible" data-theme="light" data-language="auto"></div>}
+
+<script>
+  if (document.querySelector('.cf-turnstile') && !document.querySelector('script[data-turnstile]')) {
+    const s = document.createElement('script');
+    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
+    s.async = true; s.defer = true; s.dataset.turnstile = '1';
+    document.head.append(s);
+  }
+</script>
+
+<style>
+  .cf-turnstile { margin: 0 0 18px; min-height: 65px; }
+</style>
