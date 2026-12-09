@@ -97,6 +97,24 @@
       ]
     },
     {
+      "type": "videos",
+      "title": "Videos",
+      "note": "Videos are in English.",
+      "play": "Play video",
+      "items": [
+        {
+          "id": "qdIN5poqxuI",
+          "title": "Earn from your parking spaces",
+          "min": 1
+        },
+        {
+          "id": "lV1g13EcPXE",
+          "title": "Charging management software",
+          "min": 1
+        }
+      ]
+    },
+    {
       "type": "cta",
       "title": "Open your chargers to the public",
       "buttons": [

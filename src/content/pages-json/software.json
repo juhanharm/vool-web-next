@@ -170,6 +170,24 @@
       ]
     },
     {
+      "type": "videos",
+      "title": "Videos",
+      "note": "Videos are in English.",
+      "play": "Play video",
+      "items": [
+        {
+          "id": "lV1g13EcPXE",
+          "title": "Charging management software",
+          "min": 1
+        },
+        {
+          "id": "e_wNyzzW5y0",
+          "title": "VOOL overview: the complete charging solution",
+          "min": 9
+        }
+      ]
+    },
+    {
       "type": "cta",
       "title": "See it with your own site",
       "buttons": [

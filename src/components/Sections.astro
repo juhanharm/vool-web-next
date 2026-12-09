@@ -204,6 +204,24 @@ const { sections, lang } = Astro.props;
       </div></section>
     )}
 
+    {s.type === 'videos' && (
+      <section class:list={['section', { soft: s.soft }]} id={s.id}><div class="wrap">
+        <h2>{s.title}</h2>
+        <div class="vids">
+          {s.items.map((v: any) => (
+            <figure>
+              <button type="button" class="vid" data-yt={v.id} aria-label={`${s.play}: ${v.title}`}>
+                <img src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt="" loading="lazy" referrerpolicy="no-referrer" />
+                <span class="play" aria-hidden="true"></span>
+              </button>
+              <figcaption><a href={`https://www.youtube.com/watch?v=${v.id}`} target="_blank" rel="noopener">{v.title}</a> <span class="muted">· {v.min} min</span></figcaption>
+            </figure>
+          ))}
+        </div>
+        {s.note && <p class="small muted">{s.note}</p>}
+      </div></section>
+    )}
+
     {s.type === 'schematic' && (
       <section class:list={['section', { soft: s.soft }]} id={s.id}><div class="wrap">
         <h2>{s.title}</h2>{s.lead && <p class="lead">{s.lead}</p>}
@@ -298,7 +316,28 @@ const { sections, lang } = Astro.props;
   </>
 ))}
 
+<script>
+  // YouTube loads only after a click, from the no-cookie domain.
+  document.querySelectorAll<HTMLButtonElement>('[data-yt]').forEach((b) => b.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = b.getAttribute('aria-label') || 'Video'; f.className = 'vid';
+    b.replaceWith(f);
+  }));
+</script>
+
 <style>
+  .vids { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; margin: 28px 0 14px; }
+  @media (max-width: 760px) { .vids { grid-template-columns: 1fr; } }
+  .vids figure { margin: 0; }
+  .vids :global(.vid) { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 0; border-radius: var(--radius); overflow: hidden; background: #000; cursor: pointer; }
+  .vids .vid img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity .2s; opacity: .92; }
+  .vids .vid:hover img { opacity: 1; }
+  .vids .play { position: absolute; inset: 0; margin: auto; width: 68px; height: 68px; border-radius: 50%; background: var(--orange-btn); }
+  .vids .play::after { content: ''; position: absolute; left: 27px; top: 20px; border-style: solid; border-width: 14px 0 14px 22px; border-color: transparent transparent transparent #fff; }
+  .vids figcaption { margin-top: 12px; font-weight: 500; }
+  .vids figcaption a { color: inherit; }
+
   .stats { background: var(--ink); color: #fff; padding: 36px 0; }
   .stats-in { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 24px 48px; }
   .stats-in > div { max-width: 13em; }

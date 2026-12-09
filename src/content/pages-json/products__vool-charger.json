@@ -200,6 +200,24 @@
       ]
     },
     {
+      "type": "videos",
+      "title": "Videos",
+      "note": "Videos are in English.",
+      "play": "Play video",
+      "items": [
+        {
+          "id": "Ucf6xM2V_A0",
+          "title": "VOOL Charger installation",
+          "min": 5
+        },
+        {
+          "id": "e_wNyzzW5y0",
+          "title": "VOOL overview: the complete charging solution",
+          "min": 9
+        }
+      ]
+    },
+    {
       "type": "cta",
       "title": "Get a VOOL Charger",
       "lead": "Our partners sell and install VOOL across Europe.",

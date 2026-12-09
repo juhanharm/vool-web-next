@@ -132,6 +132,24 @@
       }
     },
     {
+      "type": "videos",
+      "title": "Videos",
+      "note": "Videos are in English.",
+      "play": "Play video",
+      "items": [
+        {
+          "id": "lWysUq_hqbs",
+          "title": "VOOL LMC installation",
+          "min": 11
+        },
+        {
+          "id": "e_wNyzzW5y0",
+          "title": "VOOL overview: the complete charging solution",
+          "min": 9
+        }
+      ]
+    },
+    {
       "type": "cta",
       "title": "Planning a larger installation?",
       "lead": "Send us the number of parking spaces and the size of the main fuse. We will tell you what fits.",

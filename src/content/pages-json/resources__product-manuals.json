@@ -10,6 +10,24 @@
       "lead": "For the VOOL Charger, LMC and Pro Pole. Kept up to date in the Help Center."
     },
     {
+      "type": "videos",
+      "title": "Installation videos",
+      "note": "Videos are in English.",
+      "play": "Play video",
+      "items": [
+        {
+          "id": "Ucf6xM2V_A0",
+          "title": "VOOL Charger installation",
+          "min": 5
+        },
+        {
+          "id": "lWysUq_hqbs",
+          "title": "VOOL LMC installation",
+          "min": 11
+        }
+      ]
+    },
+    {
       "type": "links",
       "soft": true,
       "title": "Datasheets: VOOL Charger",
